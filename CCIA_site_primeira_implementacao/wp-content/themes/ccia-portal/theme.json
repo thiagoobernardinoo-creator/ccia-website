@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {"slug":"navy", "name":"Azul institucional", "color":"#0B1E3A"},
+        {"slug":"red", "name":"Vermelho CCIA", "color":"#D6282F"},
+        {"slug":"cream", "name":"Off-white", "color":"#F4EFE6"},
+        {"slug":"wine", "name":"Vinho", "color":"#7A1020"},
+        {"slug":"electric", "name":"Azul elétrico", "color":"#2563EB"},
+        {"slug":"white", "name":"Branco", "color":"#FFFFFF"}
+      ]
+    },
+    "layout": {"contentSize":"780px", "wideSize":"1240px"}
+  },
+  "styles": {"color": {"text":"#0B1E3A", "background":"#F4EFE6"}}
+}

@@ -1,0 +1,32 @@
+# Opcional: WordPress local para desenvolvimento com Docker Compose.
+services:
+  database:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${CCIA_DB_NAME:?}
+      MARIADB_USER: ${CCIA_DB_USER:?}
+      MARIADB_PASSWORD: ${CCIA_DB_PASSWORD:?}
+      MARIADB_ROOT_PASSWORD: ${CCIA_DB_ROOT_PASSWORD:?}
+    volumes:
+      - ccia_database:/var/lib/mysql
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      - database
+    ports:
+      - "${CCIA_PORT:-8080}:80"
+    environment:
+      WORDPRESS_DB_HOST: database:3306
+      WORDPRESS_DB_NAME: ${CCIA_DB_NAME:?}
+      WORDPRESS_DB_USER: ${CCIA_DB_USER:?}
+      WORDPRESS_DB_PASSWORD: ${CCIA_DB_PASSWORD:?}
+      WORDPRESS_DEBUG: "1"
+    volumes:
+      - ccia_wordpress:/var/www/html
+      - ./wp-content/themes/ccia-portal:/var/www/html/wp-content/themes/ccia-portal
+      - ./wp-content/plugins/ccia-core:/var/www/html/wp-content/plugins/ccia-core
+volumes:
+  ccia_database:
+  ccia_wordpress:
