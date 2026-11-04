@@ -1,0 +1,85 @@
+/* Calendário CCIA — composição leve, integrada ao Meu Semestre / Grade Curricular. */
+.ccia-cal{--cal-blue:#101e39;--cal-red:#d32636;--cal-muted:#60738f;--cal-line:#dee5ef;background:#fff;border:1px solid #e0e7f1;border-radius:20px;padding:25px;margin:28px 0 12px;color:var(--cal-blue);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 9px 27px rgba(20,38,73,.045)}
+.ccia-cal *{box-sizing:border-box}
+.ccia-cal [hidden]{display:none!important}
+.ccia-cal button,.ccia-cal input,.ccia-cal select,.ccia-cal textarea{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.ccia-cal button{cursor:pointer}
+.ccia-cal button:disabled{opacity:.55;cursor:not-allowed}
+.ccia-cal :is(button,input,select,textarea,summary):focus-visible{outline:3px solid rgba(45,109,202,.33);outline-offset:2px}
+.ccia-cal-head{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;border-bottom:1px solid var(--cal-line);padding-bottom:21px}
+.ccia-cal-kicker{display:block;color:#627b9d;font-size:10px;letter-spacing:.12em;font-weight:750}
+.ccia-cal-head h2{font:750 clamp(30px,3.7vw,49px)/1.06 Georgia,"Times New Roman",serif!important;letter-spacing:-.052em!important;margin:8px 0 9px!important;color:var(--cal-blue)!important}
+.ccia-cal-head h2 span{color:var(--cal-red)}
+.ccia-cal-head p{font-size:.85rem;color:#566b89;margin:0;max-width:550px;line-height:1.55}
+.ccia-cal-add,.ccia-cal-submit{border:1px solid #132c4d;background:#132c4d;color:#fff;border-radius:8px;padding:11px 15px;font-size:.8rem;font-weight:750;white-space:nowrap}
+.ccia-cal-add:hover,.ccia-cal-submit:hover{background:#21436c}
+.ccia-cal-feedback{font-size:.76rem;color:#5b6f8b;min-height:25px;margin:11px 0 2px}
+.ccia-cal-feedback.is-error{color:#b62e41;font-weight:650}
+.ccia-cal-config{border:1px solid var(--cal-line);border-radius:10px;background:#f8faff;margin:13px 0 18px}
+.ccia-cal-config>summary{list-style:none;padding:12px 14px;font-size:.81rem;color:#1b365b;font-weight:750;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;cursor:pointer}
+.ccia-cal-config>summary::-webkit-details-marker{display:none}
+.ccia-cal-config>summary:before{content:"";width:7px;height:7px;background:var(--cal-red);border-radius:50%;display:inline-block;margin-right:3px}
+.ccia-cal-config>summary small{font-size:.72rem;color:#63758d;font-weight:450;margin-left:auto}
+.ccia-cal-config[open]>summary{border-bottom:1px solid var(--cal-line);background:#eff4fb}
+.ccia-cal-turmas{padding:9px 14px 0}
+.ccia-cal-turma-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(120px,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #e6ecf3}
+.ccia-cal-turma-row:last-child{border-bottom:0}
+.ccia-cal-turma-name{font-size:.78rem;font-weight:700;line-height:1.35}
+.ccia-cal-turma-row input{height:38px;min-width:0;border:1px solid #c9d6e5;border-radius:7px;padding:7px 10px;color:var(--cal-blue);font-size:.77rem}
+.ccia-cal-turma-save{min-height:38px;padding:7px 11px;border:1px solid #bfcee1;border-radius:7px;background:#fff;color:#173556;font-weight:700;font-size:.74rem}
+.ccia-cal-config>p{font-size:.72rem;line-height:1.5;color:#697d98;margin:0;padding:10px 14px 14px}
+.ccia-cal-form{margin:16px 0 20px;padding:17px;background:#f9fbfe;border:1px solid #d7e2ef;border-radius:12px}
+.ccia-cal-formhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px}
+.ccia-cal-formhead strong{font-size:.92rem}
+.ccia-cal-formhead button{border:1px solid #d1dbe8;border-radius:6px;background:#fff;color:#324a6b;font-size:1.2rem;width:30px;height:30px}
+.ccia-cal-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ccia-cal-fields label{display:flex;flex-direction:column;gap:5px;color:#425979;font-size:.76rem;font-weight:750}
+.ccia-cal-fields :is(input,select,textarea){min-width:0;width:100%;min-height:40px;padding:9px 10px;border:1px solid #c9d6e5;border-radius:7px;background:#fff;color:#142e52;font-size:.81rem}
+.ccia-cal-fields textarea{resize:vertical;min-height:55px}
+.ccia-cal-titlefield{grid-column:1/-1}
+.ccia-cal-hint{font-size:.72rem;line-height:1.5;color:#657890;margin:11px 0 12px}
+.ccia-cal-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(270px,.9fr);gap:15px;align-items:stretch}
+.ccia-cal-month,.ccia-cal-upcoming{border:1px solid var(--cal-line);border-radius:12px;padding:15px;min-width:0;background:#fff}
+.ccia-cal-monthbar{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.ccia-cal-month-nav{display:flex;align-items:center;gap:10px}
+.ccia-cal-month-nav button{border:1px solid #d9e4f0;border-radius:8px;background:#fff;width:31px;height:31px;color:#20395d;font-size:1.2rem;line-height:1}
+.ccia-cal-month-nav h3{font:700 .9rem system-ui,sans-serif!important;text-transform:capitalize;margin:0!important;min-width:138px;color:var(--cal-blue)!important}
+.ccia-cal-monthbar>[data-cal-today]{border:0;background:#edf3fa;border-radius:6px;padding:7px 10px;color:#355980;font-weight:700;font-size:.7rem}
+.ccia-cal-weekdays,.ccia-cal-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.ccia-cal-weekdays{margin-bottom:5px}
+.ccia-cal-weekdays span{text-align:center;font-size:.62rem;font-weight:700;color:#6d7e98}
+.ccia-cal-blank{min-height:45px}
+.ccia-cal-day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid transparent;border-radius:9px;background:#f7f9fc;color:#304766;min-height:45px;padding:4px 2px}
+.ccia-cal-day strong{font-size:.78rem;font-weight:650}
+.ccia-cal-day:hover{background:#eaf1fa}
+.ccia-cal-day.is-today{border-color:#afc4de}
+.ccia-cal-day.is-selected{background:#142f52;color:#fff;border-color:#142f52}
+.ccia-cal-dots{display:flex;gap:3px}
+.ccia-cal-dots i{width:5px;height:5px;border-radius:50%;display:block}
+.ccia-cal-dots .is-community{background:var(--cal-red)}
+.ccia-cal-dots .is-personal{background:#428fc3}
+.ccia-cal-sidehead h3{font:750 .87rem system-ui,sans-serif!important;margin:0 0 12px!important;color:#192f4b!important}
+.ccia-cal-filters{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 11px}
+.ccia-cal-filters button{font-size:.68rem;font-weight:700;border:1px solid #d5dfeb;border-radius:6px;color:#365271;background:#fff;padding:6px 8px}
+.ccia-cal-filters button.is-active{background:#142d4e;border-color:#142d4e;color:#fff}
+.ccia-cal-event-list{max-height:328px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+.ccia-cal-entry{padding:12px 0;border-bottom:1px solid #e8edf4}
+.ccia-cal-entry:first-child{padding-top:3px}
+.ccia-cal-entry:last-child{border-bottom:0}
+.ccia-cal-entry-top{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap;margin-bottom:7px}
+.ccia-cal-entry-date{font-size:.73rem;color:#4f6785;font-weight:750}
+.ccia-cal-badge{font-size:.64rem;font-weight:750;padding:4px 7px;border-radius:5px}
+.ccia-cal-badge.is-private{color:#1e6596;background:#eaf5ff}
+.ccia-cal-badge.is-public{color:#9c2834;background:#fff0f2}
+.ccia-cal-entry-title{display:block;color:#142e50;font-size:.85rem;line-height:1.3}
+.ccia-cal-entry-course,.ccia-cal-entry-turma{display:block;color:#6a7990;font-size:.72rem;margin-top:4px}
+.ccia-cal-entry-notes{font-size:.75rem;line-height:1.4;margin:7px 0;color:#485b75;white-space:pre-wrap}
+.ccia-cal-delete{border:0;color:#aa3140;background:transparent;padding:5px 0 0;font-size:.68rem;text-decoration:underline}
+.ccia-cal-empty{font-size:.78rem;line-height:1.6;color:#60738d;padding:13px 0;margin:0}
+.ccia-cal-foot{font-size:.71rem;line-height:1.5;color:#687b96;margin:15px 0 0}
+@media(max-width:980px){.ccia-cal-layout{grid-template-columns:1fr}}
+@media(max-width:600px){.ccia-cal{padding:18px 14px;border-radius:14px}.ccia-cal-head h2{font-size:34px!important}.ccia-cal-add{width:100%}.ccia-cal-config>summary small{width:100%;margin-left:10px}.ccia-cal-turma-row{grid-template-columns:1fr auto}.ccia-cal-turma-name{grid-column:1/-1}.ccia-cal-fields{grid-template-columns:1fr}.ccia-cal-titlefield{grid-column:auto}.ccia-cal-month,.ccia-cal-upcoming{padding:11px}.ccia-cal-weekdays,.ccia-cal-days{gap:2px}.ccia-cal-day{min-height:41px}}
+
+/* V1.0.1 — instrução sobre professor integrada ao cadastro da disciplina. */
+.ccia-cal-context{margin:12px 0 18px;background:#f3f7fc;border:1px solid #e0e9f3;border-radius:9px;padding:12px 14px;font-size:.78rem;line-height:1.5;color:#496581}
+.ccia-cal-context strong{color:#19375b}

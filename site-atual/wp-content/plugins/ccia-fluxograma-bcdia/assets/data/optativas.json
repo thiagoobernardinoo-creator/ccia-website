@@ -1,0 +1,349 @@
+{
+  "fonte": "PPC BCDIA, versão fornecida em janeiro/2026, Tabelas 4, 5, 6 e 9.",
+  "aviso": "Não há obrigatoriedade de cursar todas as optativas; 720h de optativas ao longo do curso. Atividades de conclusão e extensão seguem regras específicas.",
+  "integralizacao_2026": {
+    "obrigatorias": 1800,
+    "optativas": 720,
+    "conclusao": 375,
+    "extensao": 332,
+    "complementares": 90,
+    "total": 3317
+  },
+  "formacao_tecnologica": [
+    {
+      "nome": "Aplicações de IA Generativa",
+      "creditos": 4,
+      "perfil_referencia": 2,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Nenhum",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Empreendedorismo",
+      "creditos": 4,
+      "perfil_referencia": 2,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "LIBRAS",
+      "creditos": 2,
+      "perfil_referencia": 2,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum",
+      "horas": 30,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Interação Humano-IA",
+      "creditos": 4,
+      "perfil_referencia": 4,
+      "nucleo": "Desenvolvimento",
+      "pre_requisitos": "Fundamentos em Ciência de Dados e Inteligência Artificial E 60 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Técnicas de Amostragem",
+      "creditos": 4,
+      "perfil_referencia": 4,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "Introdução à Inferência Estatística",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Estatística Computacional",
+      "creditos": 4,
+      "perfil_referencia": 5,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "Introdução à Exploração de Dados",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Processamento Massivo de Dados",
+      "creditos": 4,
+      "perfil_referencia": 5,
+      "nucleo": "Desenvolvimento",
+      "pre_requisitos": "Banco de Dados",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Representação de Conhecimento e Raciocínio",
+      "creditos": 4,
+      "perfil_referencia": 5,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Lógica Matemática E Inferência Bayesiana E Processos Estocásticos",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Séries Temporais e Aprendizado Dinâmico",
+      "creditos": 4,
+      "perfil_referencia": 5,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "Introdução à Inferência Estatística",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Visualização de Dados",
+      "creditos": 4,
+      "perfil_referencia": 5,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "75 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Agentes Autônomos e Sistemas Multi-Agentes",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Resolução de Problemas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Robótica",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Resolução de Problemas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Sistemas de Recomendação",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Aprendizado Supervisionado",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Sustentabilidade em Computação",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em Aprendizado de Máquina",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Aprendizado Supervisionado E Aprendizado Não Supervisionado",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em Redes Neurais",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Redes Neurais Artificiais",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Especiais em Estatística Aplicada",
+      "creditos": 4,
+      "perfil_referencia": 6,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Estudos em Aprendizado de máquina",
+      "creditos": 2,
+      "perfil_referencia": 6,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 30,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Aprendizado por Reforço",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Processos Estocásticos E (Redes Neurais Artificiais OU Aprendizado Profundo)",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Mineração em Grandes Volumes de Dados",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Paradigmas de Aprendizado",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Redes Neurais Artificiais OU Aprendizado Profundo",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em Aprendizado Profundo",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Aprendizado Profundo",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em Ciência de Dados",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em IA",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "114 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Tópicos Avançados em IA Generativa",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Percepção, Raciocínio e Ação",
+      "pre_requisitos": "Aprendizado Profundo",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Transferência de Aprendizado",
+      "creditos": 4,
+      "perfil_referencia": 7,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Aprendizado Supervisionado E Aprendizado Não Supervisionado E (Redes Neurais Artificiais OU Aprendizado Profundo)",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Aprendizado Multimodal",
+      "creditos": 4,
+      "perfil_referencia": 8,
+      "nucleo": "Aprendizado de Máquina",
+      "pre_requisitos": "Processamento de Linguagem Natural E Visão Computacional",
+      "horas": 60,
+      "natureza": "Optativa"
+    },
+    {
+      "nome": "Mineração de Dados Não Estruturados",
+      "creditos": 4,
+      "perfil_referencia": 8,
+      "nucleo": "Engenharia e Gestão de Dados",
+      "pre_requisitos": "136 créditos em disciplinas",
+      "horas": 60,
+      "natureza": "Optativa"
+    }
+  ],
+  "formacao_complementar": [
+    {
+      "nome": "Empreendedorismo Social Voluntário",
+      "creditos": 8,
+      "perfil_referencia": 4,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "50 créditos em disciplinas",
+      "horas": 120,
+      "natureza": "Extensão"
+    },
+    {
+      "nome": "IA para a sociedade",
+      "creditos": 10,
+      "perfil_referencia": 7,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "IA responsável",
+      "horas": 150,
+      "natureza": "Extensão"
+    },
+    {
+      "nome": "Seminários de Integração Mercado e Academia",
+      "creditos": 1,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Co-requisito: Estágio Supervisionado 2 OU Projeto de Pesquisa OU Práticas Profissionais 2",
+      "horas": 15,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Iniciação à Pesquisa",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Carta de aceitação do orientador",
+      "horas": 180,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Projeto de Pesquisa",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "130 créditos em disciplinas obrigatórias/optativas E carta de aceitação do orientador; correquisito: Seminários de Integração Mercado e Academia",
+      "horas": 180,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Estágio Supervisionado 1",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "130 créditos em disciplinas obrigatórias/optativas",
+      "horas": 180,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Estágio Supervisionado 2",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "130 créditos em disciplinas obrigatórias/optativas; correquisito: Seminários de Integração Mercado e Academia",
+      "horas": 180,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Práticas Profissionais 1",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "130 créditos em disciplinas obrigatórias/optativas",
+      "horas": 180,
+      "natureza": "Conclusão"
+    },
+    {
+      "nome": "Práticas Profissionais 2",
+      "creditos": 12,
+      "perfil_referencia": 8,
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "130 créditos em disciplinas obrigatórias/optativas; correquisito: Seminários de Integração Mercado e Academia",
+      "horas": 180,
+      "natureza": "Conclusão"
+    }
+  ]
+}

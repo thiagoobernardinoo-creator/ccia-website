@@ -1,0 +1,27 @@
+CCIA - Acessos do Portal v0.1.0
+
+OBJETIVO
+Conectar sem modificar app.js:
+- Acadêmico > Materiais e provas > Banco de provas -> biblioteca de provas publicada no WordPress.
+- Acadêmico > Materiais e provas > Explorar biblioteca -> mesma biblioteca.
+- Acadêmico > Ferramentas > Planejamento de disciplinas -> Minha graduação (Minha Conta).
+- Navegação principal > Minha conta (sessão autenticada) ou Entrar (visitantes).
+
+INSTALACAO
+WordPress > Plugins > Adicionar plugin > Enviar plugin > selecionar o ZIP
+Ativar o plugin "CCIA — Acessos do Portal".
+
+O plugin busca os permalinks reais das páginas publicadas pelo slug e pelo título.
+Nenhum caminho é inventado. Se a página correspondente não estiver publicada,
+o link não é criado.
+
+SEGURANCA E COMPATIBILIDADE
+- Nenhum banco de dados ou arquivo enviado por estudantes é alterado.
+- Não altera o tema nem o plugin Portal do Estudante.
+- Não modifica os fluxogramas BCC e BCDIA.
+- Pode ser desativado a qualquer momento sem apagar dados.
+
+NOTA
+O app(3).js anexado na conversa continha código antigo do mapa de demonstração
+(setupGraph/drawGraph). NÃO o substitua pelo arquivo anexado ou por uma
+modificação dele: isso poderia interromper a integração atual dos fluxogramas.

@@ -1,0 +1,19 @@
+CCIA — ÁREAS DE PESQUISA E BANCO DE HORAS V1.0.3
+
+Atualização baseada na V1.0.2. Não elimina pesquisas, docentes, saldos ou lançamentos existentes.
+
+Regras alinhadas ao CCIA:
+- Semestre completo avaliado e VALIDADO: padrão de 20 BitSão. Integração com o conjunto de avaliações ainda não está concluída.
+- Fórmula da Calculadora de Notas aprovada: padrão de 15 BitSão; integração com o Portal do Estudante V1.5.1.
+- Participação confirmada em evento CCIA: padrão de 15 BitSão (depende de evento validado pelo módulo de eventos).
+- Participação confirmada em pesquisa do CCIA: padrão de 15 BitSão (depende de registro validado).
+- Envio de prova antiga: 0 BitSão.
+- Envio de material e avaliação individual de disciplina: sem pontos automáticos; decisões pendentes não devem ser incentivadas.
+- Outras ações e projetos: pontuação decidida caso a caso pela gestão, podendo usar a planilha do Banco.
+
+Validações:
+- Somente e-mails institucionais cadastrados.
+- Registro contábil único por aluno/tipo/origem/referência.
+- Mantenha o plugin de Banco instalado; NÃO desinstale para atualizar.
+
+Instale este ZIP primeiro; depois o Portal do Estudante V1.5.1.

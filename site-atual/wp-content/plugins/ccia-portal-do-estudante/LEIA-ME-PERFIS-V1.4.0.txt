@@ -1,0 +1,12 @@
+CCIA — Portal do Estudante v1.4.0: perfis personalizáveis e avatares oficiais
+
+- Base integral: plugin v1.3.0, sem excluir dados do WordPress e sem alterar fluxogramas, faltas, notas ou calendário.
+- 24 avatares oficiais recebidos do usuário, convertidos para WebP com transparência (256px), aproximadamente 205 KB no total.
+- 12 cores aplicadas por CSS ao fundo circular: 288 combinações com apenas 24 arquivos de imagem.
+- Biblioteca Colaborativa > Meu perfil de colaborador > Editar meu perfil.
+- Nome público livre (2–45 caracteres) ou pseudônimo sugerido pelo animal; nomes que tentam se passar por administração, CCIA ou universidade são rejeitados.
+- Foto própria opcional: JPG/PNG/WebP, arquivo de entrada com até 3MB, mínimo 64px e máximo 4000px, reencodado e redimensionado para 256x256 antes de salvar. Atenção: foto própria identifica publicamente o estudante.
+- A identidade institucional não é exibida no perfil público; permanece na conta do WordPress para a equipe autorizada. Comentários e materiais anteriores acompanham o perfil atualizado por ID.
+- O avatar animal é sempre uma opção, inclusive para quem usa nome próprio. Retornar ao animal não apaga a foto própria já enviada.
+- A escolha de nome/animal/cor e foto não é aprovada manualmente; nomes/fotos inadequados podem exigir moderação posterior. Uma política de denúncias de perfil e imagens e verificação antimalware são melhorias de segurança recomendadas antes da publicação em ambiente de produção.
+- Testar com uma conta de estudante e uma conta admin no WordPress antes de disponibilizar para o público.

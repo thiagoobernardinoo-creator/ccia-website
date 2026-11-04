@@ -1,0 +1,38 @@
+CCIA — PORTAL DE ENTIDADES V1.1.0 — FOTOS ORIGINAIS DO NOTION
+================================================================
+ATUALIZAÇÃO DO PLUGIN EXISTENTE (NÃO DO PORTAL DO ESTUDANTE)
+
+WordPress -> Plugins -> Adicionar novo -> Enviar plugin -> selecione o ZIP ->
+Instalar -> Substituir a versão atual. Mantenha a página /portal-de-entidades/
+com o shortcode [ccia_portal_entidades] e o modelo já selecionado.
+
+O QUE MUDOU
+1. Removidos selos de novidade, seção/aba de processos seletivos e a aba antiga "Em construção".
+2. Removida exibição pública dos nomes de dirigentes, presidentes e coordenadores.
+3. Nova aba "Construa uma entidade": o estudante escolhe entre sugerir um projeto
+   ao CCIA ou pedir orientação para criar entidade independente. O CCIA orienta,
+   não executa a entidade criada por outras pessoas. Formulário prepara mensagem
+   para contato.ufsccia@gmail.com via aplicativo de e-mail (não envia automaticamente).
+4. DSWA original movida para lixeira, sem apagar outros cadastros.
+5. Adicionadas 33 fotos/mídias ORIGINAIS das subpáginas do Notion, exportadas em
+   01/11/2026, em 8 entidades, otimizadas para WebP (~3 MB no total).
+   Entre elas, o logotipo original de HackoonSpace (único logo especificamente
+   identificado nesta exportação). Fotos reais nunca são chamadas de logos.
+   CCIA e UFSKernel não tinham fotos próprias na exportação: é possível
+   cadastrá-las normalmente no WordPress.
+6. Uma foto de capa e uma galeria na página de cada entidade; imagem de capa
+   usada no círculo do catálogo quando não existe logotipo oficial.
+7. Os arquivos estão embalados dentro do plugin para exibição imediata. Na
+   primeira visita do administrador ao painel após a substituição, eles são
+   também copiados para a Biblioteca de Mídia, ligados a cada entidade.
+   Os conteúdos e mídias customizados já existentes não são sobrescritos.
+
+COMO ADMINISTRAR
+WordPress -> Entidades CCIA -> Todas as entidades -> Editar.
+No lado direito, escolha Logotipo oficial, Foto da entidade e Galeria.
+Salvar/Atualizar para publicar alterações. Rascunho oculta; Lixeira remove.
+Novas entidades não exigem programação.
+
+ATENÇÃO: as fotos de 2026 vieram da exportação fornecida pelo CCIA. Confirme
+contatos, dados e permissões de publicação antes de lançar o portal publicamente.
+Este ZIP não altera o tema, os fluxogramas nem Portal do Estudante V1.4.1.

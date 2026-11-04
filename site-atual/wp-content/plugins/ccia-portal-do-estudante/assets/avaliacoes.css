@@ -1,0 +1,122 @@
+/* CCIA — Avaliações V0.6.3 | refinamento compacto integrado ao tema existente.
+   Sem fontes externas, banners ou estilos globais. */
+.ccia-av-root{--av-navy:#14213b;--av-red:#c72938;--av-blue:#17436f;--av-border:#dde2ec;--av-muted:#64708b;--av-ui-font:var(--ccia-bcc-font,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);--av-heading-font:var(--ccia-bcc-heading-font,Georgia,"Times New Roman",serif);max-width:1320px;margin:0 auto 56px;padding:0 4px;color:var(--av-navy);font-family:var(--av-ui-font);font-size:14px;line-height:1.45}
+.ccia-av-root *{box-sizing:border-box}
+.ccia-av-root :is(button,input,textarea,select){font-family:var(--av-ui-font);letter-spacing:normal}
+.ccia-av-root button{cursor:pointer}
+.ccia-av-root :is(button,a,input,textarea):focus-visible{outline:3px solid #86b9ed;outline-offset:3px}
+.ccia-av-toolbar{margin:0 0 20px;padding:0}
+.ccia-av-courses{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
+.ccia-av-courses a{display:inline-flex;align-items:center;min-height:38px;padding:8px 13px;border:1px solid #cfd7df;border-radius:5px;background:#fff;color:var(--av-navy);font-size:.84rem;font-weight:700;text-decoration:none;line-height:1.2}
+.ccia-av-courses a.is-active{background:var(--av-navy);color:#fff;border-color:var(--av-navy)}
+.ccia-av-search{display:flex;align-items:center;gap:11px;padding:0 13px;border:1px solid #d5d9df;border-radius:8px;background:#fff}
+.ccia-av-search>span[aria-hidden]{font-size:1.4rem;line-height:1;color:#8190a4}
+.ccia-av-root .ccia-av-search input{border:0;outline:0;background:transparent;flex:1;min-width:0;padding:12px 0;font-size:.94rem;color:var(--av-navy);box-shadow:none}
+.ccia-av-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ccia-av-chips button{border:1px solid #d2d6dd;border-radius:5px;background:#fff;color:var(--av-navy);font-size:.79rem;font-weight:700;padding:7px 12px;line-height:1.2;min-height:32px}
+.ccia-av-chips button:hover{border-color:var(--av-navy)}
+.ccia-av-chips button.is-active{background:var(--av-navy);color:#fff;border-color:var(--av-navy)}
+.ccia-av-count{font-size:.76rem;color:var(--av-muted);margin:12px 0 0}
+.ccia-av-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.ccia-av-root .ccia-av-card{min-width:0;padding:15px 17px;border:1px solid var(--av-border);border-radius:7px;background:#fff;box-shadow:0 2px 6px rgba(11,35,65,.028)}
+.ccia-av-card[hidden]{display:none!important}
+.ccia-av-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.ccia-av-card-heading{min-width:0;flex:1}
+.ccia-av-pill{display:inline-block;color:#174f80;background:#eaf1f8;border-radius:3px;padding:3px 6px;line-height:1.3;font-size:.65rem;font-weight:750}
+/* Os títulos usam a tipografia definida pelo próprio tema; nada de carregar Georgia como fonte nova. */
+.ccia-av-root .ccia-av-card h3{font-weight:750;color:var(--av-navy);font-size:1.04rem;line-height:1.3;letter-spacing:normal;margin:6px 0 0;overflow-wrap:anywhere}
+.ccia-av-card-actions{flex-shrink:0}
+.ccia-av-root :is(.ccia-av-action,.ccia-av-primary,.ccia-av-secondary){display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:8px 10px;font-size:.78rem;font-weight:750;line-height:1.2;text-decoration:none;border-radius:5px;white-space:nowrap;min-height:33px}
+.ccia-av-root :is(.ccia-av-action,.ccia-av-primary){border:1px solid var(--av-red);background:var(--av-red);color:#fff}
+.ccia-av-root :is(.ccia-av-action,.ccia-av-primary):hover{background:#ac1e29}
+.ccia-av-root .ccia-av-secondary{border:1px solid #cbd4de;background:#fff;color:var(--av-blue)}
+.ccia-av-root .ccia-av-secondary:hover{background:#f0f4f8}
+.ccia-av-teachers{border-top:1px solid #eceff2;margin-top:11px}
+.ccia-av-teacher{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:10px 0;border-bottom:1px solid #f0f0f0}
+.ccia-av-teacher:last-child{border-bottom:0;padding-bottom:0}
+.ccia-av-teacher-title{min-width:0;flex:1;line-height:1.2}
+.ccia-av-teacher-title strong{display:block;color:var(--av-navy);font-size:.8rem;font-weight:800;overflow-wrap:anywhere}
+.ccia-av-teacher-title span{display:block;font-size:.68rem;color:var(--av-muted);margin-top:4px}
+.ccia-av-rating{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.ccia-av-metric{display:flex;flex-direction:column;gap:2px}
+.ccia-av-metric>span:first-child{color:var(--av-muted);font-size:.65rem;line-height:1.2}
+.ccia-av-starline{display:flex;align-items:center;gap:4px}
+.ccia-av-starline strong{font-size:.74rem;line-height:1;color:var(--av-navy);font-weight:800}
+.ccia-av-avg-stars{display:inline-block;position:relative;font-family:Arial,sans-serif;font-size:16px;letter-spacing:-1.1px;line-height:1;white-space:nowrap}
+.ccia-av-avg-track{color:#c8cbd1}
+.ccia-av-avg-fill{position:absolute;top:0;left:0;white-space:nowrap;overflow:hidden;color:#e54a4f}
+.ccia-av-avg-quality .ccia-av-avg-fill{color:#efa900}
+.ccia-av-rating button{border:0;border-radius:4px;background:#f1f4f8;color:var(--av-blue);font-weight:750;font-size:.72rem;white-space:nowrap;padding:7px 9px}
+.ccia-av-rating button:hover{background:#e6eef7}
+.ccia-av-no-reviews{margin:9px 0 0;color:var(--av-muted);font-size:.75rem;line-height:1.35}
+.ccia-av-mine{border-top:1px dashed #e5dde0;margin:10px 0 0;padding:9px 0 0;color:#4b5870;font-size:.76rem}
+.ccia-av-mine>strong{display:block;color:var(--av-navy);font-size:.76rem;margin-bottom:4px}
+.ccia-av-my-row{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-top:4px;overflow-wrap:anywhere}
+.ccia-av-my-row button{background:transparent;border:0;color:#185185;font-weight:800;padding:4px;white-space:nowrap;text-decoration:underline}
+.ccia-av-empty{padding:18px;border:1px solid var(--av-border);background:#fff;border-radius:5px;color:var(--av-muted);font-size:.9rem}
+.ccia-av-footnote{color:var(--av-muted);font-size:.73rem;line-height:1.5;margin:16px 2px}
+.ccia-av-notice{margin:12px 0;padding:10px 12px;border-left:3px solid var(--av-blue);background:#eff5f9;color:#173d6e;font-size:.84rem}
+.ccia-av-locked{padding:18px 24px;background:#fff;border:1px solid var(--av-border);border-radius:7px;max-width:620px}
+.ccia-av-locked h2{font-size:1.5rem;margin:0 0 8px}
+.ccia-av-locked p{color:var(--av-muted);margin:0 0 15px}
+.ccia-av-dialog{border:1px solid #d9e0e7;border-radius:11px;max-height:calc(100dvh - 32px);max-width:none;width:min(630px,calc(100vw - 20px));padding:0;color:var(--av-navy);background:#fff;box-shadow:0 20px 65px rgba(7,24,46,.25);font-family:inherit}
+.ccia-av-dialog::backdrop{background:rgba(5,22,40,.66)}
+.ccia-av-form{padding:24px}
+.ccia-av-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.ccia-av-dialog-head h3{color:var(--av-navy);font-size:1.5rem;line-height:1.15;margin:2px 0 0}
+.ccia-av-dialog-head p{font-size:.83rem;color:var(--av-muted);margin:6px 0 0}
+.ccia-av-dialog-head button{flex:0 0 32px;height:32px;width:32px;border:1px solid #d9e1e8;border-radius:5px;background:#f7f8fa;color:var(--av-navy);font-size:1.3rem}
+.ccia-av-kicker{display:block;font-size:.67rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--av-red);margin-bottom:4px}
+.ccia-av-form>label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.82rem;margin:0 0 13px;color:var(--av-navy)}
+.ccia-av-form label span:not(.screen-reader-text),.ccia-av-rating-field legend span{color:var(--av-red)}
+.ccia-av-form label small{font-size:.7rem;font-weight:400;color:var(--av-muted)}
+.ccia-av-form :is(input[type=text],textarea){width:100%;padding:10px 11px;border:1px solid #cbd4df;border-radius:6px;font-family:inherit;font-size:.89rem;color:var(--av-navy);background:#fff}
+.ccia-av-form input[readonly]{background:#f4f5f7}
+.ccia-av-form-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px}
+.ccia-av-rating-field{min-width:0;border:1px solid #e6e9ee;border-radius:6px;padding:10px 12px 8px;margin:0}
+.ccia-av-rating-field legend{font-size:.82rem;font-weight:750;color:var(--av-navy);padding:0 4px}
+.ccia-av-rating-field>small{display:block;color:var(--av-muted);font-size:.7rem;margin-top:5px}
+.ccia-av-pick-stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px;position:relative}
+.ccia-av-pick-stars input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.ccia-av-pick-stars label{display:inline-block;cursor:pointer;font-family:Arial,sans-serif;font-size:31px;line-height:1.2;color:#c7ccd3;transition:color .12s;user-select:none;padding:0 1px}
+.ccia-av-pick-stars input:checked~label,.ccia-av-pick-stars label:hover,.ccia-av-pick-stars label:hover~label{color:#e24b52}
+.ccia-av-pick-quality input:checked~label,.ccia-av-pick-quality label:hover,.ccia-av-pick-quality label:hover~label{color:#eeb200}
+.ccia-av-pick-stars:hover input:checked~label{color:#c7ccd3}
+.ccia-av-pick-stars:hover label:hover,.ccia-av-pick-stars:hover label:hover~label{color:#e24b52}
+.ccia-av-pick-quality:hover label:hover,.ccia-av-pick-quality:hover label:hover~label{color:#eeb200}
+.ccia-av-pick-stars input:focus-visible+label{outline:2px solid #5c94d2;outline-offset:1px;border-radius:3px}
+.ccia-av-fineprint{font-size:.73rem;line-height:1.55;color:var(--av-muted);margin:8px 0 14px}
+.ccia-av-dialog-footer{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:9px}
+.ccia-av-hp{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.ccia-av-comments-dialog{padding:22px 24px}
+.ccia-av-comments-body{max-height:min(65dvh,510px);overflow:auto;margin-bottom:16px}
+.ccia-av-comment{padding:12px 0;border-top:1px solid #e5e9ed}
+.ccia-av-comment-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ccia-av-comment-header>strong{color:var(--av-blue);font-size:.8rem}
+.ccia-av-comment-header>span{font-size:.73rem;color:var(--av-muted)}
+.ccia-av-comment p{font-size:.84rem;color:#2b4058;line-height:1.5;margin:7px 0 0;overflow-wrap:anywhere}
+.ccia-av-comment .ccia-av-muted{color:var(--av-muted);font-style:italic}
+.ccia-av-stars{color:#e24b52;letter-spacing:0;font-size:.84rem;font-family:Arial,sans-serif}
+.ccia-av-stars>span{color:#b7bec9}
+
+/* Cabeçalho reproduzido a partir das regras reais do plugin Grade curricular BCC.
+   Regras confinadas à avaliação, sem afetar o tema ou o fluxograma. */
+.ccia-av-root .ccia-av-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;padding:0 0 28px;margin:0 0 20px;border-bottom:1px solid var(--av-border)}
+.ccia-av-root .ccia-av-overline{display:block;font-family:var(--av-ui-font);font-size:10px;letter-spacing:.15em;font-weight:750;color:var(--av-muted);text-transform:uppercase}
+.ccia-av-root .ccia-av-heading h1{font-family:var(--av-heading-font);font-weight:720;letter-spacing:-.064em;line-height:1.07;font-size:clamp(35px,4.2vw,66px);color:var(--av-navy);margin:9px 0 10px;padding:0;text-transform:none}
+.ccia-av-root .ccia-av-fullstop{color:var(--av-red)}
+.ccia-av-root .ccia-av-heading p{font-family:var(--av-ui-font);font-size:clamp(12px,1.15vw,15px);font-weight:400;line-height:1.45;letter-spacing:normal;color:var(--av-muted);max-width:650px;margin:0;padding:0}
+.ccia-av-root :is(.ccia-av-course,.ccia-av-pill,.ccia-av-card h3,.ccia-av-teacher-title,.ccia-av-no-reviews,.ccia-av-count){font-family:var(--av-ui-font)}
+.ccia-av-root button,.ccia-av-root input,.ccia-av-root textarea,.ccia-av-root select{font-family:var(--av-ui-font)!important}
+.ccia-av-root .ccia-av-dialog-head h3{font-family:var(--av-heading-font);font-weight:720;letter-spacing:-.04em}
+/* Oculta o título automático do template caso já exista o cabeçalho do shortcode. */
+[data-ccia-av-duplicate-title][hidden]{display:none!important}
+@media(max-width:620px){.ccia-av-root .ccia-av-heading{padding-bottom:19px}.ccia-av-root .ccia-av-heading h1{font-size:43px}}
+
+@media(max-width:1120px){.ccia-av-list{grid-template-columns:1fr}.ccia-av-teacher{gap:15px}}
+@media(max-width:700px){.ccia-av-root{padding:0 8px}.ccia-av-teacher{align-items:flex-start;flex-wrap:wrap}.ccia-av-rating{width:100%;justify-content:space-between}.ccia-av-card-top{align-items:flex-start}.ccia-av-form-columns{grid-template-columns:1fr}.ccia-av-pick-stars label{font-size:34px}}
+@media(max-width:410px){.ccia-av-card-top{flex-direction:column}.ccia-av-rating{flex-wrap:wrap;justify-content:flex-start}.ccia-av-rating button{width:100%}.ccia-av-dialog{width:calc(100vw - 12px)}.ccia-av-form{padding:19px}}
+
+/* A classificação curricular mostra claramente as duas obrigatoriedades quando aplicável. */
+.ccia-av-badges{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 2px}
+.ccia-av-badges .ccia-av-pill{font-family:var(--av-ui-font)}

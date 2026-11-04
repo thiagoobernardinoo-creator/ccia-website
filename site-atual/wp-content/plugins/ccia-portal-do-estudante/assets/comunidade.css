@@ -1,0 +1,96 @@
+/* CCIA Biblioteca V1.3: reputação, interações e monitoria; sem alterar a identidade base. */
+.ccia-mat .ccia-com-profile-link{font-size:12px;font-weight:750;color:var(--m-blue);text-decoration:none;margin-left:auto}
+.ccia-mat .ccia-mat-topline{flex-wrap:wrap}
+.ccia-mat .ccia-com-author{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:11px;color:var(--m-muted)}
+.ccia-mat .ccia-com-author a{font-weight:750;color:var(--m-blue);text-decoration:none}
+.ccia-mat .ccia-com-author a:hover{text-decoration:underline}
+.ccia-mat .ccia-com-avatar{width:22px;height:22px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;color:var(--m-blue);background:#ebf1f8;border-radius:50%;font-size:13px}
+.ccia-mat .ccia-com-monitor{display:inline-flex;background:#f5eafa;color:#613d80;padding:3px 7px;border-radius:4px;font-size:10px;font-weight:800}
+.ccia-mat .ccia-com-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:3px}
+.ccia-mat .ccia-com-actions button{font-size:12px;font-weight:750;color:var(--m-blue);border:1px solid var(--m-border);border-radius:5px;background:#fff;padding:6px 9px;cursor:pointer}
+.ccia-mat .ccia-com-actions button:hover{border-color:#8ba6c5}
+.ccia-mat .ccia-com-actions button.is-on{background:#fceef0;color:var(--m-red);border-color:#eebfc4}
+.ccia-mat .ccia-com-actions button:disabled{opacity:.65;cursor:progress}
+.ccia-com-discussion{box-sizing:border-box;background:#fff;color:#14213b;border:1px solid #dce2ea;border-radius:10px;padding:18px;width:min(680px,calc(100vw - 24px));max-height:90dvh;overflow-y:auto;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ccia-com-discussion::backdrop{background:rgba(6,24,43,.6)}
+.ccia-com-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border-bottom:1px solid #e4e9ef;padding-bottom:12px}
+.ccia-com-dialog-head h3{font-family:Georgia,serif;font-size:23px;margin:0;line-height:1.15;letter-spacing:-.02em}
+.ccia-com-dialog-head>button{border:1px solid #dce2ea;background:#fff;font-size:22px;border-radius:5px;line-height:1;min-width:32px;height:32px;cursor:pointer}
+.ccia-com-comment-list{margin:0 0 14px;max-height:44vh;overflow-y:auto}
+.ccia-com-comment{padding:13px 0;border-bottom:1px solid #e9edf3}
+.ccia-com-comment-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ccia-com-comment-header time{font-size:11px;color:#64708b}
+.ccia-com-comment p{font-size:13px;line-height:1.55;margin:8px 0;color:#24384f;overflow-wrap:anywhere}
+.ccia-com-report-inline{display:flex;align-items:end;gap:8px;flex-wrap:wrap}
+.ccia-com-report-inline label{font-size:11px;color:#64708b;display:flex;gap:5px;align-items:center}
+.ccia-com-report-inline select{font-size:11px!important;min-height:28px!important;width:auto!important;padding:3px 5px!important}
+.ccia-com-report-inline button{font-size:11px;color:#64708b;border:0;background:transparent;padding:5px;cursor:pointer;text-decoration:underline}
+.ccia-com-empty{font-size:12px;color:#64708b;margin:14px 0}
+.ccia-com-comment-form{background:#f7f8fb;border:1px solid #dce2ea;border-radius:7px;padding:12px}
+.ccia-com-comment-form label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:750}
+.ccia-com-comment-form label span{font-size:11px;font-weight:400;color:#64708b}
+.ccia-com-comment-form textarea{display:block;border:1px solid #cbd4df;border-radius:5px;resize:vertical;padding:9px;max-width:100%;width:100%;min-height:72px;font-size:13px;font-family:inherit}
+.ccia-com-form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:9px}
+.ccia-com-form-actions button{padding:7px 11px;border:1px solid #dce2ea;background:#fff;color:#14213b;border-radius:5px;font-size:12px;font-weight:750;cursor:pointer}
+.ccia-com-form-actions button[type=submit]{color:#fff;background:#c72938;border-color:#c72938}
+.ccia-mat.ccia-com-profile .ccia-com-back{display:inline-block;color:var(--m-blue);font-size:12px;font-weight:750;margin-bottom:20px}
+.ccia-com-profile-subtitle{font-size:13px;color:#64708b}
+.ccia-com-stats{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.ccia-com-stats span{background:#f7f8fb;border:1px solid #dce2ea;border-radius:7px;padding:12px 16px;min-width:160px;font-size:12px}
+.ccia-com-stats span strong{display:block;font-size:24px;color:#14213b}
+.ccia-com-monitor-list{background:#f4f0fc;border:1px solid #e8dff6;border-radius:7px;padding:12px 16px;margin:12px 0}
+.ccia-com-monitor-list strong{font-size:12px;color:#593e7d}
+.ccia-com-monitor-list p{font-size:12px;margin:6px 0 0}
+.ccia-com-profile h3{font-size:17px;margin:20px 0 12px}
+.ccia-com-profile-materials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ccia-com-profile-materials article{border:1px solid #dce2ea;border-radius:7px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.ccia-com-profile-materials article strong{font-size:13px}
+.ccia-com-profile-materials article span{font-size:11px;color:#64708b}
+@media(max-width:650px){.ccia-com-profile-materials{grid-template-columns:1fr}.ccia-com-discussion{padding:12px}.ccia-com-dialog-head h3{font-size:20px}}
+
+/* CCIA 1.4 — identidades optativas, sem interferir nas fontes do portal. */
+.ccia-avatar-circle{--ccia-avatar-bg:#d8e7fa;display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--ccia-avatar-bg);overflow:hidden;vertical-align:middle;border:1px solid rgba(17,35,66,.10)}
+.ccia-avatar-circle img{display:block;width:83%;height:83%;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(24,40,61,.15))}
+.ccia-avatar-circle:has(img[src*="/ccia-perfis/"]) img{height:100%;width:100%;object-fit:cover;filter:none}
+.ccia-mat .ccia-com-author .ccia-com-avatar{width:27px;height:27px;border-radius:50%;padding:0;color:inherit;background:var(--ccia-avatar-bg);font-size:inherit}
+.ccia-mat .ccia-com-author{gap:8px}
+.ccia-profile-header{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:8px 0}
+.ccia-profile-header h2{margin:0!important}
+.ccia-avatar-large{width:76px;height:76px}
+.ccia-mat .ccia-com-edit-link{font-size:12px;font-weight:750;display:inline-block;margin-top:7px;color:var(--m-blue);text-decoration:underline;text-underline-offset:2px}
+.ccia-profile-editor{margin:18px 0 24px;padding:20px;border:1px solid #dce2ea;border-radius:10px;background:#f9fafc;color:#14213b;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.ccia-profile-form{display:grid;gap:12px;max-width:920px}
+.ccia-profile-form input[type=text],.ccia-profile-form select{font:inherit;font-size:14px;color:#14213b;border:1px solid #cbd4df;border-radius:6px;min-height:42px;max-width:100%;width:100%;padding:8px 10px;background:white;box-sizing:border-box}
+.ccia-profile-form input[type=file]{font-size:13px;max-width:100%}
+.ccia-profile-form label{font-size:13px;font-weight:700}
+.ccia-profile-name-row{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.ccia-profile-name-row label{flex:1;min-width:210px;display:grid;gap:5px}
+.ccia-profile-form button:not(.ccia-profile-controls button){border:1px solid #cbd4df;border-radius:6px;padding:11px 12px;background:#fff;color:#14213b;font-weight:700;font-size:12px;cursor:pointer}
+.ccia-profile-form button:hover{border-color:#7f9abf}
+.ccia-profile-hint{font-size:12px;color:#5c6c82;margin:0;line-height:1.5}
+.ccia-profile-form h3{font-family:Georgia,serif;font-size:20px;margin:10px 0 0}
+.ccia-profile-mode{display:flex;flex-wrap:wrap;gap:18px}
+.ccia-profile-mode label{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.ccia-profile-animal-chooser{display:grid;gap:12px}
+.ccia-profile-animal-chooser>label{max-width:250px;display:grid;gap:6px}
+.ccia-profile-animal-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-height:360px;overflow-y:auto;padding:3px}
+.ccia-profile-animal-choice{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 5px;border:1px solid #dce2ea;border-radius:8px;background:#fff;cursor:pointer;text-align:center;min-width:0}
+.ccia-profile-animal-choice:has(input:checked){border:2px solid #142f58;background:#f2f6fb;padding:9px 4px}
+.ccia-profile-animal-choice input{position:absolute;top:5px;right:5px;accent-color:#142f58}
+.ccia-profile-animal-choice>span:last-child{font-size:10px;overflow-wrap:anywhere;font-weight:650;line-height:1.25}
+.ccia-profile-animal-img{display:flex;align-items:center;justify-content:center;border-radius:50%;width:60px;height:60px;background:var(--ccia-avatar-bg)}
+.ccia-profile-animal-img img{width:86%;height:86%;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))}
+.ccia-profile-photo-chooser{display:grid;gap:7px;border:1px dashed #cbd4df;border-radius:8px;background:white;padding:12px}
+.ccia-profile-photo-chooser>label{display:grid;gap:8px}
+.ccia-profile-photo-chooser>p:first-child{display:flex;align-items:center;gap:10px;margin:0;font-size:12px}
+.ccia-profile-preview{background:#fff;padding:12px;border:1px solid #dce2ea;border-radius:8px;display:grid;gap:9px}
+.ccia-profile-preview>span{font-size:11px;color:#5c6c82;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.ccia-profile-preview-row{display:flex;align-items:center;gap:12px;overflow-wrap:anywhere}
+.ccia-profile-controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ccia-profile-controls button{background:#112a4d;color:#fff;border:0;border-radius:6px;font-size:13px;font-weight:700;padding:11px 18px;cursor:pointer}
+.ccia-profile-controls a{font-size:13px;color:#112a4d;font-weight:650}
+.ccia-profile-form input:focus-visible,.ccia-profile-form button:focus-visible,.ccia-profile-animal-choice:focus-within{outline:2px solid #c72938;outline-offset:2px}
+@media(max-width:720px){.ccia-profile-animal-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:440px){.ccia-profile-animal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ccia-profile-editor{padding:12px}.ccia-avatar-large{width:58px;height:58px}}
+
+.ccia-profile-editor [hidden]{display:none!important}

@@ -1,0 +1,102 @@
+<?php
+/** Cadastro inicial de referência, transcrito/sintetizado do portal Notion acessado em 01/11/2026.
+ * Não consulta Notion automaticamente e NÃO recria conteúdo ao atualizar o plugin.
+ */
+if (!defined('ABSPATH')) { exit; }
+function ccia_entidades_seed_rows() {
+  return array(
+    array(
+      'nome'=>'CCIA — Centro Acadêmico de Ciência da Computação e Ciência de Dados e IA', 'categoria'=>'Representação estudantil',
+      'resumo'=>'Representação, projetos e fortalecimento da comunidade de Computação e IA.',
+      'fundacao'=>'Como CCIA: 2026', 'duracao'=>'1 ano',
+      'email'=>'contato.ufsccia@gmail.com', 'instagram'=>'https://www.instagram.com/bisao_vermelho/',
+      'fonte'=>'https://app.notion.com/p/30e2593e1044801995dde4e933803ea4', 'destaque'=>'1',
+      'participacao'=>'Acompanhe os processos seletivos e avisos oficiais do CCIA nas redes sociais e nos grupos institucionais.',
+      'conteudo'=>'<h2>O que somos?</h2><p>O Centro Acadêmico da Computação e IA é a entidade de representação estudantil dos cursos de Ciência da Computação e Ciência de Dados e Inteligência Artificial da UFSCar Sorocaba. Atua na defesa de interesses dos estudantes, no diálogo com a universidade e na construção coletiva de melhorias.</p><h2>Frentes de atuação</h2><ul><li>Representação e diálogo institucional.</li><li>Comunicação com a comunidade acadêmica.</li><li>Organização de atividades, projetos e ações de extensão.</li><li>Gestão e transparência institucional.</li></ul><h2>Objetivo</h2><p>Fortalecer a comunidade de Computação e IA para que estudantes tenham voz, oportunidades e condições para se desenvolver.</p>',
+    ),
+    array(
+      'nome'=>'Raça Brisão', 'categoria'=>'Esportes e integração',
+      'resumo'=>'Atlética acadêmica: esportes, eventos e integração universitária.',
+      'fundacao'=>'2009', 'duracao'=>'Anual / semestral',
+      'instagram'=>'https://www.instagram.com/aaaracabrisao/',
+      'fonte'=>'https://app.notion.com/p/30e2593e104480368a3ec5eadb5cf788',
+      'participacao'=>'Acompanhe os canais oficiais para conhecer as modalidades, diretoria e próximos processos seletivos.',
+      'conteudo'=>'<h2>O que somos?</h2><p>A Raça Brisão é a associação atlética acadêmica vinculada à comunidade de Computação e IA da UFSCar Sorocaba, dedicada a esportes, integração e convivência universitária.</p><h2>Frentes</h2><ul><li>Esportes e participação em jogos universitários.</li><li>Eventos e atividades de integração.</li><li>Marketing, produtos e comunicação.</li><li>Ações sociais e acolhimento.</li></ul><h2>Objetivo</h2><p>Promover a prática esportiva, a integração e o sentimento de pertencimento entre estudantes.</p>',
+    ),
+    array(
+      'nome'=>'UFSKernel', 'categoria'=>'Tecnologia e projetos',
+      'resumo'=>'Grupo de estudos dedicado à construção de um sistema operacional.',
+      'fundacao'=>'2026', 'duracao'=>'1 semestre',
+      'email'=>'ufskernel@gmail.com', 'fonte'=>'https://app.notion.com/p/30c2593e104480fcad0af780e0ba6a8d',
+      'participacao'=>'Segundo a página original, a entrada ocorre participando de uma das primeiras reuniões semanais do semestre. Confirme o calendário atual com o grupo.',
+      'conteudo'=>'<h2>Objetivo</h2><p>Criar um sistema operacional do zero, com participantes organizados em grupos para desenvolver diferentes módulos ao longo dos semestres.</p><h2>Atividades</h2><p>Pesquisa, documentação e programação em linguagens de baixo ou alto nível, conforme o módulo em desenvolvimento.</p><h2>Benefícios</h2><p>Trabalho em equipe, conhecimento prático sobre sistemas operacionais e validação de horas de extensão conforme as regras da atividade.</p><h2>Afinidades</h2><p>Sistemas operacionais, algoritmos, estruturas de dados e arquitetura de processadores.</p><p><strong>Atenção:</strong> a página original indica que a atividade não é recomendada para calouros, por exigir autonomia e conhecimentos técnicos prévios. Confira as condições atuais com a organização.</p>',
+    ),
+    array(
+      'nome'=>'ImpactUFSCar', 'categoria'=>'Pesquisa e impacto',
+      'resumo'=>'Sistemas complexos, segurança de IA, dados e impacto social.',
+      'fundacao'=>'2026',
+      'duracao'=>'1 a 3 anos', 'email'=>'impactufscar@gmail.com',
+      'instagram'=>'https://www.instagram.com/impactufscar/', 'linkedin'=>'https://www.linkedin.com/company/impactufscar/',
+      'fonte'=>'https://app.notion.com/p/30c2593e104480e3a4b7facb3365803a',
+      'participacao'=>'O Notion descreve seleção em três fases: formulário, dinâmica de grupo e entrevista, seguida de formação trainee. Confirme edital e inscrições atuais nos canais oficiais.',
+      'conteudo'=>'<h2>Quem somos?</h2><p>Entidade estudantil fundada por estudantes de Economia da UFSCar, com proposta de capacitação interdisciplinar em ciência de sistemas complexos.</p><h2>Áreas</h2><ul><li>Segurança de inteligência artificial.</li><li>Pesquisa e mercado, incluindo finanças quantitativas.</li><li>Métricas e mensuração de impacto.</li><li>Formação acadêmica e programa trainee.</li></ul><h2>Público-alvo</h2><p>Estudantes de diferentes períodos, cursos e perfis interessados em resolver problemas reais integrando criatividade, dados e conhecimento científico.</p>',
+    ),
+    array(
+      'nome'=>'Artesanando', 'categoria'=>'Arte e impacto social',
+      'resumo'=>'Criação artesanal, bem-estar estudantil e atividades solidárias.',
+      'fundacao'=>'2026', 'duracao'=>'1 semestre',
+      'instagram'=>'https://www.instagram.com/artesanando.ufscar/',
+      'fonte'=>'https://app.notion.com/p/30d2593e1044803b9294d0d26a453446',
+      'participacao'=>'No registro do Notion, o processo de participação ainda estava em definição. Acompanhe os canais oficiais para novas informações.',
+      'conteudo'=>'<h2>O que somos?</h2><p>Iniciativa de atividades artesanais e sociais, voltada à criatividade, ao desenvolvimento de habilidades manuais e à qualidade de vida universitária.</p><h2>Objetivos</h2><p>Produzir peças artesanais, incluindo bichinhos de crochê para doação, e aproximar estudantes de experiências criativas, solidárias e de colaboração.</p><h2>Benefícios</h2><p>Aprendizado manual, convívio social, vivência solidária e possibilidades de horas de extensão conforme as regras da atividade.</p>',
+    ),
+    array(
+      'nome'=>'Maratona de Programação', 'categoria'=>'Programação competitiva',
+      'resumo'=>'Algoritmos, lógica e preparação para competições e entrevistas.',
+      'fundacao'=>'2011',
+      'duracao'=>'1 semestre', 'instagram'=>'https://www.instagram.com/mp.ufscar_so/',
+      'fonte'=>'https://app.notion.com/p/30c2593e1044809d82bfc9e45c3db775',
+      'participacao'=>'O registro original orienta entrar no grupo de comunicação e comparecer aos encontros. Consulte o Instagram para as instruções atuais.',
+      'conteudo'=>'<h2>O que somos?</h2><p>Atividade de extensão de programação competitiva na UFSCar Sorocaba que promove aprendizagem colaborativa de algoritmos e lógica, com trilhas para pessoas iniciantes e veteranas.</p><h2>Objetivos</h2><p>Preparar estudantes para competições e entrevistas na área de tecnologia, fortalecendo resolução de problemas e programação.</p><h2>Benefícios</h2><p>Experiência em competições, desenvolvimento técnico e participação em atividades de extensão, conforme os critérios institucionais.</p>',
+    ),
+    array(
+      'nome'=>'SeCoT', 'categoria'=>'Eventos e carreira',
+      'resumo'=>'Organização da Semana da Computação da UFSCar Sorocaba.',
+      'fundacao'=>'2008', 'duracao'=>'2 semestres',
+      'instagram'=>'https://www.instagram.com/secot.ufscar/',
+      'linkedin'=>'https://www.linkedin.com/company/secot-ufscar/',
+      'fonte'=>'https://app.notion.com/p/30d2593e1044805f9a0eefe6da01f6dd',
+      'participacao'=>'Segundo o Notion, a equipe costuma realizar seleção após a escolha da nova presidência. Verifique o anúncio oficial da edição vigente.',
+      'conteudo'=>'<h2>O que somos?</h2><p>Entidade responsável pela organização da Semana da Computação da UFSCar Sorocaba, com palestras, atividades e aproximação entre estudantes e empresas.</p><h2>Frentes</h2><ul><li>Marketing e comunicação.</li><li>Artes e design.</li><li>Relacionamento com empresas e negócios.</li><li>Desenvolvimento e apoio tecnológico.</li></ul><h2>Objetivo</h2><p>Criar oportunidades de aprendizado e networking e aproximar a comunidade acadêmica do mundo profissional.</p>',
+    ),
+    array(
+      'nome'=>'Beets Jr.', 'categoria'=>'Empresa júnior',
+      'resumo'=>'Vivência empresarial e desenvolvimento de projetos com clientes reais.',
+      'fundacao'=>'2018',
+      'duracao'=>'1 semestre (mínimo)', 'email'=>'contato@beetsjr.com.br',
+      'instagram'=>'https://www.instagram.com/beetsjr/', 'linkedin'=>'https://www.linkedin.com/company/beets-jr/',
+      'fonte'=>'https://app.notion.com/p/30d2593e104480b4a740f81921bfd9d2',
+      'participacao'=>'Segundo o registro do Notion, a Beets Jr. costuma realizar seleção no início do primeiro semestre letivo. Acompanhe seus canais para datas confirmadas.',
+      'conteudo'=>'<h2>Objetivo</h2><p>Proporcionar vivência empresarial a estudantes universitários, desenvolvendo gestão de projetos, trabalho em equipe, relacionamento com clientes e tomada de decisões.</p><h2>Benefícios</h2><p>Capacitações, experiência profissional, certificados e oportunidades de aprendizado em situações reais.</p><h2>Afinidades</h2><p>Interesse em negócios, tecnologia, liderança e disposição para colaborar ativamente com os projetos da empresa júnior.</p>',
+    ),
+    array(
+      'nome'=>'HackoonSpace', 'categoria'=>'Segurança e cultura hacker',
+      'resumo'=>'Comunidade hacker com encontros, projetos e troca de conhecimentos.',
+      'fundacao'=>'2019', 'duracao'=>'1 semestre (mínimo)',
+      'email'=>'hackoonspace@gmail.com', 'instagram'=>'https://www.instagram.com/hackoonspace/',
+      'linkedin'=>'https://www.linkedin.com/company/hackoonspace/',
+      'fonte'=>'https://app.notion.com/p/30d2593e10448058a9d9cc36d4024879',
+      'participacao'=>'A página original orienta inscrição pelo SIGA em Projeto HackoonSpace 1 ou 2 para participação com créditos; encontros abertos podem ter outras condições. Confirme com a equipe.',
+      'conteudo'=>'<h2>O que somos?</h2><p>Hackerspace da UFSCar Sorocaba dedicado a compartilhar conhecimento sobre cultura hacker e computação por meio de encontros, aulas, artigos, projetos e eventos.</p><h2>Objetivo</h2><p>Desmistificar a figura do hacker e oferecer espaço de estudo, produção e compartilhamento de conhecimento para pessoas de diferentes níveis de experiência.</p><h2>Afinidades</h2><p>Segurança da informação, tecnologia, cultura hacker, pesquisa, desenvolvimento e troca de ideias.</p><h2>Atividades</h2><p>Encontros, artigos, projetos, hackathons e competições de segurança, como CTFs, conforme as atividades do período.</p>',
+    ),
+    array(
+      'nome'=>'Maritacas GameDev', 'categoria'=>'Jogos e criação',
+      'resumo'=>'Produção colaborativa de jogos, narrativa, arte e game design.',
+      'fundacao'=>'2017', 'duracao'=>'1 a 2 semestres (por projeto)',
+      'email'=>'gamedevufscar@gmail.com', 'instagram'=>'https://www.instagram.com/maritacasgamedev/',
+      'fonte'=>'https://app.notion.com/p/30d2593e1044801a95bfdcb5b556e959',
+      'participacao'=>'O Notion informa formulários de inscrição no início do semestre para participar de projetos ou propor novos. Confira o calendário atualizado.',
+      'conteudo'=>'<h2>O que somos?</h2><p>Grupo de estudos e produção de jogos, que incentiva o aprendizado coletivo de game design, programação, arte 2D e 3D, composição musical, narrativa e coordenação de projetos.</p><h2>Objetivo</h2><p>Produzir jogos e compartilhar conhecimentos técnicos e culturais, com espaço para estudantes iniciantes e de diferentes áreas criativas.</p><h2>Atividades</h2><p>Desenvolvimento de projetos, jogatinas, participação em eventos e colaboração em equipes de supervisão de projetos, artes, marketing e eventos.</p><h2>Benefícios</h2><p>Experiência em projetos criativos, trabalho em equipe e possibilidades de horas de extensão conforme as regras institucionais.</p>',
+    ),
+  );
+}

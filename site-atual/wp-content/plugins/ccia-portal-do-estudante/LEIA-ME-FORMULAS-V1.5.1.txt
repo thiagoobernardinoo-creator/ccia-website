@@ -1,0 +1,26 @@
+CCIA — PORTAL DO ESTUDANTE V1.5.1 | FÓRMULAS COMPARTILHADAS
+
+Atualização baseada na V1.5.0 (não reinstala nem redefine usuários).
+
+O que foi acrescentado:
+- Na Calculadora de Notas de "Meu semestre", aparece uma seção compacta de fórmulas compartilhadas.
+- Quando não existe fórmula publicada: mensagem de biblioteca vazia, sem exemplos falsos.
+- Estudante logado e confirmado pode enviar proposta da sua fórmula pessoal; notas obtidas NÃO são compartilhadas.
+- Gestores revisam propostas em WordPress > Banco CCIA > Fórmulas de Notas.
+- Só depois da aprovação passa a existir uma fórmula compartilhada ativa para a disciplina.
+- O aluno escolhe explicitamente "Usar fórmula compartilhada"; suas notas existentes com nomes correspondentes são preservadas.
+- Alterações posteriores viram sugestões moderadas e versões anteriores permanecem registradas em rascunho.
+- "Reportar erro" envia relato aos gestores sem retirar automaticamente a fórmula do ar.
+- Aprovação pode creditar 15 BitSão (a critério do gestor), via plugin Banco CCIA V1.0.3.
+
+IMPORTANTE: este módulo NÃO altera o meta de notas já usado pela calculadora V0.9.1.
+As fórmulas compartilhadas usam tipos de conteúdo não públicos do WordPress. O Banco armazena pontuação separadamente.
+
+Testes recomendados, antes de usar com alunos:
+1. Conta de teste A: cadastrar e salvar fórmula particular em Meu semestre; sugerir publicação.
+2. Gestor: revisar a proposta em Banco CCIA > Fórmulas de Notas; conferir condições; aprovar e escolher se cabe pontuação.
+3. Conta de teste B: mesma disciplina, consultar e aplicar a fórmula sem sobrescrever seus próprios dados de notas.
+4. Conta de teste B: reportar erro, gestor receber e encerrar relato.
+5. Verificar saldo BitSão do aluno A e impedir recompensa repetida por reenvio do mesmo pedido.
+
+Não usar em produção sem esses testes. A publicação oficial deve seguir o critério das respectivas disciplinas/professores.

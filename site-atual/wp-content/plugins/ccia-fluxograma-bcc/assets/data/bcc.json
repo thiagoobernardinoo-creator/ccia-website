@@ -1,0 +1,405 @@
+{
+  "curso": "Bacharelado em Ciência da Computação (BCC)",
+  "universidade": "UFSCar Sorocaba",
+  "perfis": [
+    {
+      "numero": 1,
+      "creditos": 20
+    },
+    {
+      "numero": 2,
+      "creditos": 26
+    },
+    {
+      "numero": 3,
+      "creditos": 26
+    },
+    {
+      "numero": 4,
+      "creditos": 26
+    },
+    {
+      "numero": 5,
+      "creditos": 26
+    },
+    {
+      "numero": 6,
+      "creditos": 26
+    },
+    {
+      "numero": 7,
+      "creditos": 22
+    },
+    {
+      "numero": 8,
+      "creditos": 20
+    },
+    {
+      "numero": 9,
+      "creditos": 25
+    }
+  ],
+  "eixos": [
+    {
+      "id": "f",
+      "nome": "Fundamentos da Computação",
+      "curto": "Fundamentos Comp.",
+      "css": "fund"
+    },
+    {
+      "id": "m",
+      "nome": "Matemática",
+      "curto": "Matemática",
+      "css": "mat"
+    },
+    {
+      "id": "s",
+      "nome": "Contexto Social e Profissional",
+      "curto": "Social e Prof.",
+      "css": "soc"
+    },
+    {
+      "id": "n",
+      "nome": "Ciências da Natureza",
+      "curto": "Ciências da Natureza",
+      "css": "nat"
+    },
+    {
+      "id": "t",
+      "nome": "Tecnologia da Computação",
+      "curto": "Tecnologia Comp.",
+      "css": "tec"
+    },
+    {
+      "id": "o",
+      "nome": "Optativas e Extensão",
+      "curto": "Optativas e Extensão",
+      "css": "neu"
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "cd",
+      "nome": "Circuitos Digitais",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "lcd",
+      "nome": "Laboratório de Circuitos Digitais",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ip",
+      "nome": "Introdução à Programação",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "lp",
+      "nome": "Laboratório de Programação",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "lm",
+      "nome": "Lógica Matemática",
+      "perfil": 1,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "ga",
+      "nome": "Geometria Analítica e Álgebra Linear",
+      "perfil": 1,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "aoc",
+      "nome": "Arq. e Org. de Computadores",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ed",
+      "nome": "Estruturas de Dados",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "md",
+      "nome": "Matemática Discreta",
+      "perfil": 2,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "fg",
+      "nome": "Física Geral 1",
+      "perfil": 2,
+      "eixo": "n",
+      "optativa": 0
+    },
+    {
+      "id": "c1",
+      "nome": "Cálculo Diferencial e Integral 1",
+      "perfil": 2,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "ot2",
+      "nome": "Optativa Formação Tecnológica",
+      "perfil": 2,
+      "eixo": "t",
+      "optativa": 1
+    },
+    {
+      "id": "ex2",
+      "nome": "Atividades de Extensão",
+      "perfil": 2,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "so",
+      "nome": "Sistemas Operacionais",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "eda",
+      "nome": "Estruturas de Dados Avançadas",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "poo",
+      "nome": "Programação Orientada a Objetos",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ies",
+      "nome": "Introdução à Eng. de Software",
+      "perfil": 3,
+      "eixo": "t",
+      "optativa": 0
+    },
+    {
+      "id": "c2",
+      "nome": "Cálculo Diferencial e Integral 2",
+      "perfil": 3,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "ot3",
+      "nome": "Optativa Formação Tecnológica",
+      "perfil": 3,
+      "eixo": "t",
+      "optativa": 1
+    },
+    {
+      "id": "ex3",
+      "nome": "Atividades de Extensão",
+      "perfil": 3,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "rc",
+      "nome": "Redes de Computadores",
+      "perfil": 4,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ori",
+      "nome": "Org. e Recuperação de Informação",
+      "perfil": 4,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "bd",
+      "nome": "Banco de Dados",
+      "perfil": 4,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "es",
+      "nome": "Engenharia de Software",
+      "perfil": 4,
+      "eixo": "t",
+      "optativa": 0
+    },
+    {
+      "id": "ie",
+      "nome": "Informática, Ética e Sociedade",
+      "perfil": 4,
+      "eixo": "s",
+      "optativa": 0
+    },
+    {
+      "id": "pe",
+      "nome": "Probabilidade e Estatística",
+      "perfil": 4,
+      "eixo": "m",
+      "optativa": 0
+    },
+    {
+      "id": "ex4",
+      "nome": "Atividades de Extensão",
+      "perfil": 4,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "tc",
+      "nome": "Teoria da Computação",
+      "perfil": 5,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ia",
+      "nome": "Inteligência Artificial",
+      "perfil": 5,
+      "eixo": "t",
+      "optativa": 0
+    },
+    {
+      "id": "pg",
+      "nome": "Processamento Gráfico",
+      "perfil": 5,
+      "eixo": "s",
+      "optativa": 0
+    },
+    {
+      "id": "ot5",
+      "nome": "Optativa Formação Tecnológica",
+      "perfil": 5,
+      "eixo": "t",
+      "optativa": 1
+    },
+    {
+      "id": "oc5",
+      "nome": "Optativa Formação Complementar",
+      "perfil": 5,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "ex5",
+      "nome": "Atividades de Extensão",
+      "perfil": 5,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "paa",
+      "nome": "Projeto e Análise de Algoritmos",
+      "perfil": 6,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "lpg",
+      "nome": "Linguagens de Programação",
+      "perfil": 6,
+      "eixo": "f",
+      "optativa": 0
+    },
+    {
+      "id": "ot6",
+      "nome": "Optativa Formação Tecnológica",
+      "perfil": 6,
+      "eixo": "t",
+      "optativa": 1
+    },
+    {
+      "id": "oc6",
+      "nome": "Optativa Formação Complementar",
+      "perfil": 6,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "ex6",
+      "nome": "Atividades de Extensão",
+      "perfil": 6,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "comp",
+      "nome": "Compiladores",
+      "perfil": 7,
+      "eixo": "t",
+      "optativa": 0
+    },
+    {
+      "id": "ot7",
+      "nome": "Optativa Formação Tecnológica",
+      "perfil": 7,
+      "eixo": "t",
+      "optativa": 1
+    },
+    {
+      "id": "ex7",
+      "nome": "Atividades de Extensão",
+      "perfil": 7,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "pac",
+      "nome": "Pesquisa Acadêmica em Computação",
+      "perfil": 8,
+      "eixo": "s",
+      "optativa": 0
+    },
+    {
+      "id": "oc8",
+      "nome": "Optativa Formação Complementar",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "ac8",
+      "nome": "Atividades Complementares",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1
+    },
+    {
+      "id": "tcc",
+      "nome": "Atividades de Conclusão de Curso",
+      "perfil": 9,
+      "eixo": "s",
+      "optativa": 0
+    },
+    {
+      "id": "sc",
+      "nome": "Seminários de Computação",
+      "perfil": 9,
+      "eixo": "s",
+      "optativa": 0
+    }
+  ],
+  "observacao": "Componentes de perfil e eixo baseados no fluxograma fornecido. Pré-requisitos são um mapeamento preliminar da figura, não validação oficial."
+}

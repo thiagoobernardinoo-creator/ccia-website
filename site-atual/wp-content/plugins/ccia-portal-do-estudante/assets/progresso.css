@@ -1,0 +1,79 @@
+/* CCIA Portal do Estudante — Progresso V0.3.1, isolado das páginas públicas. */
+.ccia-conta-dashboard{max-width:1090px;margin:0 auto;padding:0 12px 48px}
+.ccia-conta-dashboard>.ccia-conta{max-width:unset;margin:24px auto}
+.ccia-progresso{color:#142645;background:#fff;border:1px solid #e7eaf0;border-radius:24px;padding:30px 32px;margin:24px auto 38px;box-shadow:0 14px 42px rgba(21,39,71,.08);font-family:inherit}
+.ccia-progresso h2{font-size:clamp(26px,3vw,36px);line-height:1.2;margin:8px 0 12px;color:#0d2549}
+.ccia-progresso>p{line-height:1.55;max-width:850px;margin:12px 0 20px}
+.ccia-prog-switch{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 20px}
+.ccia-prog-switch a{display:inline-flex;align-items:center;padding:12px 18px;border-radius:12px;text-decoration:none;border:1px solid #d6dce7;font-weight:800;color:#193761;background:#f8fafc;font-size:.94rem}
+.ccia-prog-switch a.active{background:#0b2347;color:#fff;border-color:#0b2347}
+.ccia-prog-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 16px}
+.ccia-prog-metric{border:1px solid #e2e8f0;background:#f8fafc;padding:17px;border-radius:14px}
+.ccia-prog-metric-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:.88rem;color:#354960;margin-bottom:11px}
+.ccia-prog-metric-head strong{color:#132e54}
+.ccia-prog-metric-head span{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:.83rem}
+.ccia-prog-track{border-radius:100px;background:#d9e2f0;height:10px;overflow:hidden}
+.ccia-prog-track>span{height:100%;display:block;background:#c93740;transition:width .2s ease;border-radius:100px}
+.ccia-prog-note{font-size:.75rem;line-height:1.45;color:#5b6d82;margin:9px 0 0}
+.ccia-prog-disclaimer{font-size:.84rem;color:#52637a;background:#f4f6fa;border-left:3px solid #2b4e83;padding:11px 14px}
+.ccia-prog-preview,.ccia-conta .ccia-progresso-preview{font-size:.9rem;background:#fff2d6;padding:12px 14px;border-left:4px solid #c68a20}
+.ccia-prog-saved{background:#edf8f0;border:1px solid #b5dbbf;color:#23563a;padding:12px 15px;border-radius:10px;font-weight:750}
+.ccia-prog-section{margin-top:18px;border:1px solid #dfe4ec;border-radius:14px;overflow:hidden}
+.ccia-prog-section>summary{cursor:pointer;padding:18px 20px;background:#f4f6fa;display:flex;gap:8px;justify-content:space-between;align-items:center;font-weight:800;color:#173054;list-style:none}
+.ccia-prog-section>summary::-webkit-details-marker{display:none}
+.ccia-prog-section>summary:after{content:'⌄';font-size:1.1rem;color:#587092}
+.ccia-prog-section[open]>summary:after{transform:rotate(180deg)}
+.ccia-prog-section>summary small{font-weight:500;color:#61748e;margin-left:auto}
+.ccia-prog-items{padding:12px 18px 18px}
+.ccia-prog-items h3{font-size:1rem;color:#b12d37;text-transform:none;margin:18px 0 8px}
+.ccia-prog-item{display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #eef0f4;padding:12px 0}
+.ccia-prog-item:last-child{border-bottom:0}
+.ccia-prog-item-copy{display:flex;flex-direction:column;gap:3px;min-width:0;line-height:1.3}
+.ccia-prog-item-copy strong{font-size:.94rem;font-weight:650;color:#152d50}
+.ccia-prog-item-copy small{font-size:.77rem;color:#64748b}
+.ccia-prog-actions{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.97);backdrop-filter:blur(7px);padding:14px 0 6px;margin-top:14px;border-top:1px solid #e5e8ed}
+.ccia-prog-actions p{font-size:.85rem;color:#63728a;margin:0}
+.ccia-prog-actions button{border:0;border-radius:10px;background:#c93740;padding:14px 20px;font:inherit;font-weight:800;color:#fff;cursor:pointer;flex-shrink:0}
+.ccia-prog-actions button:hover{background:#ab2b34}
+
+/* V0.3 — pesquisa e filtros visuais acessíveis nas disciplinas. */
+.ccia-prog-section:not([open]) .ccia-prog-filterbar{display:none}
+.ccia-prog-filterbar{display:grid;grid-template-columns:minmax(260px,1fr) auto;gap:12px 16px;align-items:center;padding:18px 18px 12px;border-bottom:1px solid #e7eaf0;background:#fbfcfe}
+.ccia-prog-search{display:flex;align-items:center;min-width:0;position:relative;margin:0}
+.ccia-prog-search-icon{position:absolute;left:13px;display:flex;align-items:center;color:#52719a;pointer-events:none}
+.ccia-prog-search input{box-sizing:border-box;width:100%;height:46px;padding:11px 14px 11px 43px;border:1px solid #bfcddd;background:#fff;border-radius:11px;font:inherit;font-size:.95rem;color:#0e284a;outline:none;box-shadow:0 2px 6px rgba(23,49,82,.04)}
+.ccia-prog-search input::placeholder{color:#667b94;opacity:1}
+.ccia-prog-search input:focus-visible,.ccia-prog-filter-select select:focus-visible{border-color:#2762a5;outline:3px solid rgba(56,128,208,.18);outline-offset:0}
+.ccia-prog-filter-options{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.ccia-prog-filter-select{margin:0;display:block}
+.ccia-prog-filter-select select{height:46px;max-width:210px;border-radius:11px;border:1px solid #c6d1df;padding:0 33px 0 11px;background:#fff;color:#193859;font:inherit;font-size:.86rem;cursor:pointer}
+.ccia-prog-filter-meta{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:25px;color:#61738c;font-size:.83rem}
+.ccia-prog-clear{padding:4px 8px;border:0;background:transparent;color:#ae303b;font:inherit;font-weight:750;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ccia-prog-clear[hidden],.ccia-prog-noresults[hidden],.ccia-prog-item[hidden],.ccia-prog-items h3[hidden]{display:none!important}
+.ccia-prog-noresults{padding:25px 12px;text-align:center;color:#556b85;font-size:.93rem}
+@media(max-width:850px){.ccia-prog-filterbar{grid-template-columns:1fr}.ccia-prog-filter-options{width:100%}.ccia-prog-filter-select{flex:1 1 150px}.ccia-prog-filter-select select{width:100%;max-width:unset}}
+@media(max-width:520px){.ccia-prog-filter-options{display:grid;grid-template-columns:1fr}.ccia-prog-filterbar{padding:14px 12px}.ccia-prog-search input{font-size:16px}}
+
+/* V0.3.1 — dois botões de situação, sem salvar manualmente. */
+.ccia-prog-item-controls{display:flex;flex-direction:column;gap:4px;align-items:flex-end;flex-shrink:0}
+.ccia-prog-status-buttons{display:inline-flex;gap:7px;align-items:center;flex-wrap:wrap}
+.ccia-prog-state{border:1px solid #c9d4e4;border-radius:10px;padding:9px 12px;min-height:40px;min-width:98px;color:#334c70;background:#fff;cursor:pointer;font:inherit;font-size:.86rem;font-weight:700;transition:background .15s,border-color .15s}
+.ccia-prog-state:hover{border-color:#7c99bd;background:#f5f8fd}
+.ccia-prog-state:focus-visible{outline:3px solid #93bdf9;outline-offset:2px}
+.ccia-prog-state[data-ccia-state="aprovada"][aria-pressed="true"]{color:#175739;border-color:#58a988;background:#e2f4e9}
+.ccia-prog-state[data-ccia-state="reprovada"][aria-pressed="true"]{color:#9b2932;border-color:#df8d96;background:#fce8eb}
+.ccia-prog-item-saved{font-size:.73rem;min-height:1em;color:#52725d;font-weight:600}
+.ccia-prog-pending .ccia-prog-item-saved{color:#6a7486}
+.ccia-prog-actions{position:sticky;bottom:0;padding:13px 16px;margin-top:16px;border:1px solid #e4e8f0;border-radius:12px;background:rgba(255,255,255,.98);box-shadow:0 5px 18px rgba(10,33,65,.06);z-index:5}
+.ccia-prog-actions [data-ccia-sync-status]{font-size:.89rem;font-weight:650;color:#29563b}
+.ccia-prog-actions [data-ccia-sync-status][data-sync="saving"]{color:#506981}
+.ccia-prog-actions [data-ccia-sync-status][data-sync="error"]{color:#a52936}
+.ccia-prog-actions [data-ccia-retry]{font-size:.83rem;padding:10px 13px;background:#bb323e}
+.ccia-prog-actions [data-ccia-retry][hidden]{display:none}
+@media(max-width:720px){.ccia-prog-item-controls{align-items:stretch;width:100%}.ccia-prog-status-buttons{display:grid;grid-template-columns:1fr 1fr;width:100%}.ccia-prog-state{min-width:0}.ccia-prog-item-saved{align-self:flex-end}.ccia-prog-actions{gap:8px}}
+/* V1.5 — Mostrar disciplinas só após pesquisa/filtro ou comando explícito. */
+.ccia-prog-filter-actions{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ccia-prog-show-all{font:inherit;font-size:.82rem;font-weight:750;color:#15416c;border:1px solid #b6c9dd;background:#f2f6fc;border-radius:8px;padding:8px 11px;cursor:pointer}
+.ccia-prog-show-all:hover{background:#e5effa}
+.ccia-prog-show-all:focus-visible{outline:3px solid #93bdf9;outline-offset:2px}
+.ccia-prog-show-all[hidden]{display:none!important}

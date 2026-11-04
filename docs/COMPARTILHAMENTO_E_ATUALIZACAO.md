@@ -1,51 +1,32 @@
-# Compartilhamento e sincronização — CCIA
+# Como compartilhar e executar o CCIA — 04/11/2026
 
-## 1. Ver o site como visitante, sem hospedagem paga
+## A versão atual já foi enviada ao GitHub
 
-O **WordPress Studio** oferece prévias temporárias da instalação local:
+O snapshot sanitizado mais recente do tema, dos nove plugins próprios e dos recursos gráficos foi versionado em [`site-atual/`](../site-atual/). A pasta [`CCIA_site_primeira_implementacao/`](../CCIA_site_primeira_implementacao/) é histórica.
 
-1. Abra o WordPress Studio e selecione o site atual do CCIA.
-2. Clique em **Share** (Compartilhar).
-3. Faça login na conta WordPress.com, caso seja solicitado.
-4. Clique em **Create preview**.
-5. Abra e teste a URL gerada **sem sessão administrativa** antes de enviá-la ao revisor.
+**Não publicar** o ZIP original do Studio ou seus arquivos de configuração local/banco de dados.
 
-A prévia dura sete dias após a última atualização e pode ser atualizada pelo mesmo painel. Consulte a [documentação do WordPress Studio](https://developer.wordpress.com/docs/developer-tools/studio/preview-sites/).
+## Compartilhar com um colaborador
 
-**Importante:** uma prévia exposta publicamente não deve conter usuários de produção, dados pessoais, segredos, tokens, credenciais SMTP ou permissões administrativas abertas.
+O repositório permanece **privado**. Para acesso ao código: abra o GitHub → **Settings → Collaborators → Add people** e convide o login GitHub da pessoa. O acesso fica sujeito à aceitação do convite.
 
-## 2. Dar acesso ao código privado
+A pessoa pode clonar o projeto e usar as instruções em [`site-atual/README.md`](../site-atual/README.md) para iniciar o WordPress com Docker.
 
-No GitHub: **Settings → Collaborators and teams** (ou **Collaborators**) → **Add people**. Convide pelo usuário GitHub ou e-mail. Quem receber acesso poderá clonar o repositório e revisar as alterações.
+## Para a pessoa navegar pelo site completo, sem instalar
 
-## 3. Exportar o WordPress Studio atual
+A última instalação continua no computador do responsável, no **WordPress Studio**. É necessário criar a prévia lá:
 
-No WordPress Studio: selecione o site → abra o **menu do site** (ícone de globo ou botão direito) → **Export → Export site** → salve o arquivo `.zip`.
+1. Abrir WordPress Studio e selecionar o site CCIA.
+2. Clicar em **Share → Create preview** e autenticar, se necessário.
+3. Abrir a URL em janela anônima e conferir como visitante.
+4. Compartilhar o link gerado. As prévias são temporárias e dependem do serviço WordPress Studio.
 
-Documentação: [Importar e exportar](https://developer.wordpress.com/pt-br/docs/ferramentas-de-desenvolvedor/studio/importar-exportar/).
+Sem esse passo, o GitHub mostra o **código**, não oferece um site WordPress executando banco de dados. O acesso ao computador/conta do Studio não está disponível a esta integração do GitHub.
 
-### Não enviar a exportação bruta ao GitHub
+## Privacidade e limitações
 
-A exportação completa pode conter `wp-config.php`, configuração local, banco de dados, e-mails, nomes e outros dados pessoais. Ela deve ser tratada apenas como backup temporário e **higienizada antes de compartilhar**.
+O snapshot GitHub não inclui a base SQL, usuários, avaliações privadas, registros de horas, provas armazenadas no servidor, credenciais SMTP, `wp-config.php` ou a pasta `uploads/`.
 
-Para uma entrega de código, extrair e versionar principalmente:
-- `wp-content/themes/<tema-CCIA>/`;
-- `wp-content/plugins/<plugins-personalizados-CCIA>/`;
-- ativos necessários e autorizados;
-- instruções de inicialização e `.env.example` sem senhas reais.
+Uma instalação de desenvolvimento gerada pelo `compose.yaml` inicia com banco vazio. Para reprodução visual fiel é necessário criar uma base de demonstração fictícia/anonimizada e instalar as dependências adicionais, se aplicável.
 
-Não publicar `wp-config.php`, `.env`, `sql/`, `wp-content/uploads` com dados privados, ou conteúdo protegido por direitos autorais.
-
-Para uma demonstração reproduzível, preparar separadamente um **banco de demonstração anonimizado e inspecionado**, sem dados reais de estudantes.
-
-## 4. Critérios para considerar o repositório atualizado
-
-- [ ] Conferir os arquivos finais do tema instalado no Studio.
-- [ ] Conferir todas as versões dos plugins próprios atualmente ativados.
-- [ ] Sincronizar código, sem credenciais.
-- [ ] Adicionar instruções de instalação fiel e dados fictícios autorizados para demonstração.
-- [ ] Validar navegação, tema, plugins e permissões em um ambiente limpo.
-- [ ] Testar compartilhamento com usuário GitHub convidado.
-- [ ] Opcional: criar a prévia de sete dias pelo Studio para apresentação visual.
-
-**Estado atual:** código da primeira implementação no GitHub; snapshot completo do Studio ainda não fornecido.
+Antes de divulgar publicamente, conferir direitos de uso das imagens/marcas de entidades e submeter o código a testes de segurança de produção.

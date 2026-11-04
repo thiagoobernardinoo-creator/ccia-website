@@ -1,0 +1,72 @@
+/* CCIA · Biblioteca Colaborativa V1.1 — componentes isolados, cores/tipografia padrão da Grade Curricular. */
+.ccia-mat{--m-navy:#14213b;--m-red:#c72938;--m-blue:#17436f;--m-muted:#64708b;--m-border:#dce2ea;max-width:1280px;margin:0 auto 50px;padding:0 6px;color:var(--m-navy);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px;line-height:1.48}
+.ccia-mat *{box-sizing:border-box}
+.ccia-mat :is(input,select,button,textarea){font:inherit;letter-spacing:normal}
+.ccia-mat :is(a,button,input,textarea,select):focus-visible{outline:3px solid #87b9ec;outline-offset:2px}
+.ccia-mat-intro{margin:0 0 23px}
+.ccia-mat-eyebrow{display:block;font-size:11px;font-weight:800;color:var(--m-red);letter-spacing:.11em;text-transform:uppercase;margin:0 0 8px}
+.ccia-mat h2{font-family:var(--ccia-bcc-heading-font,Georgia,"Times New Roman",serif);font-size:clamp(30px,3vw,46px);line-height:1.1;letter-spacing:-.035em;margin:0 0 11px;color:var(--m-navy);font-weight:700}
+.ccia-mat-dot{color:var(--m-red)}
+.ccia-mat-intro>p{font-size:14px;color:var(--m-muted);margin:0}
+.ccia-mat-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 13px}
+.ccia-mat-topline>strong{font-size:13px}
+.ccia-mat .ccia-mat-button{display:inline-flex;align-items:center;justify-content:center;background:var(--m-red);color:#fff;border:1px solid var(--m-red);border-radius:5px;min-height:36px;padding:8px 13px;text-decoration:none;font-weight:750;cursor:pointer;line-height:1.2;font-size:13px}
+.ccia-mat .ccia-mat-button:hover{background:#ac2130}
+.ccia-mat-filters{display:flex;align-items:end;flex-wrap:wrap;gap:9px;background:#f7f8fb;border:1px solid var(--m-border);padding:13px;border-radius:8px;margin:0 0 16px}
+.ccia-mat-filters label{display:flex;flex-direction:column;min-width:170px;flex:1;gap:4px;font-size:12px;font-weight:750;color:var(--m-navy)}
+.ccia-mat-filters label:first-child{flex:1.3}
+.ccia-mat :is(input[type=search],input[type=text],input[type=url],select,textarea){width:100%;max-width:100%;background:#fff;border:1px solid #cbd4df;border-radius:5px;padding:9px 10px;min-height:38px;color:var(--m-navy);font-size:13px;box-shadow:none}
+.ccia-mat-filters .ccia-mat-search-button{min-height:38px}
+.ccia-mat-clear{font-size:12px;color:var(--m-blue);text-decoration:underline;margin-bottom:10px}
+.ccia-mat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:stretch}
+.ccia-mat-card{background:#fff;border:1px solid var(--m-border);border-radius:8px;padding:16px;min-width:0;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 6px rgba(10,26,43,.025)}
+.ccia-mat-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ccia-mat-pill{font-size:10px;background:#eaf1f8;color:var(--m-blue);padding:4px 7px;border-radius:4px;font-weight:750}
+.ccia-mat-course{font-size:10px;color:var(--m-muted);font-weight:700}
+.ccia-mat-card h3{font-size:17px;line-height:1.26;letter-spacing:normal;color:var(--m-navy);font-weight:800;margin:0;overflow-wrap:anywhere;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ccia-mat-card :is(p){margin:0}
+.ccia-mat-subject{font-size:12px;font-weight:700;color:#3c597b}
+.ccia-mat-description{font-size:12px;color:var(--m-muted);line-height:1.5}
+.ccia-mat-card-foot{border-top:1px solid #edf0f4;padding-top:10px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px}
+.ccia-mat-card-foot>span{color:var(--m-muted);font-weight:650}
+.ccia-mat-card-foot a{color:var(--m-blue);font-weight:800;text-decoration:none}
+.ccia-mat-card-foot a:hover{text-decoration:underline}
+.ccia-mat-empty{padding:25px;border:1px solid var(--m-border);border-radius:7px;background:#fff;color:var(--m-muted);font-size:13px}
+.ccia-mat-alert{padding:11px 13px;background:#eef4fa;color:var(--m-blue);border-left:3px solid var(--m-blue);border-radius:4px;font-size:13px;margin:0 0 15px}
+.ccia-mat-pages{display:flex;align-items:center;justify-content:center;gap:15px;padding:18px 0;font-size:12px;color:var(--m-muted)}
+.ccia-mat-pages a{color:var(--m-blue);font-weight:700}
+.ccia-mat-mine{margin-top:25px;border-top:1px solid var(--m-border);padding-top:15px}
+.ccia-mat-mine h3{font-size:15px;margin:0 0 8px;color:var(--m-navy);font-family:system-ui,sans-serif}
+.ccia-mat-mine-list p{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;padding:9px 0;border-bottom:1px solid #edf0f4;margin:0}
+.ccia-mat-mine-list p span{color:var(--m-muted);font-weight:650}
+.ccia-mat-dialog{box-sizing:border-box;border:1px solid var(--m-border);border-radius:10px;padding:0;max-width:calc(100vw - 24px);width:min(580px,calc(100vw - 24px));max-height:calc(100dvh - 22px);overflow-y:auto;color:var(--m-navy);background:#fff;box-shadow:0 22px 70px rgba(7,24,46,.26);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ccia-mat-dialog::backdrop{background:rgba(6,24,43,.62)}
+.ccia-mat-submit{padding:22px 24px}
+.ccia-mat-dialog-title,.ccia-mat-preview-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 16px}
+.ccia-mat-dialog-title h3{font-size:24px;margin:0;color:var(--m-navy);font-family:Georgia,serif;line-height:1.2}
+.ccia-mat-dialog-title button,.ccia-mat-preview-head button{border:1px solid #d7dfe7;border-radius:5px;background:#fff;cursor:pointer;color:var(--m-navy);font-size:22px;width:34px;height:34px;line-height:1}
+.ccia-mat-submit>label,.ccia-mat-fields-2 label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:730;color:var(--m-navy);margin:0 0 12px}
+.ccia-mat-fields-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ccia-mat-submit label small{color:var(--m-muted);font-weight:400}
+.ccia-mat-submit input[type=file]{background:#f7f8fb;border:1px solid var(--m-border);padding:10px;border-radius:5px;width:100%;font-size:12px}
+.ccia-mat-submit .ccia-mat-legal{display:flex;flex-direction:row;align-items:start;font-weight:400;gap:9px;color:#34465d;line-height:1.4;font-size:12px}
+.ccia-mat-legal input{margin:3px 0 0;flex-shrink:0}
+.ccia-mat-note{font-size:11px;color:var(--m-muted);margin:4px 0 15px}
+.ccia-mat-form-actions{display:flex;justify-content:flex-end;gap:9px;align-items:center}
+.ccia-mat-secondary{background:#fff;border:1px solid var(--m-border);border-radius:5px;padding:8px 11px;color:var(--m-navy);font-weight:700;cursor:pointer}
+.ccia-mat-hp{position:absolute!important;left:-99999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.ccia-mat-preview{width:min(950px,calc(100vw - 20px));height:min(90dvh,900px);overflow:hidden}
+.ccia-mat-preview-head{margin:0;align-items:center;padding:13px 16px;border-bottom:1px solid var(--m-border)}
+.ccia-mat-preview iframe{width:100%;height:calc(100% - 110px);border:0;background:#f6f7f9}
+.ccia-mat-preview-actions{height:47px;border-top:1px solid var(--m-border);display:flex;align-items:center;justify-content:flex-end;gap:18px;padding:0 16px}
+.ccia-mat-preview-actions a{color:var(--m-blue);font-size:12px;font-weight:750;text-decoration:none}
+.ccia-mat [hidden]{display:none!important}
+@media (max-width:750px){.ccia-mat-grid{grid-template-columns:1fr}.ccia-mat-filters{align-items:stretch}.ccia-mat-filters label{min-width:100%}.ccia-mat-filters .ccia-mat-search-button{width:100%}.ccia-mat-fields-2{grid-template-columns:1fr}.ccia-mat-submit{padding:17px}.ccia-mat-intro h2{font-size:30px}}
+
+/* Denúncia discreta, sem banners adicionais nem mudança na grade. */
+.ccia-mat .ccia-mat-report-trigger{font:inherit;font-size:12px;font-weight:700;color:#536783;background:transparent;border:0;padding:4px 5px;cursor:pointer;text-decoration:underline;text-underline-offset:2px;margin-left:auto}
+.ccia-mat .ccia-mat-report-trigger:hover{color:var(--m-red)}
+.ccia-mat-report-form{padding:22px 24px}
+.ccia-mat-report-form>p{font-size:13px;line-height:1.45;color:#485875;margin:0 0 14px}
+.ccia-mat-report-form>label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:750;margin-bottom:13px}
+.ccia-mat-report-form .ccia-mat-note{font-size:11px;color:var(--m-muted);font-weight:400}

@@ -1,0 +1,20 @@
+CCIA — Portal do Estudante V1.1.1 — Biblioteca Colaborativa: publicação e denúncias
+
+ATUALIZAÇÃO
+WordPress → Plugins → Adicionar plugin → Enviar plugin; escolha o ZIP e use “Substituir a versão atual”. Nunca desinstale o plugin existente.
+
+O QUE MUDA
+- Envio de PDF ou link permitido por estudantes institucionais verificados (e administradores) é publicado após salvamento seguro, sem moderação prévia.
+- Cada material publicado exibe botão “Denunciar”, com motivo e observação opcional.
+- Relatos são privados e associados internamente ao autor para prevenir abuso.
+- Painel Materiais CCIA abre na fila Denúncias, com decisões Ocultar material e Descartar denúncia.
+- Ocultar preserva o registro e arquivo criptografado. Aba Ocultados permite restaurar; administradores podem excluir definitivamente.
+- Denúncias encerradas ficam na aba Resolvidas para auditoria.
+- Registros pendentes de versões anteriores não são publicados automaticamente; continuam em “Pendentes antigas”.
+- Sem alteração da Biblioteca de Provas Antigas (que mantém moderação prévia).
+
+SEGURANÇA E CUIDADOS
+- Rate limit: até 12 uploads/h por estudante; até 8 denúncias/h e uma denúncia pendente por material/usuário.
+- O sistema confere extensão/assinatura/MIME do PDF e guarda os arquivos criptografados; isso NÃO substitui um antivírus nem garante segurança de PDFs e links. Recomenda-se antivírus, política de remoção rápida e proteção contra spam antes do lançamento público.
+- Antes de migrar, preservar wp-content/ccia-materiais-criptografados e os salts originais do WordPress.
+- Perfis e comentários ainda serão desenvolvidos.

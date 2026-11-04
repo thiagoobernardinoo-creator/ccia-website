@@ -1,0 +1,30 @@
+/* CCIA v0.8.0 — faltas pessoais, discretas dentro de Meu Semestre. */
+.ccia-meu-semestre .ccia-faltas{border:1px solid #dce5f0;border-radius:10px;background:#f8fafd;overflow:hidden;color:var(--sem-navy);margin:0}
+.ccia-meu-semestre .ccia-faltas>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:11px 12px;min-height:42px}
+.ccia-meu-semestre .ccia-faltas>summary::-webkit-details-marker{display:none}
+.ccia-meu-semestre .ccia-faltas>summary:after{content:'⌄';font:700 1rem system-ui,sans-serif;color:#57708d;margin-left:auto}
+.ccia-meu-semestre .ccia-faltas[open]>summary:after{content:'⌃'}
+.ccia-meu-semestre .ccia-faltas-summary-title{font-size:.77rem;font-weight:800;color:#223f63}
+.ccia-meu-semestre .ccia-faltas-pill{padding:4px 7px;border-radius:6px;background:#e9f0fb;color:#244368;font-size:.68rem;font-weight:750}
+.ccia-meu-semestre .ccia-faltas-summary-status{font-size:.68rem;color:#61758d}
+.ccia-meu-semestre .ccia-faltas.is-limit .ccia-faltas-pill{background:#fff1dd;color:#8e550b}
+.ccia-meu-semestre .ccia-faltas.is-over-limit .ccia-faltas-pill{background:#fff0f1;color:#ad263b}
+.ccia-meu-semestre .ccia-faltas[open]>summary{border-bottom:1px solid #dee6f0;background:#f2f6fc}
+.ccia-meu-semestre .ccia-faltas-body{padding:12px 13px 13px}
+.ccia-meu-semestre .ccia-faltas-help{font-size:.73rem;line-height:1.52;color:#58708e;margin:0 0 12px}
+.ccia-meu-semestre .ccia-faltas-settings{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;margin-bottom:10px}
+.ccia-meu-semestre .ccia-faltas-settings label{display:flex;flex-direction:column;gap:5px;font-size:.7rem;font-weight:750;color:#344e6e}
+.ccia-meu-semestre .ccia-faltas-settings input{min-width:0;width:100%;height:36px;box-sizing:border-box;border-radius:7px;border:1px solid #cbd7e7;background:#fff;padding:5px 9px;color:#122e53;font:500 .82rem system-ui,sans-serif}
+.ccia-meu-semestre .ccia-faltas-settings button{grid-column:1/-1;justify-self:start;min-height:34px;padding:6px 12px;border-radius:7px;background:#19355b;color:#fff;border:1px solid #19355b;font-weight:750;font-size:.71rem}
+.ccia-meu-semestre .ccia-faltas-result{background:#fff;border:1px solid #e0e7f1;border-radius:8px;padding:10px 11px;margin:9px 0 11px;display:flex;flex-direction:column;gap:5px}
+.ccia-meu-semestre .ccia-faltas-result strong{font-size:.73rem;line-height:1.45;color:#1e3d62}
+.ccia-meu-semestre .ccia-faltas-result small{font-size:.68rem;line-height:1.45;color:#657993}
+.ccia-meu-semestre .ccia-faltas.is-limit .ccia-faltas-result{border-color:#e4c28c;background:#fffaf0}
+.ccia-meu-semestre .ccia-faltas.is-over-limit .ccia-faltas-result{border-color:#efbcc4;background:#fff6f7}
+.ccia-meu-semestre .ccia-faltas-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.ccia-meu-semestre .ccia-faltas-buttons button{min-height:34px;min-width:0;padding:6px 8px;border-radius:7px;background:#fff;border:1px solid #ced9e7;color:#264463;font-weight:750;font-size:.72rem}
+.ccia-meu-semestre .ccia-faltas-buttons button:nth-child(-n+2){background:#e9f0fa;border-color:#bbcbdf;color:#11375d}
+.ccia-meu-semestre .ccia-faltas-buttons button:disabled,.ccia-meu-semestre .ccia-faltas-settings button:disabled{opacity:.6;cursor:wait}
+.ccia-meu-semestre .ccia-faltas-feedback{font-size:.7rem;min-height:1em;color:#365b87;margin:9px 0 0}
+.ccia-meu-semestre .ccia-faltas-disclaimer{font-size:.64rem;line-height:1.5;color:#75869a;margin:11px 0 0}
+@media(max-width:480px){.ccia-meu-semestre .ccia-faltas>summary{gap:6px}.ccia-meu-semestre .ccia-faltas-summary-status{width:100%}}

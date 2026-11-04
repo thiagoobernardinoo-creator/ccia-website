@@ -1,0 +1,89 @@
+/* CCIA V0.7.1 — Meu Semestre: cartões em andamento + catálogo recolhido. */
+.ccia-meu-semestre{--sem-navy:#101e39;--sem-red:#d32636;--sem-border:#dde4ef;background:#fff;border:1px solid #e3e8f0;box-shadow:0 14px 42px rgba(21,39,71,.07);border-radius:22px;margin:26px auto 32px;padding:30px 32px;color:var(--sem-navy);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.ccia-sem-header{padding:0 0 18px;border-bottom:1px solid var(--sem-border)}
+.ccia-sem-eyebrow{display:block;font-size:10px;font-weight:750;letter-spacing:.14em;color:#617493;text-transform:uppercase}
+.ccia-sem-header h2{font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(33px,4.2vw,56px)!important;font-weight:720;line-height:1.06;letter-spacing:-.055em;margin:9px 0 12px;color:var(--sem-navy)}
+.ccia-sem-dot{color:var(--sem-red)}
+.ccia-sem-header p{font-size:.92rem;line-height:1.55;color:#53667d;max-width:790px;margin:0}
+.ccia-meu-semestre button{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;cursor:pointer}
+.ccia-sem-settings{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
+.ccia-sem-settings label{display:flex;flex-direction:column;gap:6px;color:#3d5572;font-weight:700;font-size:.78rem}
+.ccia-sem-settings select{appearance:auto;height:42px;border:1px solid #cad5e2;border-radius:8px;background:#fff;min-width:190px;color:#152e51;font:500 .86rem system-ui,sans-serif;padding:0 11px}
+.ccia-sem-view{height:42px;background:var(--sem-navy);color:#fff;border:1px solid var(--sem-navy);border-radius:8px;padding:0 19px;font-weight:750;font-size:.83rem}
+.ccia-sem-view:hover{background:#1f3c66}
+.ccia-sem-overview{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;background:#f2f6fc;border:1px solid #e2eaf7;padding:11px 14px;border-radius:9px;font-size:.82rem;margin:15px 0}
+.ccia-sem-overview strong{color:var(--sem-red);font-size:1.1rem}
+.ccia-sem-sync{color:#4b607d;font-size:.77rem}
+/* Visão principal: somente as disciplinas cursadas neste semestre. */
+.ccia-sem-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.ccia-sem-card{min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:14px;border:1px solid #dfe6f0;border-left:4px solid #1d3c66;background:#fff;border-radius:13px;padding:17px 16px;box-shadow:0 3px 14px rgba(18,37,65,.035)}
+.ccia-sem-card-heading{min-width:0}
+.ccia-sem-card-kicker{display:inline-block;color:#476b94;font-size:.66rem;letter-spacing:.075em;font-weight:800;text-transform:uppercase;margin-bottom:7px}
+.ccia-sem-card-heading h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:1rem!important;line-height:1.35!important;font-weight:760!important;letter-spacing:-.015em!important;margin:0 0 5px!important;color:var(--sem-navy)!important}
+.ccia-sem-card-heading p{font-size:.75rem;line-height:1.45;margin:0;color:#657791}
+.ccia-sem-card-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.ccia-sem-card-actions button{min-height:34px;border:1px solid #ced9e5;background:#fff;color:#264463;font-weight:700;font-size:.73rem;border-radius:7px;padding:6px 9px}
+.ccia-sem-card-actions .ccia-sem-approved{color:#196043;background:#ecf7f0;border-color:#b9ddc7}
+.ccia-sem-card-actions .ccia-sem-failed{color:#a33840;background:#fff2f2;border-color:#f0cbd0}
+.ccia-sem-card-actions button:hover{filter:brightness(.96)}
+.ccia-sem-card-actions button:disabled{opacity:.55;cursor:wait}
+.ccia-sem-zero{border:1px dashed #cad7e7;border-radius:12px;padding:22px 16px;text-align:center;background:#f8fbff;margin:16px 0;color:#203f65}
+.ccia-sem-zero strong{font-size:.91rem}
+.ccia-sem-zero p{margin:5px 0 0;color:#667994;font-size:.8rem}
+/* Catálogo só aparece quando aberto pelo estudante. */
+.ccia-sem-picker{margin:20px 0 4px;border:1px solid #d4dfeb;border-radius:11px;overflow:hidden;background:#fbfcff}
+.ccia-sem-picker>summary{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;list-style:none;cursor:pointer;color:#143254;padding:15px 17px;font-size:.87rem;font-weight:800}
+.ccia-sem-picker>summary::-webkit-details-marker{display:none}
+.ccia-sem-picker>summary span{display:flex;gap:10px;align-items:center}
+.ccia-sem-picker>summary span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sem-red)}
+.ccia-sem-picker>summary small{color:#6c7c91;font-weight:500;font-size:.75rem}
+.ccia-sem-picker[open]>summary{border-bottom:1px solid #dfe7f1;background:#f1f5fb}
+.ccia-sem-picker-body{padding:15px}
+.ccia-sem-filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.ccia-sem-search{flex:1 1 270px;display:block}
+.ccia-sem-search input{width:100%;box-sizing:border-box;height:42px;border:1px solid #c9d4e3;border-radius:9px;background:#fff;padding:9px 13px;font:400 .85rem system-ui,sans-serif;color:var(--sem-navy)}
+.ccia-sem-filterbuttons{display:flex;gap:6px;flex-wrap:wrap}
+.ccia-sem-filterbuttons button{min-height:36px;border:1px solid #cbd6e3;border-radius:7px;background:#fff;color:#203c60;font-size:.75rem;font-weight:750;padding:7px 10px}
+.ccia-sem-filterbuttons button.is-active{background:var(--sem-navy);border-color:var(--sem-navy);color:#fff}
+.ccia-sem-list{max-height:360px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #e2e6ed;border-radius:9px;background:#fff}
+.ccia-sem-group{padding:10px 15px}
+.ccia-sem-group+.ccia-sem-group{border-top:1px solid var(--sem-border)}
+.ccia-sem-group h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:.81rem!important;font-weight:800!important;color:var(--sem-navy)!important;margin:4px 0 6px!important}
+.ccia-sem-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #edf0f4}
+.ccia-sem-item:last-child{border-bottom:0}
+.ccia-sem-item-name{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ccia-sem-item-name strong{font-size:.82rem;line-height:1.35;font-weight:650;color:#162d4c}
+.ccia-sem-item-name small{font-size:.7rem;color:#64758c}
+.ccia-sem-item button{white-space:nowrap;flex:0 0 auto;border:1px solid #ccd6e3;border-radius:6px;background:#fff;color:#19385d;font-size:.73rem;font-weight:750;padding:7px 11px;min-width:90px}
+.ccia-sem-item button:hover{background:#eff5fc}
+.ccia-sem-item button:disabled{opacity:.55;cursor:wait}
+.ccia-sem-empty{padding:18px;color:#63768c;font-size:.82rem}
+.ccia-sem-footnote{font-size:.76rem;color:#62758e;line-height:1.55;margin:14px 0 0}
+.ccia-sem-locked{margin:20px 0;padding:20px;border:1px solid #dce5f0;background:#fff;border-radius:12px;color:#152f54}
+.ccia-meu-semestre :is(button,input,select,summary):focus-visible{outline:3px solid rgba(44,119,193,.3);outline-offset:2px}
+@media(max-width:850px){.ccia-sem-cards{grid-template-columns:1fr}}
+@media(max-width:700px){.ccia-meu-semestre{padding:22px 17px;border-radius:15px}.ccia-sem-header h2{font-size:39px!important}.ccia-sem-settings label{flex:1 1 135px}.ccia-sem-settings select{min-width:0;width:100%}.ccia-sem-view{flex:1 1 100%}.ccia-sem-filters{align-items:stretch}.ccia-sem-search{flex-basis:100%}.ccia-sem-filterbuttons{width:100%}.ccia-sem-item{align-items:flex-start}.ccia-sem-item button{min-width:0}.ccia-sem-picker>summary{align-items:flex-start}}
+
+/* V1.0.1 — professor escolhido ao cadastrar a disciplina, reutilizado no calendário. */
+.ccia-sem-prof{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:9px;color:#49688b;font-size:.75rem}
+.ccia-sem-prof button{background:#f3f7fc;color:#173a62;border:1px solid #dbe5f1;border-radius:6px;padding:4px 8px;font-size:.7rem;font-weight:700}
+.ccia-sem-prof-dialog{border:1px solid #d5dfec;border-radius:16px;padding:27px;width:min(450px,calc(100% - 36px));max-width:calc(100% - 36px);box-shadow:0 22px 70px #0b1f3b48;background:#fff;color:#152f53;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.ccia-sem-prof-dialog::backdrop{background:rgba(9,22,46,.52)}
+.ccia-sem-prof-eyebrow{font-size:.62rem;font-weight:800;letter-spacing:.15em;color:#d32636}
+.ccia-sem-prof-dialog h3{font:750 1.65rem/1.2 Georgia,"Times New Roman",serif!important;letter-spacing:-.03em!important;margin:9px 0 7px!important;color:#101e39!important}
+.ccia-sem-prof-dialog p{font-size:.8rem;color:#60728a;margin:0 0 17px}
+.ccia-sem-prof-dialog label{display:flex;flex-direction:column;gap:6px;font-size:.78rem;font-weight:750;color:#233c60}
+.ccia-sem-prof-dialog input{width:100%;box-sizing:border-box;border:1px solid #c5d3e2;border-radius:8px;padding:11px 12px;font:500 .9rem system-ui,sans-serif}
+.ccia-sem-prof-dialog .ccia-sem-prof-tip{margin:12px 0 17px;line-height:1.5}
+.ccia-sem-prof-buttons{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.ccia-sem-prof-buttons button{border-radius:7px;padding:9px 12px;border:1px solid #cbd7e5;background:#fff;color:#193655;font-weight:750;font-size:.8rem;cursor:pointer}
+.ccia-sem-prof-buttons [type=submit]{background:#112b4c;border-color:#112b4c;color:#fff}
+.ccia-sem-prof-dialog [data-sem-prof-msg]{margin:8px 0 0;min-height:14px;color:#ae2938}
+
+/* V1.0.2 — sugestões confirmáveis de docentes, sem vincular nomes ambíguos automaticamente. */
+.ccia-sem-prof-suggestions{border:1px solid #d7e3f1;background:#f5f8fd;border-radius:9px;padding:10px;margin-top:10px}
+.ccia-sem-prof-suggestions[hidden],.ccia-sem-prof-suggestions [hidden]{display:none!important}
+.ccia-sem-prof-suggestions strong{display:block;color:#234368;font-size:.73rem;margin-bottom:8px}
+.ccia-sem-prof-suggestions [data-sem-prof-choices]{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.ccia-sem-prof-suggestions .ccia-sem-prof-choice{border:1px solid #c9d8ea;background:#fff;border-radius:7px;padding:6px 10px;color:#163e6a;font-size:.77rem;font-weight:700}
+.ccia-sem-prof-suggestions [data-sem-prof-different]{background:transparent;border:0;color:#a73b45;text-decoration:underline;font-size:.7rem;text-align:left;padding:3px 0}

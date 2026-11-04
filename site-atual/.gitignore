@@ -1,0 +1,26 @@
+# Configurações e credenciais pessoais
+.env
+.env.*
+!.env.example
+wp-config.php
+**/wp-config.php
+**/wp-config-*.php
+*.sql
+*.sql.gz
+*.wpress
+*.pem
+*.key
+*.p12
+*.pfx
+# Banco real, mídias e backups sensíveis
+wp-content/uploads/
+wp-content/ccia-provas-criptografadas/
+backups/
+*.log
+# Cache e ferramentas
+**/cache/
+**/upgrade/
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db

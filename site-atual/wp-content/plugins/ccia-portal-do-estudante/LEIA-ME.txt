@@ -1,0 +1,297 @@
+CCIA — Portal do Estudante V0.6.3 | Avaliações compartilhadas BCC/BCDIA
+
+- Mesmo acervo de avaliações para matérias reconhecidamente comuns aos dois currículos.
+- A primeira integração reúne 11 disciplinas obrigatórias cuja ID e nome coincidem exatamente nos JSON dos fluxogramas instalados.
+- Optativas com nomes iguais, mas sem código/equivalência curricular confirmada, permanecem separadas por segurança.
+- Os filtros BCC / BCDIA permanecem e cada cartão indica obrigatoriedade em cada curso.
+- Dados antigos de avaliação e de progresso NÃO são apagados nem migrados. Avaliações V0.6.0–V0.6.2 são lidas por compatibilidade.
+- Uma avaliação por estudante + professor + disciplina compartilhada, mesmo quando enviada originalmente por outro curso.
+- Design V0.6.2 (tipografia, cabeçalho, estrelas e layout compacto) preservado.
+
+NOTA: Para liberar a área Acadêmico inteira só após login ou substituir o painel antigo da plataforma externa,
+isso requer alteração do plugin de integração do portal em uma etapa separada.
+
+CCIA — PORTAL DO ESTUDANTE V0.6.0
+BIBLIOTECA DE PROVAS COM ENVIO ESTUDANTIL E MODERAÇÃO DO CCIA
+
+INSTALAÇÃO / ATUALIZAÇÃO (SEM PERDER AS CONTAS)
+1. WordPress > Plugins > Adicionar plugin > Enviar plugin.
+2. Escolha o ZIP V0.5.4 e clique em Instalar agora.
+3. Escolha Substituir a versão atual pela enviada.
+4. NÃO exclua/desinstale o plugin. Contas, progresso e fluxogramas permanecem.
+
+CRIAR A PÁGINA DA BIBLIOTECA
+1. WordPress > Páginas > Adicionar nova.
+2. Título: Biblioteca de Provas Antigas.
+3. Adicione um bloco Shortcode com: [ccia_biblioteca_provas]
+4. Em Template, escolha o modelo que já funcionou nas páginas de teste
+   (Teste Fluxograma CCIA), caso o tema atual não exiba o conteúdo padrão.
+5. Publique e clique em Ver. Abra logado como administrador para testar localmente.
+
+COMO FUNCIONA
+- Estudantes com contas @estudante.ufscar.br CONFIRMADAS enviam um PDF de até 8 MB.
+- Também pode usar a conta de administrador para testes, sem ativar usuários fictícios.
+- O formulário pede curso, disciplina, ano, tipo (P1/P2/P3/P4/substitutiva etc), professor(a) obrigatório.
+- Cada envio fica com status AGUARDANDO ANÁLISE, sem download para outros estudantes.
+- Administradores do WordPress veem o menu Provas CCIA no painel.
+- Para delegar sem dar acesso de administrador: Usuários > editar usuário > função
+  'Revisor de Provas CCIA'. Essa função pode moderar materiais, não administrar o site.
+- Na fila, revise e clique Aprovar ou Recusar.
+- A biblioteca lista apenas arquivos aprovados, com busca e filtros por curso/ano/tipo.
+- Os PDFs não vão para a Biblioteca de Mídia pública. Prioriza pasta privada fora
+  da instalação WordPress, entregue apenas por endpoint autenticado após autorização.
+- NOVO V0.5.4: se o WordPress Studio não permitir escrita acima da instalação,
+  usa fallback com AES-256-GCM dentro de wp-content/ccia-provas-criptografadas.
+  Nessa pasta só ficam arquivos .bin criptografados (NUNCA PDFs legíveis), além
+  de regras adicionais de negação de acesso. A chave deriva dos salts do WordPress.
+- Envios recusados têm seu arquivo removido, preservando o registro e status do envio.
+
+ATENÇÃO / SEGURANÇA
+- Antes da publicação real, valide hospedagem, permissões e políticas de backup.
+  Prefira uma pasta privada FORA do diretório público do WordPress na hospedagem.
+  O fallback criptografado permite testes locais sem expor PDFs em texto claro.
+  NUNCA copie PDFs abertos para a Biblioteca de Mídia pública como alternativa.
+- Ao migrar/restaurar o site, preserve os arquivos .bin e os salts originais do
+  wp-config.php; alterar os salts pode impedir a recuperação dos PDFs criptografados.
+- Contas estudantis só têm acesso após confirmar e-mail; envio de e-mail ainda
+  precisa ser configurado/validado antes do lançamento público.
+- Não envie materiais com nome, RA, notas ou dados pessoais. Exija autorização
+  para compartilhamento. Revisores devem inspecionar cada arquivo antes de aprovar.
+- Todo arquivo aceito deve ser PDF, com até 8 MB. Não há antivírus nesta versão;
+  configure proteção e backups adequados na hospedagem antes de lançamento.
+- Não confundir cadastro de e-mail institucional com comprovação de matrícula ativa.
+- Esta versão não envia notificações de aprovação ou recusa por e-mail: o estudante
+  consulta o estado no histórico 'Meus envios recentes'.
+
+CONTINUIDADE
+- Os shortcodes [ccia_cadastro], [ccia_entrar], [ccia_minha_conta] e
+  [ccia_minha_graduacao] continuam funcionando.
+- Os dois fluxogramas e salvamento automático não são alterados.
+
+NOVIDADES V0.5.4 — PROFESSOR(A) OBRIGATÓRIO
+- O formulário agora exige o nome do professor. Mesmo que um navegador ignore
+  o campo obrigatório, o servidor não aceita envios sem ele.
+- A busca de provas aprovadas permite filtrar pelo nome do professor.
+- Na fila Provas CCIA, o revisor pode preencher/corrigir o nome do professor
+  antes de aprovar materiais enviados em versões antigas. Sem professor não aprova.
+- A prova que você já enviou continua aguardando análise; nenhum PDF, usuário
+  ou registro de progresso é removido na atualização.
+- Provas já aprovadas em versões anteriores permanecem aprovadas; revise-as
+  manualmente se alguma estiver sem nome do docente.
+
+NOVIDADES V0.5.4 — VISUALIZAÇÃO INTEGRADA DO PDF
+- "Visualizar" abre a prova aprovada dentro de uma janela no próprio portal.
+- O visualizador é nativo do navegador (Edge, Chrome etc.); nenhum Google Drive ou conta externa.
+- "Baixar PDF" continua disponível, mas não é obrigatório para ler a prova.
+- No modo de visualização, o WordPress envia o PDF com Content-Disposition: inline.
+- "Abrir em nova aba" é a alternativa se o navegador não conseguir mostrar o PDF no modal.
+- Na moderação, "Visualizar PDF" abre o arquivo em nova aba e "Baixar PDF" salva o arquivo.
+- Todas as verificações de sessão, confirmação institucional, nonce e aprovação permanecem.
+- O conteúdo continua privado e não entra na Biblioteca de Mídia pública.
+- A atualização não altera os dados dos estudantes nem as provas já cadastradas.
+- Observação: recursos de impressão/download no próprio visualizador do navegador
+  não podem ser bloqueados com segurança; o sistema não promete impedir cópias.
+
+NOVIDADE V0.5.4 — EXCLUSÃO PERMANENTE DE PROVAS
+- Administradores veem o botão “Excluir definitivamente” nas abas Aguardando, Aprovadas e Recusadas.
+- Confirme a exclusão na janela do navegador. A operação remove o arquivo privado e seu registro do banco de dados.
+- Revisores não possuem essa permissão; podem continuar aprovando e recusando.
+- Não altera os demais registros, usuários, contas ou progresso dos estudantes.
+- A exclusão definitiva não pode ser desfeita; backups existentes são independentes.
+
+=======================================================
+NOVIDADE V0.6.0 — AVALIAÇÃO DE MATÉRIAS (PRIMEIRA VERSÃO FUNCIONAL)
+=======================================================
+Esta atualização NÃO altera os bancos de provas, contas, perfis, fluxogramas,
+marcações existentes ou o plugin separado "CCIA — Acessos do Portal".
+
+1. Atualize o mesmo plugin CCIA — Portal do Estudante com o ZIP V0.6.0
+   usando Plugins > Adicionar plugin > Enviar plugin > Substituir a versão.
+   NÃO desinstale nem exclua o plugin anterior.
+2. Em Páginas > Adicionar nova, crie uma página chamada "Avaliação de Matérias".
+3. Insira um bloco Shortcode com exatamente [ccia_avaliacao_materias].
+4. Use o mesmo modelo de página que funciona para Minha Conta/Biblioteca,
+   caso o tema personalizado não mostre conteúdos de páginas comuns.
+5. Publique e abra logado como administrador para testar.
+6. No painel, acesse Avaliações CCIA para aprovar/recusar as contribuições.
+
+- BCC e BCDIA usam as mesmas disciplinas e IDs dos fluxogramas existentes.
+- Apenas quem marcou uma disciplina Aprovada ou Reprovada em Minha Graduação
+  pode enviar avaliação. A confirmação do histórico NÃO é feita pela UFSCar.
+- Avaliações são específicas de curso, disciplina e professor(a).
+- Dificuldade e qualidade de 1 a 5 estrelas; comentário opcional de até 1500 caracteres.
+- Uma avaliação por conta e combinação de disciplina/professor (edições
+  reutilizam a mesma avaliação e voltam ao estado Aguardando análise).
+- A lista e os comentários são visíveis só para contas institucionais confirmadas,
+  moderadores autorizados e administradores. Professores podem ter médias distintas.
+- Para cada avaliação PUBLICADA, exibe-se pseudônimo de animal criado
+  automaticamente; a equipe moderadora enxerga o autor real no painel.
+- A fila de moderação é separada da fila de provas.
+- Revisor de Avaliações CCIA é um papel dedicado, sem permissão de administrar
+  contas e plugins. Administradores têm acesso ao painel de moderação.
+- Comentários e identidades ficam armazenados no banco WordPress, sem
+  exposição em endpoints públicos REST/sitemaps.
+- Formulários e aprovações usam nonce, autorização no servidor e sanitização.
+- Há um limite inicial de 12 envios/edições por hora por usuário.
+
+IMPORTANTE: nesta etapa a página "Avaliação de Matérias" funciona de forma
+independente. A integração do seu botão dentro de "Acadêmico" e o bloqueio
+geral do menu Acadêmico para visitantes serão tratados NO PRÓXIMO PASSO,
+sem substituir nem expor os fluxogramas e dados pessoais.
+
+O envio de e-mail de confirmação continua uma pendência da configuração de
+hospedagem; esta atualização NÃO desativa verificação institucional.
+
+
+ATUALIZAÇÃO 0.6.1 — INTERFACE AVALIAÇÕES
+- Remove banner/hero não solicitado.
+- Cards compactos, grade 2 colunas em monitores largos, sem alterar a página WordPress.
+- Estrelas para média de dificuldade (vermelho) e qualidade (amarelo), com notas médias precisas complementares.
+- Formulário usa estrelas clicáveis e acessíveis (campos continuam 1 a 5).
+- Tipografia herdada do tema (sem nova fonte), cores CCIA.
+- Sem mudanças no banco de dados, autenticação, moderação, provas ou Minha Graduação.
+- Integração dos registros compartilhados entre BCC/BCDIA ainda será feita em versão específica (evita misturar migração de dados com ajuste visual).
+
+
+ATUALIZAÇÃO 0.6.2 — TIPOGRAFIA E CABEÇALHO:
+- Título editorial idêntico à Grade curricular BCC: Georgia, 66px máx., tracking -.064em e ponto vermelho.
+- Interface em system-ui para não herdar a fonte monoespaçada da página WordPress.
+- Esconde título automático duplicado da página no navegador sem alterar o modelo do site.
+- Nenhuma mudança em estrutura de dados, permissões, fluxo de avaliações ou currículos.
+
+--------------------------------------------------------------
+V0.7.0 — Meu Semestre (primeira entrega)
+--------------------------------------------------------------
+- Painel "Meu semestre." incorporado à página Minha Conta.
+- Shortcode opcional: [ccia_meu_semestre].
+- Seleção de período letivo (ano/1 ou ano/2) e curso BCC/BCDIA.
+- Seleção de disciplinas obrigatórias e optativas lidas dos fluxogramas instalados.
+- Busca, filtro por tipo e filtro das disciplinas selecionadas.
+- Salvamento individual automático via AJAX, com verificação de sessão, nonce,
+  pertencimento da disciplina ao currículo e isolamento por usuário.
+- Armazena dados em _ccia_meu_semestre_v1, separados por período e curso.
+- Não modifica _ccia_progresso_academico_v1, avaliações, provas ou tema.
+- As ferramentas de faltas, notas e calendário ainda não estão implementadas.
+
+Teste sugerido: selecionar uma disciplina, atualizar a página e conferir se o
+botão continua como "Cursando". Testar ainda curso e período diferente.
+
+
+V0.7.1 — Painel compacto Meu Semestre
+- Disciplinas cursadas exibidas em cartões; catálogo oculto até abrir Adicionar disciplina.
+- Aprovar/Reprovar uma disciplina em andamento grava em Minha Graduação e remove do semestre selecionado.
+- Retirar remove somente do semestre, sem afetar histórico.
+- Marcar aprovada/reprovada em Minha Graduação também remove a disciplina do semestre ativo.
+- Dados anteriores do V0.7.0 mantidos na mesma chave de usuário.
+
+--------------------------------------------------------------
+V0.8.0 — Contador de Faltas pessoal
+--------------------------------------------------------------
+- O contador fica recolhido dentro de cada cartão de Meu Semestre.
+- Configure manualmente o total de aulas previstas no semestre conforme o plano de ensino
+  e quantas aulas correspondem a um dia de aula (padrão: 2).
+- Registre +1 aula, +1 dia, -1 aula ou -1 dia para corrigir anotações.
+- Calcula limite estimado com 75% de frequência mínima (pode faltar até
+  floor(total de aulas / 4)). Exibe quantas faltas ainda cabem e alerta
+  quando o limite é atingido ou ultrapassado.
+- Dados salvos somente na conta autenticada, separados por período, curso e disciplina,
+  em _ccia_faltas_v1. Sem banco público ou acesso pela REST API.
+- Ao retirar ou finalizar uma matéria de Meu Semestre, o contador some junto do cartão;
+  o registro de faltas é preservado por período, para não perder informações pessoais.
+- A atualização não modifica o histórico de aprovações, avaliações ou PDFs.
+- São estimativas: as aulas e atividades efetivamente ministradas e a presença real
+  são registradas pelo docente conforme as regras da UFSCar.
+
+Teste sugerido: Em Minha Conta > Meu Semestre, abra Controle de faltas em uma
+matéria cursada. Defina 60 aulas e 2 aulas/dia. O limite deve ser 15 faltas.
+Clique +1 dia: deve mostrar 2 faltas e saldo de 13 aulas; atualize a página
+para conferir persistência. Clique -1 aula para corrigir: 1 falta e saldo 14.
+
+
+V0.9.0 — Calculadora de notas pessoal
+----------------------------------
+Em Minha Conta > Meu Semestre, abra Calculadora de notas dentro de cada disciplina.
+Cadastre avaliações (provas, listas, trabalhos), seus pesos e notas de 0 a 10; deixe em branco as notas futuras.
+O cálculo é uma MÉDIA PONDERADA (soma das notas vezes seus pesos dividida pela soma dos pesos).
+Mostra a média das avaliações realizadas, a contribuição já acumulada à média final
+e a média necessária nas avaliações pendentes para metas de 5,0 (referência PAC) e 6,0 (média direta).
+Permite simular a mesma nota em todas as avaliações faltantes sem salvá-la.
+A fórmula de cada disciplina pode ser diferente: este módulo não cobre fórmulas não lineares,
+exigências de mínimos por prova, arredondamentos locais, avaliação substitutiva nem critérios de PAC.
+Os dados são privados, por estudante, disciplina, curso e período, e persistem ao retirar a disciplina.
+Somente disciplinas em andamento aceitam alterações; o histórico de aprovadas/reprovadas não muda.
+O botão Salvar avaliações é obrigatório: cálculos de rascunhos não são salvos automaticamente.
+Mantenha a verificação de e-mail institucional obrigatória quando o site for ao ar.
+
+V0.9.1 — Calculadora por fórmula, cartões de notas e indicador compacto
+-------------------------------------------------------------------
+- Agora o aluno pode colar a fórmula da disciplina e clicar em "Gerar cartões e salvar".
+- Operações suportadas: +, -, *, /, parênteses, números com ponto ou vírgula decimal,
+  multiplicação implícita entre número e variável (0.4FF), condições "se P >= 5,5".
+- Exemplo:
+    P = (P1 + P2) / 2
+    T = (FI1 * 0.6 + FI2 * 0.4) * 0.6 + 0.4FF
+    NF = 0.7 * P + 0.3 * T se P >= 5,5
+    NF = 0.9 * P + 0.1 * T se P < 5,5
+- Os campos P1, P2, FI1, FI2 e FF surgem automaticamente e as notas são salvas
+  por conta, período, curso e disciplina. Os identificadores de variáveis são exibidos
+  em maiúsculas e as notas aceitam de 0 a 10.
+- Ao concluir todos os lançamentos, exibe apenas a nota final e um único indicador
+  (Passou pela média / Faixa de PAC / Abaixo de 5,0).
+- Enquanto houver notas pendentes, os valores necessários para atingir 5 ou 6 são
+  simulações pressupondo a MESMA nota em todas as pendentes. Fórmulas condicionais
+  podem não ser monotônicas; o resultado não substitui plano de ensino/controle oficial.
+- Existe o botão "Usar pesos simples" para preservar o modo anterior.
+- Registros da V0.9.0 são preservados sob _ccia_notas_v1; ao trocar de modo,
+  a fórmula e as avaliações anteriores são mantidas no registro moderno.
+- Nenhum shortcode, formulário de autenticação, avaliação de matérias ou biblioteca
+  de provas foi alterado.
+- O interpretador de fórmulas usa árvore de expressões, sem eval(), Function() ou PHP eval.
+- Limites: 18 linhas, 30 campos de nota, fórmulas até 2400 caracteres. Condições usam
+  comparações >, >=, <, <=, = ou ==. Não há suporte a funções trigonométricas,
+  raiz quadrada, potência ou funções condicionais complexas.
+
+---
+CCIA — V1.0.0 | CALENDÁRIO COMUNITÁRIO DE PROVAS E TRABALHOS
+
+INSTALAÇÃO: Envie este ZIP em Plugins > Adicionar plugin > Enviar plugin e escolha
+"Substituir a versão atual". Não desinstale a versão anterior. Os dados existentes
+(Minha Graduação, Meu Semestre, Contador de Faltas, Calculadora V0.9.1,
+Avaliação de Matérias e Biblioteca de Provas) não são alterados.
+
+LOCALIZAÇÃO: Minha Conta > Meu Semestre > Calendário acadêmico.
+O calendário usa o curso, o período e as disciplinas EM ANDAMENTO já selecionadas.
+
+COMO USAR
+1. Abra "Minhas turmas" e registre a turma de cada disciplina (ex.: Turma A — Prof. Silva).
+   Essa identificação deve coincidir com a utilizada pelos colegas; não é verificada
+   automaticamente pelo SIGA/UFSCar.
+2. Use "+ Adicionar data" e escolha a disciplina, o tipo (Prova, Trabalho,
+   Atividade), título, data e horário opcional.
+3. Escolha visibilidade:
+   - "Somente eu": apenas o autor vê a data.
+   - "Compartilhar com minha turma": vai para análise do CCIA; depois da aprovação,
+      aparece apenas para estudantes da mesma disciplina, período, curso e turma.
+4. Filtre datas por Todas, Turma ou Pessoais; navegue pelos meses.
+5. Uma data pessoal ou comunitária ainda pendente pode ser excluída pelo autor.
+   Uma data comunitária aprovada só pode ser removida pela moderação.
+
+MODERAÇÃO: Menu administrativo "Calendário CCIA". Administradores aprovam,
+recusam, reabrem ou movem para a lixeira. O calendário não mostra nome ou e-mail
+de quem enviou a data aos estudantes; a equipe moderadora pode ver os dados.
+
+SEGURANÇA: Não há exposição pública das datas por URL, REST ou WordPress Media.
+As operações usam autenticação, autorização, nonce e checagem no servidor das
+matérias selecionadas. O e-mail institucional precisa estar verificado antes de
+liberar o portal publicamente. Esta versão não envia notificações por e-mail.
+
+OBSERVAÇÕES: Datas compartilhadas não devem ser tratadas como comunicados
+oficiais. Confira o plano de ensino e os avisos da disciplina. As identificações
+de turma são digitadas pelos estudantes e podem variar; essa etapa deverá ser
+padronizada antes do lançamento público. Nesta versão, datas entre BCC e BCDIA
+não são fundidas automaticamente, mesmo quando a disciplina é equivalente;
+o compartilhamento de uma data exige curso e turma iguais.
+
+V1.0.1 — O professor é selecionado ao adicionar a disciplina em Meu Semestre, com edição no cartão. O calendário usa disciplina + professor para datas comunitárias, sem campo manual de turma. Registros legados permanecem preservados.
+
+V1.0.2 — Calendário aceita títulos com 1 a 100 caracteres (P1/P2). Professor: sugestões existentes por disciplina, filtragem de nomes semelhantes com confirmação explícita, sem unificação automática de pessoas diferentes. Os dados anteriores foram mantidos.

@@ -1,0 +1,43 @@
+CCIA — PORTAL DO ESTUDANTE V1.5.0 | PAINEL COMPACTO
+================================================
+Atualização construída sobre a V1.4.1 Nomes Únicos e Avatares.
+
+O QUE MUDOU
+- A página [ccia_minha_conta] agora mostra inicialmente cartões para:
+  Meu semestre, Minha graduação e Meu perfil.
+- A navegação por abas usa links normais, acessíveis e sem dependência de JavaScript.
+- Apenas o módulo aberto é renderizado em cada requisição (menos conteúdo na página).
+- Minha graduação: listas de componentes fixos e optativas fechadas por padrão.
+- Ao abrir cada lista, os itens só aparecem após pesquisa/filtro ou 'Ver todas'.
+- Meu perfil: avatar, pseudônimo, contribuições e Banco CCIA privado.
+- O Banco CCIA mostra 3 saldos e expande extrato, pedidos de certificado e recompensas.
+- O Banco também aparece, apenas para o titular, no perfil de colaborador acessado na biblioteca.
+- Consultas ao Banco reaproveitam o mesmo plugin/tabelas existentes (sem recriar saldos).
+- A V1.5 oculta automaticamente o shortcode independente [ccia_banco_ccia]
+  em páginas que também contenham [ccia_minha_conta], evitando duplicidade visual.
+
+COMO INSTALAR
+1. Não desative nem exclua o plugin Banco CCIA instalado.
+2. WordPress > Plugins > Adicionar plugin > Enviar plugin.
+3. Escolha o ZIP V1.5.0 e clique em 'Substituir a versão atual'.
+4. Mantenha apenas o shortcode [ccia_minha_conta] na página Minha conta.
+   Caso [ccia_banco_ccia] ainda esteja num bloco separado, a V1.5 o oculta
+   automaticamente nesta página; recomendamos apagar esse bloco quando puder.
+5. Abra a página Minha conta, atualize com Ctrl+F5 e teste as abas.
+
+CONFERÊNCIAS RECOMENDADAS
+- Visão geral: 3 cartões e 4 abas.
+- Meu semestre: selecione disciplina e confira cálculo de notas/faltas.
+- Minha graduação: listas inicialmente fechadas, busca, filtros e 'Ver todas'.
+- Meu perfil: três saldos, extrato e solicitações visíveis após expandir.
+- Em navegador com outra conta: perfil público não exibe os saldos de terceiros.
+- Verifique uma marcação pré-existente para confirmar persistência.
+
+DADOS / COMPATIBILIDADE
+- Não foram alteradas tabelas de banco, chaves de metadados, regras de login,
+  pseudônimos ou avatares.
+- O plugin separado 'CCIA — Áreas de Pesquisa e Banco de Horas' V1.0.0
+  deve permanecer ativo. Ele continua sendo a fonte de verdade dos saldos.
+- Sem integração nova de emissão oficial de certificados ou de calculadora geral.
+- Atualização local: arquivos verificados sintaticamente; o teste visual final
+  depende de abrir o site no WordPress ativo.

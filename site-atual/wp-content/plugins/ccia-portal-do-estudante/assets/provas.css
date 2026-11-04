@@ -1,0 +1,68 @@
+/* CCIA — Biblioteca de provas antigas V0.5: sem interferência no layout do portal. */
+.ccia-provas-library{--ccia-provas-ink:#152747;--ccia-provas-blue:#214d98;--ccia-provas-red:#ca3841;max-width:1180px;margin:38px auto 68px;padding:0 20px;color:var(--ccia-provas-ink);font-family:inherit;box-sizing:border-box}
+.ccia-provas-library *{box-sizing:border-box}
+.ccia-provas-header{max-width:780px;margin-bottom:26px}
+.ccia-provas-eyebrow{font-size:.75rem;color:var(--ccia-provas-red);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.ccia-provas-header h2,.ccia-provas-locked h2{font-size:clamp(1.7rem,3.5vw,2.8rem);line-height:1.12;letter-spacing:-.03em;margin:12px 0 16px}
+.ccia-provas-header p{color:#526178;font-size:1.06rem;line-height:1.55}
+.ccia-provas-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,1fr);gap:22px;align-items:start}
+.ccia-provas-section,.ccia-provas-locked{background:white;border:1px solid #e2e8f1;border-radius:18px;padding:26px;box-shadow:0 10px 36px rgba(25,42,69,.05)}
+.ccia-provas-section h3{font-size:1.36rem;margin:0 0 18px;color:#132545}
+.ccia-provas-section label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.85rem;color:#223452}
+.ccia-provas-section input[type=search],.ccia-provas-section input[type=number],.ccia-provas-section input[type=text],.ccia-provas-section input[type=file],.ccia-provas-section select,.ccia-provas-section textarea{max-width:100%;width:100%;padding:11px 12px;border:1px solid #ccd5e2;border-radius:10px;background:#fff;color:#1c3153;font:inherit;font-size:.93rem;line-height:1.4}
+.ccia-provas-section input:focus-visible,.ccia-provas-section select:focus-visible,.ccia-provas-section textarea:focus-visible,.ccia-provas-section button:focus-visible,.ccia-provas-section a:focus-visible{outline:3px solid #85b5f5;outline-offset:2px}
+.ccia-provas-search{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end;margin-bottom:20px}
+.ccia-provas-search label:first-of-type{grid-column:1/-1}
+.ccia-provas-search button,.ccia-provas-upload button{border:0;border-radius:10px;padding:12px 16px;background:var(--ccia-provas-blue);color:#fff;cursor:pointer;font:inherit;font-weight:700}
+.ccia-provas-upload button{background:var(--ccia-provas-red);margin-top:6px}
+.ccia-provas-upload button:disabled{opacity:.65;cursor:wait}
+.ccia-provas-clear{justify-self:center;align-self:center;color:#314b75;text-decoration:underline}
+.ccia-provas-count,.ccia-provas-muted{font-size:.88rem;color:#65738a;margin:0 0 16px}
+.ccia-provas-results{display:flex;flex-direction:column;gap:10px}
+.ccia-provas-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px;background:#f6f8fc;border:1px solid #e8edf5;border-radius:11px;min-width:0}
+.ccia-provas-row strong{display:block;font-size:.93rem;line-height:1.4;overflow-wrap:anywhere}
+.ccia-provas-row small{display:block;color:#65738a;margin-top:5px;line-height:1.4;font-size:.8rem}
+.ccia-provas-row a{white-space:nowrap;color:#214d98;font-weight:750;font-size:.85rem;text-decoration:none}
+.ccia-provas-row a:hover{text-decoration:underline}
+.ccia-provas-upload{display:flex;flex-direction:column;gap:14px}
+.ccia-provas-form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ccia-provas-optional{font-weight:400;color:#65738a;font-size:.78rem}
+.ccia-provas-upload .ccia-provas-consent{display:flex;flex-direction:row;align-items:flex-start;gap:8px;font-weight:500;line-height:1.55}
+.ccia-provas-consent input{width:17px;height:17px;flex-shrink:0;margin:3px 0 0}
+.ccia-provas-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.ccia-provas-notice,.ccia-prova-notice{padding:14px 17px;border-left:4px solid var(--ccia-provas-blue);background:#eaf1fa;border-radius:8px;margin:18px 0}
+.ccia-provas-empty{padding:18px;color:#64738b;background:#f6f8fc;border-radius:10px}
+.ccia-provas-my{margin-top:24px}
+.ccia-provas-status{font-size:.78rem;font-weight:700;color:#23496f;text-align:right;white-space:nowrap}
+.ccia-provas-pagination{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.ccia-provas-pagination a{display:inline-block;padding:6px 11px;border:1px solid #ccd5e2;border-radius:8px;text-decoration:none;color:#214d98}
+.ccia-provas-pagination a.is-active{background:#214d98;color:#fff}
+.ccia-provas-locked{max-width:660px;margin:0 auto}
+@media(max-width:840px){.ccia-provas-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.ccia-provas-library{margin:20px auto;padding:0 12px}.ccia-provas-section,.ccia-provas-locked{padding:18px}.ccia-provas-search{grid-template-columns:1fr}.ccia-provas-row{flex-direction:column;align-items:flex-start}.ccia-provas-status{white-space:normal}}
+
+.ccia-provas-required{font-weight:600;color:#a72a35;font-size:.78rem}
+.ccia-provas-search label:first-of-type{grid-column:1/-1}
+
+
+/* V0.5.3: leitura de PDFs dentro do portal, mantendo opção de download. */
+.ccia-provas-file-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px}
+.ccia-provas-file-actions a{display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;border-radius:9px;text-decoration:none;font-size:.83rem;font-weight:750;border:1px solid #d5dfee}
+.ccia-provas-file-actions .ccia-provas-view{background:#173a71;color:#fff;border-color:#173a71}
+.ccia-provas-file-actions .ccia-provas-view:hover{background:#214d98;text-decoration:none}
+.ccia-provas-file-actions .ccia-provas-download{background:#fff;color:#173a71}
+.ccia-provas-file-actions .ccia-provas-download:hover{background:#e8edf7;text-decoration:none}
+.ccia-provas-preview{width:min(1100px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 24px);height:min(90dvh,920px);margin:auto;border:1px solid #e6ecf3;border-radius:16px;padding:0;overflow:hidden;background:#fff;color:#142947;box-shadow:0 22px 90px rgba(0,0,0,.3);font-family:inherit}
+.ccia-provas-preview[open]{display:flex;flex-direction:column}
+.ccia-provas-preview::backdrop{background:rgba(6,19,40,.75)}
+.ccia-provas-preview-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 21px;background:#fff;border-bottom:1px solid #e2e8f1;flex:0 0 auto}
+.ccia-provas-preview-description{min-width:0}
+.ccia-provas-preview-description h3{font-size:clamp(1rem,2vw,1.28rem);line-height:1.35;margin:4px 0 0;color:#152747;overflow-wrap:anywhere}
+.ccia-provas-preview-close{width:38px;height:38px;flex-shrink:0;border:1px solid #d3dce8;border-radius:9px;background:#f7f9fc;color:#152747;font-size:1.6rem;line-height:1;cursor:pointer}
+.ccia-provas-preview-close:hover{background:#e7ecf4}
+.ccia-provas-preview iframe{width:100%;min-height:0;flex:1 1 auto;border:0;background:#f2f5f9}
+.ccia-provas-preview-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 20px;border-top:1px solid #e2e8f1;background:white;font-size:.83rem;color:#61728a;flex-wrap:wrap}
+.ccia-provas-preview-links{display:flex;gap:14px;flex-wrap:wrap}
+.ccia-provas-preview-links a{color:#1c4d91;font-weight:750;text-decoration:none}
+.ccia-provas-preview-links a:hover{text-decoration:underline}
+@media(max-width:520px){.ccia-provas-file-actions{justify-content:flex-start}.ccia-provas-preview{width:calc(100vw - 12px);height:calc(100dvh - 12px);max-height:calc(100dvh - 12px);border-radius:10px}.ccia-provas-preview-head{padding:12px 14px}.ccia-provas-preview-footer{padding:10px 14px;gap:8px}}

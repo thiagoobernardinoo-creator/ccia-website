@@ -1,0 +1,25 @@
+/* Marcações pessoais nos fluxogramas — só carregado para quem está autenticado e autorizado. */
+#ccia-bcc .bcc-course.ccia-flow-approved,
+#ccia-bcdia .bcc-course.ccia-flow-approved {background:#f2fbf6;border-color:#b8dcc8}
+#ccia-bcc .bcc-course.ccia-flow-failed,
+#ccia-bcdia .bcc-course.ccia-flow-failed {background:#fff6f6;border-color:#edc2c4}
+#ccia-bcc .bcc-course:has(.ccia-flow-badge:not([hidden])) .bcc-course-btn,
+#ccia-bcdia .bcc-course:has(.ccia-flow-badge:not([hidden])) .bcc-course-btn {padding-bottom:23px}
+#ccia-bcc .ccia-flow-badge,#ccia-bcdia .ccia-flow-badge {position:absolute;bottom:5px;right:8px;font-size:10px;line-height:1;font-weight:740;pointer-events:none;color:#137449;background:#e0f5e8;border:1px solid #c6e4d1;border-radius:20px;padding:3px 6px}
+#ccia-bcc .ccia-flow-failed .ccia-flow-badge,#ccia-bcdia .ccia-flow-failed .ccia-flow-badge {color:#a3333b;background:#ffeaec;border-color:#f0cad0}
+#ccia-bcc .ccia-flow-badge[hidden],#ccia-bcdia .ccia-flow-badge[hidden] {display:none}
+#ccia-bcc .ccia-flow-global,#ccia-bcdia .ccia-flow-global {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;line-height:1.5;padding:9px 12px;margin:14px 0;background:#f1f6fd;color:#1a477b;border:1px solid #dce8f7;border-radius:9px}
+#ccia-bcc .ccia-flow-global[data-sync="error"],#ccia-bcdia .ccia-flow-global[data-sync="error"] {background:#fff2f2;border-color:#f0c7c7;color:#98343b}
+#ccia-bcc .ccia-flow-global button,#ccia-bcdia .ccia-flow-global button {font-size:11px;white-space:nowrap;background:#fff;border:1px solid currentColor;border-radius:7px;color:inherit;padding:5px 9px}
+#ccia-bcc .ccia-flow-personal,#ccia-bcdia .ccia-flow-personal {margin-top:18px;border-top:1px solid #e6eaf0;padding-top:15px}
+#ccia-bcc .ccia-flow-personal h3,#ccia-bcdia .ccia-flow-personal h3 {font-size:12px;letter-spacing:.025em;color:#16324f;margin:0 0 10px}
+#ccia-bcc .ccia-flow-actions,#ccia-bcdia .ccia-flow-actions {display:flex;gap:7px;flex-wrap:wrap}
+#ccia-bcc .ccia-flow-action,#ccia-bcdia .ccia-flow-action {display:inline-flex;align-items:center;justify-content:center;font-size:11px;line-height:1.3;font-weight:730;padding:7px 10px;border:1px solid #d5dce6;border-radius:8px;background:white;color:#274466;cursor:pointer}
+#ccia-bcc .ccia-flow-action[aria-pressed="true"][data-ccia-flow-set="aprovada"],#ccia-bcdia .ccia-flow-action[aria-pressed="true"][data-ccia-flow-set="aprovada"] {background:#e5f7ed;border-color:#76c599;color:#12573a}
+#ccia-bcc .ccia-flow-action[aria-pressed="true"][data-ccia-flow-set="reprovada"],#ccia-bcdia .ccia-flow-action[aria-pressed="true"][data-ccia-flow-set="reprovada"] {background:#fff0f1;border-color:#db838c;color:#9c2836}
+#ccia-bcc .ccia-flow-action:focus-visible,#ccia-bcdia .ccia-flow-action:focus-visible {outline:2px solid #2261a5;outline-offset:2px}
+#ccia-bcc .ccia-flow-personal-note,#ccia-bcdia .ccia-flow-personal-note {font-size:11px;line-height:1.45;color:#6a7a8c;margin:8px 0 0}
+#ccia-bcc .ccia-flow-feedback,#ccia-bcdia .ccia-flow-feedback {font-size:10px;color:#657891;margin:8px 0 0;min-height:12px}
+#ccia-bcc .ccia-flow-catalog-actions,#ccia-bcdia .ccia-flow-catalog-actions {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+#ccia-bcc .ccia-flow-catalog-actions .ccia-flow-feedback,#ccia-bcdia .ccia-flow-catalog-actions .ccia-flow-feedback {margin:0}
+@media (prefers-reduced-motion: reduce){#ccia-bcc .ccia-flow-badge,#ccia-bcdia .ccia-flow-badge{transition:none}}

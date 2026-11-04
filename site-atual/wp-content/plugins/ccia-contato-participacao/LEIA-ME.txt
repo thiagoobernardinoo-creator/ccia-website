@@ -1,0 +1,19 @@
+CCIA — Apoie o Centro Acadêmico V1.1.1
+
+Atualiza o plugin antigo "Contato e Participação" sem substituir o tema.
+
+Correção V1.1.1: contraste reforçado nos textos azuis da seção, incluindo o parágrafo principal e o aviso do PIX. Corrige possíveis conflitos com estilos globais do tema, sem redesenhar o bloco nem alterar configurações e funções.
+
+- A seção "Sua voz importa", dentro da rota O CCIA (#/ccia), é substituída por uma seção compacta "Apoie o CCIA".
+- O PIX fica oculto até a gestão cadastrar chave E nome do recebedor em WordPress > Apoie o CCIA.
+- Botão PIX apenas copia a chave; nenhum pagamento é iniciado ou processado pelo site.
+- Links institucionais anteriores são reaproveitados.
+- O shortcode [ccia_apoio] permite inserir a seção manualmente em páginas WordPress.
+- O shortcode antigo [ccia_contato_participacao] continua funcionando para não quebrar uma página antiga.
+- A página criada pela versão 1.0.0 não é excluída automaticamente; a gestão pode torná-la rascunho caso não seja mais desejada.
+- Registros antigos da equipe não são apagados do banco de dados, apenas deixam de fazer parte da nova interface pública.
+
+Instalar: WordPress > Plugins > Adicionar plugin > Enviar plugin > Substituir versão atual.
+Não alterar o tema nem os demais plugins.
+
+Após atualizar, recarregue a página com Ctrl + F5 (ou limpe o cache do WordPress, caso utilize plugin de cache).

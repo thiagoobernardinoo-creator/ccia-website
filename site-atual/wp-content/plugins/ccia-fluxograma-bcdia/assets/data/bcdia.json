@@ -1,0 +1,827 @@
+{
+  "curso": "Bacharelado em Ciência de Dados e Inteligência Artificial (BCDIA)",
+  "universidade": "UFSCar — Sorocaba",
+  "perfis": [
+    {
+      "numero": 1,
+      "creditos": null
+    },
+    {
+      "numero": 2,
+      "creditos": null
+    },
+    {
+      "numero": 3,
+      "creditos": null
+    },
+    {
+      "numero": 4,
+      "creditos": null
+    },
+    {
+      "numero": 5,
+      "creditos": null
+    },
+    {
+      "numero": 6,
+      "creditos": null
+    },
+    {
+      "numero": 7,
+      "creditos": null
+    },
+    {
+      "numero": 8,
+      "creditos": null
+    }
+  ],
+  "eixos": [
+    {
+      "id": "f",
+      "nome": "Fundamentos",
+      "curto": "Fundamentos",
+      "css": "f"
+    },
+    {
+      "id": "t",
+      "nome": "Desenvolvimento",
+      "curto": "Desenvolvimento",
+      "css": "t"
+    },
+    {
+      "id": "m",
+      "nome": "Aprendizado de Máquina",
+      "curto": "Aprendizado de Máquina",
+      "css": "m"
+    },
+    {
+      "id": "n",
+      "nome": "Engenharia e Gestão de Dados",
+      "curto": "Engenharia de Dados",
+      "css": "n"
+    },
+    {
+      "id": "s",
+      "nome": "Percepção, Raciocínio e Ação",
+      "curto": "Percepção e Raciocínio",
+      "css": "s"
+    },
+    {
+      "id": "o",
+      "nome": "Contexto Social e Profissional",
+      "curto": "Social",
+      "css": "o"
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "c1",
+      "nome": "Cálculo Diferencial e Integral 1",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "ip",
+      "nome": "Introdução à Programação",
+      "perfil": 1,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "lp",
+      "nome": "Laboratório de Programação",
+      "perfil": 1,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 30,
+      "creditos": 2,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "fcdia",
+      "nome": "Fundamentos em Ciência de Dados e Inteligência Artificial",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "ied",
+      "nome": "Introdução à Exploração de Dados",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "prob",
+      "nome": "Introdução à Teoria das Probabilidades",
+      "perfil": 1,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "ga",
+      "nome": "Geometria Analítica e Álgebra Linear",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "c2",
+      "nome": "Cálculo Diferencial e Integral 2",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Cálculo Diferencial e Integral 1"
+    },
+    {
+      "id": "ed",
+      "nome": "Estruturas de Dados",
+      "perfil": 2,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Programação E Laboratório de Programação"
+    },
+    {
+      "id": "lm",
+      "nome": "Lógica Matemática",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "ie",
+      "nome": "Introdução à Inferência Estatística",
+      "perfil": 2,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Teoria das Probabilidades"
+    },
+    {
+      "id": "md",
+      "nome": "Matemática Discreta",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Lógica Matemática"
+    },
+    {
+      "id": "eda",
+      "nome": "Estruturas de Dados Avançadas",
+      "perfil": 3,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Estruturas de Dados"
+    },
+    {
+      "id": "poo",
+      "nome": "Programação Orientada a Objetos",
+      "perfil": 3,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Estruturas de Dados"
+    },
+    {
+      "id": "pe",
+      "nome": "Processos Estocásticos",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Teoria das Probabilidades OU Introdução à Inferência Estatística"
+    },
+    {
+      "id": "amv",
+      "nome": "Análise Multivariada",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Inferência Estatística E (Introdução à Programação OU Estruturas de Dados)"
+    },
+    {
+      "id": "cn",
+      "nome": "Cálculo Numérico",
+      "perfil": 3,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "(Cálculo Diferencial e Integral 1 OU Geometria Analítica e Álgebra Linear OU Cálculo Diferencial e Integral 2) E (Introdução à Programação OU Estruturas de Dados)"
+    },
+    {
+      "id": "io",
+      "nome": "Introdução à Otimização",
+      "perfil": 4,
+      "eixo": "f",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Cálculo Diferencial e Integral 2 E (Geometria Analítica e Álgebra Linear OU Cálculo Numérico)"
+    },
+    {
+      "id": "ar",
+      "nome": "Análise de Regressão",
+      "perfil": 4,
+      "eixo": "n",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Inferência Estatística E (Introdução à Programação OU Estruturas de Dados)"
+    },
+    {
+      "id": "ib",
+      "nome": "Inferência Bayesiana",
+      "perfil": 4,
+      "eixo": "n",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Inferência Estatística"
+    },
+    {
+      "id": "bd",
+      "nome": "Banco de Dados",
+      "perfil": 4,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Estruturas de Dados OU Estruturas de Dados Avançadas"
+    },
+    {
+      "id": "ans",
+      "nome": "Aprendizado Não Supervisionado",
+      "perfil": 4,
+      "eixo": "m",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Análise Multivariada E Matemática Discreta E (Estruturas de Dados OU Estruturas de Dados Avançadas)"
+    },
+    {
+      "id": "as",
+      "nome": "Aprendizado Supervisionado",
+      "perfil": 5,
+      "eixo": "m",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Estruturas de Dados Avançadas E Análise de Regressão"
+    },
+    {
+      "id": "rna",
+      "nome": "Redes Neurais Artificiais",
+      "perfil": 5,
+      "eixo": "m",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "(Estruturas de Dados OU Estruturas de Dados Avançadas) E (Introdução à Otimização OU Cálculo Diferencial e Integral 2)"
+    },
+    {
+      "id": "rp",
+      "nome": "Resolução de Problemas",
+      "perfil": 5,
+      "eixo": "s",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Otimização E Matemática Discreta"
+    },
+    {
+      "id": "es",
+      "nome": "Engenharia de Software para IA e CD",
+      "perfil": 5,
+      "eixo": "t",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Programação OU Laboratório de Programação OU Estruturas de Dados"
+    },
+    {
+      "id": "ap",
+      "nome": "Aprendizado Profundo",
+      "perfil": 6,
+      "eixo": "m",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Redes Neurais Artificiais OU Aprendizado Supervisionado"
+    },
+    {
+      "id": "pa",
+      "nome": "Pesquisa Acadêmica",
+      "perfil": 6,
+      "eixo": "o",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 30,
+      "creditos": 2,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "iar",
+      "nome": "IA responsável",
+      "perfil": 6,
+      "eixo": "o",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "pln",
+      "nome": "Processamento de Linguagem Natural",
+      "perfil": 7,
+      "eixo": "s",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Profundo"
+    },
+    {
+      "id": "vc",
+      "nome": "Visão Computacional",
+      "perfil": 7,
+      "eixo": "s",
+      "optativa": 0,
+      "natureza": "Obrigatória",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Profundo"
+    },
+    {
+      "id": "aiag",
+      "nome": "Aplicações de IA Generativa",
+      "perfil": 2,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "em",
+      "nome": "Empreendedorismo",
+      "perfil": 2,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "libras",
+      "nome": "LIBRAS",
+      "perfil": 2,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 30,
+      "creditos": 2,
+      "requisito_texto": "Nenhum"
+    },
+    {
+      "id": "ihai",
+      "nome": "Interação Humano-IA",
+      "perfil": 4,
+      "eixo": "t",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Fundamentos em Ciência de Dados e Inteligência Artificial E 60 créditos em disciplinas"
+    },
+    {
+      "id": "ta",
+      "nome": "Técnicas de Amostragem",
+      "perfil": 4,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Inferência Estatística"
+    },
+    {
+      "id": "ec",
+      "nome": "Estatística Computacional",
+      "perfil": 5,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Exploração de Dados"
+    },
+    {
+      "id": "pmd",
+      "nome": "Processamento Massivo de Dados",
+      "perfil": 5,
+      "eixo": "t",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Banco de Dados"
+    },
+    {
+      "id": "rcr",
+      "nome": "Representação de Conhecimento e Raciocínio",
+      "perfil": 5,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Lógica Matemática E Inferência Bayesiana E Processos Estocásticos"
+    },
+    {
+      "id": "stad",
+      "nome": "Séries Temporais e Aprendizado Dinâmico",
+      "perfil": 5,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Introdução à Inferência Estatística"
+    },
+    {
+      "id": "vd",
+      "nome": "Visualização de Dados",
+      "perfil": 5,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "75 créditos em disciplinas"
+    },
+    {
+      "id": "sma",
+      "nome": "Agentes Autônomos e Sistemas Multi-Agentes",
+      "perfil": 6,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Resolução de Problemas"
+    },
+    {
+      "id": "rob",
+      "nome": "Robótica",
+      "perfil": 6,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Resolução de Problemas"
+    },
+    {
+      "id": "sr",
+      "nome": "Sistemas de Recomendação",
+      "perfil": 6,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Supervisionado"
+    },
+    {
+      "id": "sus",
+      "nome": "Sustentabilidade em Computação",
+      "perfil": 6,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "taam",
+      "nome": "Tópicos Avançados em Aprendizado de Máquina",
+      "perfil": 6,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Supervisionado E Aprendizado Não Supervisionado"
+    },
+    {
+      "id": "tarn",
+      "nome": "Tópicos Avançados em Redes Neurais",
+      "perfil": 6,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Redes Neurais Artificiais"
+    },
+    {
+      "id": "teea",
+      "nome": "Tópicos Especiais em Estatística Aplicada",
+      "perfil": 6,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "eapm",
+      "nome": "Estudos em Aprendizado de máquina",
+      "perfil": 6,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 30,
+      "creditos": 2,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "apr",
+      "nome": "Aprendizado por Reforço",
+      "perfil": 7,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Processos Estocásticos E (Redes Neurais Artificiais OU Aprendizado Profundo)"
+    },
+    {
+      "id": "mgvd",
+      "nome": "Mineração em Grandes Volumes de Dados",
+      "perfil": 7,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "pda",
+      "nome": "Paradigmas de Aprendizado",
+      "perfil": 7,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Redes Neurais Artificiais OU Aprendizado Profundo"
+    },
+    {
+      "id": "taap",
+      "nome": "Tópicos Avançados em Aprendizado Profundo",
+      "perfil": 7,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Profundo"
+    },
+    {
+      "id": "tacd",
+      "nome": "Tópicos Avançados em Ciência de Dados",
+      "perfil": 7,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "taia",
+      "nome": "Tópicos Avançados em IA",
+      "perfil": 7,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "114 créditos em disciplinas"
+    },
+    {
+      "id": "taiag",
+      "nome": "Tópicos Avançados em IA Generativa",
+      "perfil": 7,
+      "eixo": "s",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Profundo"
+    },
+    {
+      "id": "tran",
+      "nome": "Transferência de Aprendizado",
+      "perfil": 7,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Aprendizado Supervisionado E Aprendizado Não Supervisionado E (Redes Neurais Artificiais OU Aprendizado Profundo)"
+    },
+    {
+      "id": "amu",
+      "nome": "Aprendizado Multimodal",
+      "perfil": 8,
+      "eixo": "m",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "Processamento de Linguagem Natural E Visão Computacional"
+    },
+    {
+      "id": "mdne",
+      "nome": "Mineração de Dados Não Estruturados",
+      "perfil": 8,
+      "eixo": "n",
+      "optativa": 1,
+      "natureza": "Optativa",
+      "horas": 60,
+      "creditos": 4,
+      "requisito_texto": "136 créditos em disciplinas"
+    },
+    {
+      "id": "empesv",
+      "nome": "Empreendedorismo Social Voluntário",
+      "perfil": 4,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Extensão",
+      "horas": 120,
+      "creditos": 8,
+      "requisito_texto": "50 créditos em disciplinas"
+    },
+    {
+      "id": "ias",
+      "nome": "IA para a sociedade",
+      "perfil": 7,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Extensão",
+      "horas": 150,
+      "creditos": 10,
+      "requisito_texto": "IA responsável"
+    },
+    {
+      "id": "sem",
+      "nome": "Seminários de Integração Mercado e Academia",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 15,
+      "creditos": 1,
+      "requisito_texto": "Co-requisito: Estágio Supervisionado 2 OU Projeto de Pesquisa OU Práticas Profissionais 2"
+    },
+    {
+      "id": "ipq",
+      "nome": "Iniciação à Pesquisa",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "Carta de aceitação do orientador"
+    },
+    {
+      "id": "pq",
+      "nome": "Projeto de Pesquisa",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "130 créditos em disciplinas obrigatórias/optativas E carta de aceitação do orientador; correquisito: Seminários de Integração Mercado e Academia"
+    },
+    {
+      "id": "est1",
+      "nome": "Estágio Supervisionado 1",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "130 créditos em disciplinas obrigatórias/optativas"
+    },
+    {
+      "id": "est2",
+      "nome": "Estágio Supervisionado 2",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "130 créditos em disciplinas obrigatórias/optativas; correquisito: Seminários de Integração Mercado e Academia"
+    },
+    {
+      "id": "pp1",
+      "nome": "Práticas Profissionais 1",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "130 créditos em disciplinas obrigatórias/optativas"
+    },
+    {
+      "id": "pp2",
+      "nome": "Práticas Profissionais 2",
+      "perfil": 8,
+      "eixo": "o",
+      "optativa": 1,
+      "natureza": "Conclusão",
+      "horas": 180,
+      "creditos": 12,
+      "requisito_texto": "130 créditos em disciplinas obrigatórias/optativas; correquisito: Seminários de Integração Mercado e Academia"
+    }
+  ],
+  "observacao": "A posição de optativas e atividades de conclusão/extensão é sugestiva; não significa obrigação de cursar todas. PPC 2025, arquivo versão janeiro de 2026, Tabelas 4, 5, 6 e 9."
+}

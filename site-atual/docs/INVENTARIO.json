@@ -1,0 +1,64 @@
+{
+  "source": "WordPress Studio export 2026-11-04",
+  "wordpressVersion": "7.1.4",
+  "phpVersion": "8.4",
+  "theme": "ccia-portal",
+  "activeCustomPlugins": [
+    {
+      "name": "ccia-portal-acessos",
+      "version": "0.1.0"
+    },
+    {
+      "name": "ccia-contato-participacao",
+      "version": "1.1.1"
+    },
+    {
+      "name": "ccia-fluxograma-bcc",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ccia-fluxograma-bcdia",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ccia-guia-do-estudante",
+      "version": "1.0.1"
+    },
+    {
+      "name": "ccia-core",
+      "version": "0.2.0"
+    },
+    {
+      "name": "ccia-portal-entidades",
+      "version": "1.1.0"
+    },
+    {
+      "name": "ccia-portal-do-estudante",
+      "version": "1.5.1"
+    },
+    {
+      "name": "ccia-pesquisa-banco",
+      "version": "1.0.3"
+    }
+  ],
+  "sourceFiles": 184,
+  "sourceBytes": 5847356,
+  "excludedFiles": 1588,
+  "excludedCategories": {
+    "fora do código e ativos CCIA": 45,
+    "plugin de terceiros": 1116,
+    "tema de terceiros": 393,
+    "versão antiga ou imagem duplicada não referenciada": 8,
+    "cópia de página externa, não usada no tema": 26
+  },
+  "lint": {
+    "php": {
+      "checked": 38,
+      "failed": []
+    },
+    "js": {
+      "checked": 24,
+      "failed": []
+    }
+  }
+}

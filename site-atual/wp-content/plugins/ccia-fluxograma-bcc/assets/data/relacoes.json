@@ -1,0 +1,150 @@
+{
+  "fonte": "UFSCar Sorocaba, PPC BCC setembro/2017, Tabela 5 (páginas impressas 11–12, páginas 22–23 do PDF).",
+  "aviso": "Todos os vínculos conferidos contra o PPC de 2017. Não garante que a matriz e os critérios sejam os atualmente vigentes em 2026. Atividades de Conclusão de Curso possuem requisitos especiais por créditos/aceite do orientador (Tabela 9), não modelados como ligação entre disciplinas.",
+  "relacoes": [
+    {
+      "de": "ip",
+      "para": "aoc",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "ed",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "lp",
+      "para": "ed",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "lm",
+      "para": "md",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "c1",
+      "para": "c2",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "eda",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "poo",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "aoc",
+      "para": "so",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "so",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "bd",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ies",
+      "para": "es",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "ori",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "c1",
+      "para": "pe",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "so",
+      "para": "rc",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "ia",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "pg",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ga",
+      "para": "pg",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "md",
+      "para": "tc",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "lpg",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "md",
+      "para": "paa",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "paa",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "tc",
+      "para": "comp",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "poo",
+      "para": "comp",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "c1",
+      "para": "fg",
+      "tipo": "correquisito",
+      "confirmada": true
+    }
+  ]
+}

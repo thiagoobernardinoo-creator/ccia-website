@@ -1,0 +1,462 @@
+{
+  "fonte": "PPC BCDIA, Tabelas 4, 5, 6 e 9.",
+  "aviso": "A aresta indica relação citada no PPC; E/OU e créditos devem ser consultados na condição completa de cada disciplina.",
+  "relacoes": [
+    {
+      "de": "c1",
+      "para": "c2",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "ed",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "lp",
+      "para": "ed",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "prob",
+      "para": "ie",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "lm",
+      "para": "md",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "eda",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "poo",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "prob",
+      "para": "pe",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "pe",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "amv",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "amv",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "amv",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "c1",
+      "para": "cn",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ga",
+      "para": "cn",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "c2",
+      "para": "cn",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "cn",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "cn",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "c2",
+      "para": "io",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ga",
+      "para": "io",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "cn",
+      "para": "io",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "ar",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "ar",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "ar",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "ib",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "bd",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "bd",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "amv",
+      "para": "ans",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "md",
+      "para": "ans",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "ans",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "ans",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "as",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ar",
+      "para": "as",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "rna",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "eda",
+      "para": "rna",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "io",
+      "para": "rna",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "c2",
+      "para": "rna",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "io",
+      "para": "rp",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "md",
+      "para": "rp",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ip",
+      "para": "es",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "lp",
+      "para": "es",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ed",
+      "para": "es",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "rna",
+      "para": "ap",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "as",
+      "para": "ap",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "pln",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "vc",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "fcdia",
+      "para": "ihai",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "ta",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ied",
+      "para": "ec",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "bd",
+      "para": "pmd",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "lm",
+      "para": "rcr",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ib",
+      "para": "rcr",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "pe",
+      "para": "rcr",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ie",
+      "para": "stad",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "rp",
+      "para": "sma",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "rp",
+      "para": "rob",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "as",
+      "para": "sr",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "as",
+      "para": "taam",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ans",
+      "para": "taam",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "rna",
+      "para": "tarn",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "pe",
+      "para": "apr",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "rna",
+      "para": "apr",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "apr",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "rna",
+      "para": "pda",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "pda",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "taap",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "taiag",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "as",
+      "para": "tran",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "ans",
+      "para": "tran",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "rna",
+      "para": "tran",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "ap",
+      "para": "tran",
+      "tipo": "alternativo",
+      "confirmada": true
+    },
+    {
+      "de": "pln",
+      "para": "amu",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "vc",
+      "para": "amu",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "iar",
+      "para": "ias",
+      "tipo": "pre-requisito",
+      "confirmada": true
+    },
+    {
+      "de": "sem",
+      "para": "pq",
+      "tipo": "correquisito",
+      "confirmada": true
+    },
+    {
+      "de": "sem",
+      "para": "est2",
+      "tipo": "correquisito",
+      "confirmada": true
+    },
+    {
+      "de": "sem",
+      "para": "pp2",
+      "tipo": "correquisito",
+      "confirmada": true
+    }
+  ]
+}

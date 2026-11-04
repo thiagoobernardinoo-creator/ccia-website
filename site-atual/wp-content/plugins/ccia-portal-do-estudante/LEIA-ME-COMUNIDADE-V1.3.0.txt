@@ -1,0 +1,37 @@
+CCIA — Portal do Estudante V1.3.0
+BIBLIOTECA COLABORATIVA: PERFIS, MONITORES, COMENTÁRIOS E VOTOS ÚTEIS
+
+Atualize o MESMO plugin (Substituir versão atual). NÃO desinstale o plugin anterior.
+Mantenha o shortcode [ccia_biblioteca_colaborativa] na página existente.
+
+O que foi acrescentado:
+- Cada colaborador recebe um pseudônimo persistente de animal + atributo + código;
+  sua identidade institucional não aparece para estudantes.
+- Na biblioteca, o pseudônimo é um link para seu perfil de contribuições.
+- Perfil mostra materiais publicados, votos úteis e monitorias cadastradas.
+- O CCIA pode verificar monitores por disciplina e período (administra em
+  Materiais CCIA → Monitores, apenas usuários administradores).
+- Cada material tem voto Útil (um por pessoa, reversível), comentários públicos
+  com pseudônimo e denúncia de comentário.
+- Comentários denunciados podem ser moderados em Materiais CCIA → Comentários;
+  moderadores podem ocultar/restaurar, administradores podem excluir.
+- Comentários são publicados imediatamente e podem ser denunciados.
+
+IMPORTANTE:
+- O selo é atribuído manualmente por administrador SOMENTE a um estudante
+  com e-mail institucional já confirmado; isso evita identificação falsa.
+- O selo verifica a MONITORIA, não a exatidão de todo material enviado.
+- Votos são sinais de utilidade, não verificação científica.
+- As páginas de contas, Meu Semestre, calculadora, faltas, provas antigas,
+  avaliação de matérias, calendário e cadernos existentes não foram alteradas.
+- A autenticação institucional ainda depende da configuração do SMTP na hospedagem.
+- Backups devem incluir banco de dados, arquivos privados e salts do WordPress.
+
+TESTE SUGERIDO:
+1. Abra Biblioteca Colaborativa com conta autenticada.
+2. Veja seu pseudônimo em Meu perfil de colaborador.
+3. Clique em Útil num material e confirme que o contador atualiza.
+4. Abra Comentários, escreva uma dica e envie.
+5. Confira o comentário com pseudônimo, sem nome/e-mail.
+6. Teste Denunciar em comentário e verifique Materiais CCIA → Comentários.
+7. Teste Monitores apenas quando existir conta estudantil com e-mail confirmado.

@@ -1,0 +1,81 @@
+
+/* CCIA — Hero universitário */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  background: #0B1E3A;
+}
+
+.home-hero .hero-inner {
+  min-height: 620px;
+}
+
+.home-hero .hero-copy {
+  flex: 0 0 51%;
+  padding: 54px 0 42px;
+  position: relative;
+  z-index: 5;
+}
+
+/* Universidade integrada ao fundo */
+.home-hero .hero-visual.home-photo {
+  position: absolute;
+  inset: 0 calc((min(1190px, 100vw - 72px) - 100vw) / 2);
+  z-index: 1;
+  opacity: 1;
+  background-image:
+    linear-gradient(90deg,
+      #0B1E3A 0%,
+      rgba(11,30,58,.65) 30%,
+      transparent 65%),
+    url('ccia-campus-recorte.webp');
+  
+background-size: 100% 100%, auto 100%;
+background-position: left center, right center;
+
+  background-repeat: no-repeat;
+}
+
+/* Remover decorações antigas */
+.home-hero .hero-visual::before,
+.home-hero .hero-visual::after,
+.home-hero .hero-graphic {
+  display: none !important;
+}
+
+/* Ondas discretas, atrás do conteúdo */
+.home-hero::after {
+  z-index: 0;
+  opacity: .06;
+}
+
+/* Camada independente das pétalas */
+.home-hero .ccia-petal-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .home-hero .hero-inner {
+    min-height: 710px;
+  }
+
+  .home-hero .hero-copy {
+    padding: 36px 0;
+  }
+
+  .home-hero .hero-visual.home-photo {
+    inset: 40% -16px 0;
+    background-position: 75% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero .ccia-petal-canvas {
+    display: none;
+  }
+}

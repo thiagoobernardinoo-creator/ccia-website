@@ -1,0 +1,33 @@
+CCIA — Guia do Estudante 1.0.0
+
+INSTALAÇÃO ÚNICA
+1. WordPress > Plugins > Adicionar plugin > Enviar plugin > ccia-guia-do-estudante.zip
+2. Ativar. A página /guia-do-estudante/ é criada automaticamente quando ainda não existe.
+3. A página Acadêmico passa a oferecer acesso ao Guia do Estudante (link no cartão já existente “Guia para calouros”).
+4. No menu Guia CCIA, a gestão pode editar os textos e links, retirar ou acrescentar orientações. Não é necessário alterar código.
+
+PARA O ESTUDANTE
+- Simulador de IRA/ID: recebe totais históricos e disciplinas/experiências futuras, aplica fórmula do Regimento; resultado é estimativa, NÃO consulta o SIGA.
+- Quando a conta institucional está verificada, o botão Salvar cenário salva os dados no perfil WordPress. A página funciona para visitantes sem salvar.
+- “Importar da Minha Graduação” copia nomes, créditos e status de disciplinas marcadas na funcionalidade já instalada; NÃO recupera as notas, que não existem no módulo de progresso. Atenção à contagem dupla quando já informou o histórico consolidado.
+- Orientador interativo estágio/pesquisa: cobre as alternativas previstas nos PPCs BCC 2017 e BCDIA janeiro 2026; não decide equivalências ou aproveitamento.
+- Seletor BCC/BCDIA e busca nos artigos.
+
+FONTES
+1. Regimento Geral dos Cursos de Graduação UFSCar, arts. 197 a 200, Apêndice G.
+ https://www.prograd.ufscar.br/pt-br/assets/arquivos/conselho-de-graduacao/regimento-geral-dos-cursos-de-graduacao
+2. FAQ UFSCar, seção IRA/ID:
+ https://www.ies.ufscar.br/pt-br/area-do-aluno/duvidas-frequentes
+3. Pró-Reitoria de Graduação, Estágios:
+ https://www.prograd.ufscar.br/pt-br/estudantes/estagios/estagios
+4. BCC Sorocaba PPC 2017 e BCDIA PPC janeiro de 2026 (documentos que acompanharam o projeto).
+5. ProGrad, transferências, contatos e orientações de matrícula.
+
+ATENÇÃO
+- O ID é o índice de desempate para inscrição em disciplinas; a fórmula da simulação depende da exatidão dos totais informados.
+- As matrizes de ingresso diferentes de BCC 2017 e BCDIA 2026 podem ter regras distintas: confirmar o PPC correto.
+- O plugin é independente: não substitui tema CCIA, Portal do Estudante, Portal de Entidades ou fluxogramas.
+- Se a página já existia, não sobrescreve seu conteúdo; adicionar [ccia_guia_estudante].
+- Links oficiais e textos podem ser atualizados no menu Guia CCIA.
+
+V1.0.1 — Ajustes visuais: pesquisa alinhada (uma lupa), cartões editoriais refinados com gráficos vetoriais nativos em SVG, layout responsivo. Instale o ZIP como atualização do mesmo plugin, sem alterar dados salvos.

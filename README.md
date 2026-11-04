@@ -1,61 +1,45 @@
-# CCIA — Portal acadêmico da UFSCar Sorocaba
+# CCIA — Portal Acadêmico · UFSCar Sorocaba
 
-Repositório do projeto de site do **Centro Acadêmico de Ciência da Computação e Ciência de Dados e Inteligência Artificial (CCIA)**, da Universidade Federal de São Carlos — Campus Sorocaba.
+Repositório de código do **CCIA — Centro Acadêmico de Ciência da Computação e Ciência de Dados e Inteligência Artificial**, da UFSCar Sorocaba.
 
-Domínio previsto: `cciaufscar.com.br`.
+**Domínio planejado:** `cciaufscar.com.br` · **Última sincronização do código:** 04/11/2026.
 
-> **Estado do repositório (04/11/2026):** a pasta `CCIA_site_primeira_implementacao/` contém a **base histórica v0.2**, não a última instalação do WordPress Studio. A sincronização do código atualizado ainda depende de uma exportação sanitizada da instalação local. Não confunda a base atual com a versão integral do portal.
+## Comece pela versão atual
 
-## O que está sendo desenvolvido
+### [📁 Código atualizado do WordPress Studio](./site-atual/)
 
-- Portal acadêmico para estudantes de Ciência da Computação e Ciência de Dados e IA;
-- Fluxogramas interativos de progressão curricular para BCC e CDIA;
-- Avaliações de disciplinas, materiais colaborativos e banco de provas antigas;
-- Calculadora de notas, contador de faltas e organização de semestre;
-- Área de estudante com pseudônimos e avatares;
-- Horas de extensão, horas complementares e BitSão;
-- Eventos, notícias, oportunidades, entidades e áreas de pesquisa;
-- Cadastro restrito a e-mail institucional, com validação por e-mail.
+A pasta **`site-atual/`** contém o código extraído da instalação recente do WordPress Studio, com o tema `ccia-portal`, **nove plugins CCIA** e os respectivos recursos gráficos. Esta é a pasta a ser usada em novas instalações e revisões.
 
-Essas funcionalidades descrevem o **projeto local atual**, não necessariamente o que já existe nesta versão do GitHub.
+> **Atenção:** código atualizado **não é** uma cópia pública navegável nem uma réplica fiel do site local com banco de dados. Páginas, menus e dados existentes no Studio estão armazenados no banco local, omitido por privacidade. Veja o [guia de compartilhamento](./docs/COMPARTILHAMENTO_E_ATUALIZACAO.md).
 
-## Código atualmente versionado
+### [📚 Primeira implementação histórica v0.2](./CCIA_site_primeira_implementacao/)
 
-A implementação inicial WordPress está em:
+Preservada somente como referência do desenvolvimento inicial. **Não use essa pasta como versão atual.**
 
-[CCIA_site_primeira_implementacao](./CCIA_site_primeira_implementacao/)
+## Funcionalidades desenvolvidas no Studio
 
-Ela inclui um tema WordPress, o plugin inicial `ccia-core`, documentação e um arquivo Docker Compose de desenvolvimento. O [README dessa implementação](./CCIA_site_primeira_implementacao/README.md) descreve suas limitações e como executá-la.
+- Portal acadêmico e informações institucionais;
+- Fluxogramas curriculares interativos de BCC e BCDIA;
+- Conta de estudante com login restrito a e-mail institucional;
+- Avaliações de matérias, provas antigas e biblioteca colaborativa;
+- Calculadora de notas, contador de faltas e organização do semestre;
+- Avatares e pseudônimos, banco de horas, BitSão;
+- Portal de entidades, áreas de pesquisa, notícias, eventos e oportunidades.
 
-### Executar a base histórica localmente
+Essas funcionalidades descrevem **a instalação original do Studio**; sem a base de dados local algumas páginas ou configurações não serão reproduzidas automaticamente.
 
-Requisitos: Docker Desktop com Docker Compose.
+## Como visualizar o site sem instalar
 
-```bash
-cd CCIA_site_primeira_implementacao
-cp .env.example .env
-# Edite .env e substitua as senhas de exemplo antes de iniciar
-docker compose up -d
-```
+No computador que possui a instalação original, abra o **WordPress Studio → site CCIA → Share → Create preview**. Teste o endereço como visitante e envie a URL temporária à pessoa convidada. A prévia não pode ser criada somente pelo GitHub.
 
-Abra `http://localhost:8080` e conclua a instalação do WordPress. Ative o tema `ccia-portal` e o plugin `ccia-core` pelo painel.
+## Como executar o código em outra máquina
 
-**Atenção:** esse ambiente executa somente a **implementação inicial**. Ele não inclui o conteúdo e as configurações do banco de dados atual do Studio.
+Consulte o [README do código atualizado](./site-atual/README.md): há instruções com Docker Compose para instalação nova do WordPress, incluindo tema e plugins personalizados, com banco vazio de demonstração.
 
-## Como compartilhar com uma pessoa
+Para reproduzir a aparência e os menus originais do Studio fielmente, será necessário preparar **um banco de dados de demonstração anonimizado**, separadamente.
 
-- **Para revisar o código:** convide a pessoa como colaboradora deste repositório privado. Não é necessário tornar o código público.
-- **Para navegar pelo site atual sem instalar nada:** no WordPress Studio, selecione o site → **Share** → **Create preview**. O Studio cria uma URL temporária, gratuita e atualizável, válida por até sete dias após a última atualização. Compartilhe a URL apenas após conferir que ela não expõe dados pessoais ou funções administrativas.
-- **Para executar o WordPress integral em outra máquina:** é necessário sincronizar o tema, os plugins, os ativos autorizados e uma base de dados de demonstração sanitizada. Uma cópia do código, sozinha, não reproduz páginas e configurações armazenadas no banco.
+## Segurança
 
-Veja [Compartilhamento e atualização](./docs/COMPARTILHAMENTO_E_ATUALIZACAO.md).
+O repositório foi mantido **privado** e o snapshot **não inclui** banco de dados, e-mails de estudantes, `wp-config.php`, `.env`, credenciais SMTP, backups ou arquivos privados de provas. Antes de torná-lo público, revisar também direitos de imagens e marcas.
 
-## Segurança e privacidade
-
-**Não versionar**: `wp-config.php`, `.env`, senhas, tokens SMTP, banco de dados real, dados pessoais de estudantes, avaliações reais ou cópias não autorizadas de provas e livros. Exportações completas do Studio devem ser revisadas e higienizadas antes da publicação em GitHub.
-
-O repositório permanece privado por padrão enquanto a revisão técnica e a classificação de materiais não estiverem concluídas.
-
-## Observação institucional
-
-Projeto acadêmico do CCIA. Identidade visual, materiais e marcas devem respeitar suas autorizações de uso. O GitHub é usado para versionamento do código; não fornece, por si só, hospedagem dinâmica de WordPress/PHP/MySQL.
+O [inventário do snapshot](./site-atual/docs/INVENTARIO.md) lista plugins e versões. O [guia para colaboradores](./docs/COMPARTILHAMENTO_E_ATUALIZACAO.md) explica o acesso e as limitações.

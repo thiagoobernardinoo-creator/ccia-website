@@ -1,0 +1,53 @@
+/* CCIA — seção de apoio incorporada à página O CCIA */
+#participacao .participation-panel.ccia-apoio-ready{display:block;background:transparent;color:#0b1e3a;padding:0;border:0;gap:0}
+.ccia-apoio{--ca-navy:#0b1e3a;--ca-red:#b5122a;display:grid;grid-template-columns:1.2fr .88fr;gap:26px;align-items:center;background:#fff;border:1px solid #dedfe2;border-radius:7px;padding:29px 32px;color:var(--ca-navy);font:400 14px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-width:0}
+.ccia-apoio *{box-sizing:border-box}
+.ccia-apoio-eyebrow,.ccia-apoio-small{color:var(--ca-red);font-weight:800;letter-spacing:.12em;font-size:11px;line-height:1.5}
+.ccia-apoio h3{font:700 clamp(25px,3vw,36px)/1.13 Georgia,'Times New Roman',serif;margin:9px 0 12px;letter-spacing:-.025em;color:var(--ca-navy)}
+.ccia-apoio h3 span{color:var(--ca-red)}
+.ccia-apoio p{max-width:640px;color:#334762;font-size:14px;line-height:1.6;margin:0 0 8px}
+.ccia-apoio p.ccia-apoio-purpose{font-weight:600;margin-top:11px;color:#263a57}
+.ccia-apoio p.ccia-apoio-note{font-size:12px;color:#41536b;margin-top:12px}
+.ccia-apoio-actions{display:grid;gap:13px;min-width:0}
+.ccia-apoio-pix{display:grid;gap:7px;padding:17px 18px;border:1px solid #e5e6eb;background:#f6f7fa;border-radius:6px}
+.ccia-apoio-pix strong{font-size:14px;font-weight:750;overflow-wrap:anywhere}
+.ccia-apoio-key-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ccia-apoio-key-row code{flex:1 1 135px;min-width:0;background:#fff;border:1px solid #e4e6ea;padding:9px 10px;border-radius:4px;overflow-wrap:anywhere;font:600 12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ca-navy)}
+.ccia-apoio-copy{border:0;background:var(--ca-navy);color:#fff;border-radius:4px;font-weight:750;font-size:12px;padding:11px 12px;cursor:pointer}
+.ccia-apoio-copy:hover{background:#213954}
+.ccia-apoio-pix small{color:#41536b;font-size:11px;line-height:1.45}
+.ccia-apoio-links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ccia-apoio-links a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:43px;padding:10px 14px;font-size:12px;font-weight:800;text-decoration:none;border-radius:4px;line-height:1.3}
+.ccia-apoio-links a.ccia-apoio-primary{background:var(--ca-red);color:#fff}
+.ccia-apoio-links a.ccia-apoio-secondary{color:var(--ca-navy);border:1px solid #d7dce4;background:#fff}
+.ccia-apoio-links a:hover{filter:brightness(.94)}
+.ccia-apoio a:focus-visible,.ccia-apoio button:focus-visible{outline:3px solid #3e73d9;outline-offset:3px}
+@media(max-width:800px){.ccia-apoio{grid-template-columns:1fr;padding:24px 21px;gap:18px}}
+@media(max-width:480px){.ccia-apoio{padding:18px 16px}.ccia-apoio-links a{width:100%}.ccia-apoio-key-row{display:grid;grid-template-columns:1fr}.ccia-apoio h3{font-size:28px}}
+
+/* V1.1.1 — Acessibilidade / contraste de textos.
+   A folha global do tema pode redefinir as cores dos <p> em #participacao.
+   Esta regra é deliberadamente mais específica e limitada ao bloco do plugin.
+   !important é aplicado apenas às propriedades de legibilidade. */
+#participacao .participation-panel.ccia-apoio-ready .ccia-apoio p,
+.ccia-apoio p {
+  color:#334762 !important;
+  -webkit-text-fill-color:#334762 !important;
+  opacity:1 !important;
+}
+#participacao .participation-panel.ccia-apoio-ready .ccia-apoio p.ccia-apoio-purpose,
+.ccia-apoio p.ccia-apoio-purpose {
+  color:#263a57 !important;
+  -webkit-text-fill-color:#263a57 !important;
+}
+#participacao .participation-panel.ccia-apoio-ready .ccia-apoio p.ccia-apoio-note,
+.ccia-apoio p.ccia-apoio-note {
+  color:#41536b !important;
+  -webkit-text-fill-color:#41536b !important;
+}
+#participacao .participation-panel.ccia-apoio-ready .ccia-apoio-pix small,
+.ccia-apoio .ccia-apoio-pix small {
+  color:#41536b !important;
+  -webkit-text-fill-color:#41536b !important;
+  opacity:1 !important;
+}

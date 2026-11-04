@@ -1,0 +1,10 @@
+CCIA — Portal do Estudante V1.4.1 — Identidade pública única
+
+- Nome público/pseudônimo livre, porém exclusivo.
+- O servidor bloqueia nomes idênticos (mesmo com diferenças de caixa, acentos, espaços e pontuação) e variações de digitação quase idênticas.
+- Nomes preexistentes não são modificados automaticamente. A regra vale ao salvar o perfil; possíveis duplicações históricas exigem correção pontual.
+- Quando o aluno escolhe "Usar pseudônimo do animal", a escolha do animal/cor passa a atualizar o nome sugerido. Ao digitar manualmente, o modo automático é desligado.
+- Novas contas recebem pseudônimos a partir da coleção atual de 24 animais e 12 cores, evitando gerar animais inexistentes.
+- Os selos de monitor sempre dependem do vínculo verificado da conta com disciplina e semestre, não do nome público.
+- Antes de tornar o portal público, revisar segurança de uploads e privilégios de usuários.
+- Atualizar WordPress substituindo a versão do plugin, sem desativar/excluir os dados.

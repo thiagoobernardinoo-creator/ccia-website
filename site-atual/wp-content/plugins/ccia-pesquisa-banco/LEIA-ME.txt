@@ -1,0 +1,81 @@
+CCIA — Áreas de Pesquisa e Banco de Horas · V1.0.0
+===================================================
+INSTALAÇÃO
+1) WordPress → Plugins → Adicionar → Enviar plugin → ZIP → Ativar.
+2) A página existente "Áreas de Pesquisa" recebe o shortcode: [ccia_areas_pesquisa]
+3) A página "Minha conta" recebe o shortcode: [ccia_banco_ccia]
+   O banco exibe apenas os dados do estudante atualmente autenticado.
+4) No painel: "Áreas de Pesquisa CCIA" permite editar áreas e inserir somente informações verificadas (docentes, laboratórios, links oficiais).
+5) No painel: "Banco CCIA" permite importar planilhas, conferir lançamentos, definir BitSão e processar solicitações.
+6) Para autorizar membro da gestão: Usuários → Editar usuário → CCIA — Banco de horas.
+
+PLANILHAS
+- Exporte sua planilha para CSV UTF-8 com colunas email,tipo,quantidade,atividade,referencia,data.
+- tipo = complementares | extensao | bitsao
+- quantidade = número positivo; negativo somente para correções autorizadas.
+- data = AAAA-MM-DD. Referência deve ser estável e exclusiva por aluno/atividade/categoria.
+- Linhas repetidas NÃO são lançadas duas vezes.
+- Importações não emitem documentos oficiais, não autorizam aproveitamento acadêmico e não vinculam a ProEx.
+- Histórico administrativo de lançamentos e exportação CSV disponíveis.
+
+PONTOS AUTOMÁTICOS — EXIGEM INTEGRAÇÃO COM OS MÓDULOS ORIGINAIS
+Na tela "Banco CCIA", configure os valores de BitSão (0 desativa a ação).
+Os eventos só pontuam quando o código que administra cada módulo confirmar a ação:
+  do_action('ccia_avaliacao_publicada', $user_id, $id_avaliacao);
+  do_action('ccia_material_aprovado', $user_id, $id_material);
+  do_action('ccia_evento_presenca_validada', $user_id, $id_evento_ou_presenca);
+  do_action('ccia_pesquisa_participacao_validada', $user_id, $id_participacao);
+As ações têm identificador único para impedir crédito repetido.
+As rotinas dos plugins originais do site NÃO foram alteradas neste pacote.
+Por isso, elas NÃO emitem esses eventos automaticamente até a integração do desenvolvedor.
+Usuários só recebem pontos automáticos após esses hooks estarem conectados e os valores serem definidos.
+
+INTEGRAÇÃO COM CALCULADORA DE HORAS EXISTENTE — API PRONTA
+A função PHP abaixo retorna a soma de horas lançadas pelo CCIA para o usuário:
+  ccia_banco_total_horas_usuario(get_current_user_id(), 'extensao');
+  ccia_banco_total_horas_usuario(get_current_user_id(), 'complementares');
+A CALCULADORA QUE JÁ EXISTE NO SITE AINDA PRECISA SER ADAPTADA para somar esses valores sem duplicação.
+Não substituir a calculadora nem presumir seu funcionamento até conferir o arquivo-fonte atual.
+A aceitação de cada categoria é responsabilidade da coordenação competente da UFSCar.
+
+CERTIFICADOS
+- O aluno solicita a emissão das horas do CCIA não solicitadas anteriormente.
+- Um gestor recebe a solicitação e altera o status com observações/orientações.
+- O botão no perfil NÃO gera certificado automaticamente, nem certificado oficial da ProEx.
+- Para horas de extensão, o responsável deve seguir o fluxo institucional pertinente (ProEx/coordenação).
+- Não são expostos dados pessoais dos estudantes em páginas públicas.
+- Este pacote NÃO contém sistema de upload/download privado de certificados. Isso deverá ser integrado com o método oficial de emissão adotado pela gestão.
+
+BITSAO
+- A moeda é apenas uma pontuação comunitária sem valor monetário/resgate ativo.
+- Em futuro catálogo, poderá servir para descontos/brindes sob regulamento aprovado.
+- A pontuação não equivale a horas acadêmicas.
+
+IMPORTANTE
+- O plugin pode ser instalado sem substituir outros plugins/tema. Não instala automaticamente os shortcodes nas páginas existentes.
+- Faça backup do banco de dados antes de instalar.
+- Não utilize os e-mails de exemplo da planilha em produção: são apenas ilustrativos.
+- Teste as telas e o cadastro institucional em homologação antes de liberar.
+- Não use a mesma referência para creditar UMA atividade simultaneamente como horas complementares e extensão: o plugin bloqueia esse duplo crédito quando a referência coincide. A distinção administrativa exige comprovações separadas e reconhecimento aplicável.
+
+
+ATUALIZAÇÃO V1.0.1 — EXIBIÇÃO DA PÁGINA ÁREAS DE PESQUISA
+- Corrige a página quando o tema apresenta um modelo estático "Publicações" sem renderizar conteúdo/shortcodes.
+- Para qualquer página que contenha [ccia_areas_pesquisa], o plugin utiliza um modelo dedicado que aproveita o cabeçalho e o rodapé do tema.
+- CSS/JS de Áreas de Pesquisa são carregados antes do conteúdo (evita falta de estilo).
+- Banco de Horas, BitSão, histórico, dados e permissões NÃO foram alterados.
+- Não é necessário mudar o shortcode nem escolher um template diferente no editor.
+
+
+ATUALIZAÇÃO V1.0.2 — SEM DADOS INVENTADOS / PERFIS DE DOCENTES
+- NÃO é mais feito cadastro automático de áreas de pesquisa quando o plugin é ativado.
+- Os 12 cartões demonstrativos das versões anteriores, se ainda estiverem INTACTOS e sem dados da equipe, são enviados para a lixeira automaticamente UMA VEZ na atualização.
+- Áreas que o CCIA tenha editado ou cadastrado NÃO são removidas.
+- Enquanto não houver áreas publicadas, a página mostra "Em desenvolvimento", sem pesquisa, cards ou docente fictício.
+- Áreas de Pesquisa CCIA → Adicionar área de pesquisa: criar título, texto descritivo, grupo e dados verificados. Publicar quando pronto.
+- Áreas de Pesquisa CCIA → Docentes / Pesquisadores → Adicionar: título = nome real; descrição/biografia, foto institucional, linhas, link oficial e área relacionada. Publicar depois de validar as informações.
+- Quando uma área for publicada, surge automaticamente no catálogo; clicar abre a tela de detalhes com os docentes vinculados e fotos cadastradas.
+- Cada docente é associado a uma área por registro; nenhuma área ou professor é gerado pelo sistema.
+- Não utilizar fotos sem autorização ou comprovação de fonte institucional.
+- O sistema do Banco CCIA, a carteira de BitSão, as planilhas CSV, os históricos e as solicitações de certificados foram preservados.
+- Não substitui qualquer informação do PPC, da ProEx ou das fontes oficiais.

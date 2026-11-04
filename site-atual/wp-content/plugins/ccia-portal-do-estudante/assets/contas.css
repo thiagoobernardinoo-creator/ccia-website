@@ -1,0 +1,14 @@
+/* CCIA — Portal do Estudante v0.1, sem interferir nas outras seções do tema. */
+.ccia-conta{max-width:610px;margin:32px auto;padding:32px;border-radius:20px;background:#fff;color:#152747;box-shadow:0 12px 36px rgba(21,39,71,.08);font-family:inherit}
+.ccia-conta-kicker{display:block;color:#ca3841;letter-spacing:.14em;font-weight:800;font-size:.73rem}
+.ccia-conta h2{margin:14px 0 10px;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.1}
+.ccia-conta p{line-height:1.6}
+.ccia-conta-form{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.ccia-conta-form label{font-weight:700;font-size:.93rem}
+.ccia-conta input[type=text],.ccia-conta input[type=email],.ccia-conta input[type=password]{width:100%;box-sizing:border-box;padding:14px;border:1px solid #cbd5e0;border-radius:9px;font:inherit;color:#152747}
+.ccia-conta button,.ccia-conta input[type=submit]{display:inline-block;padding:13px 20px;margin-top:12px;border:0;border-radius:9px;background:#ca3841;color:white;font:inherit;font-weight:800;cursor:pointer}
+.ccia-conta button:hover,.ccia-conta input[type=submit]:hover{background:#a92833}
+.ccia-conta-alert{padding:12px 14px;border-radius:8px;background:#e9eff9;border-left:4px solid #244b91}
+.ccia-conta small{display:block;margin-top:16px;color:#54637a;line-height:1.5}
+.ccia-conta-hp{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:640px){.ccia-conta{padding:22px;border-radius:12px}}

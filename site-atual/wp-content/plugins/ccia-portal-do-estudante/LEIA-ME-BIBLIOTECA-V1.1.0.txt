@@ -1,0 +1,50 @@
+CCIA — Portal do Estudante V1.1.0 · Biblioteca Colaborativa — primeira etapa
+
+Esta versão deriva da V1.0.2 e adiciona um módulo independente para materiais de estudo.
+As funcionalidades já aprovadas (Minha Graduação, Meu Semestre, faltas, notas,
+calendário, avaliações e provas antigas) não foram alteradas.
+
+1. ATUALIZAR
+   WordPress > Plugins > Adicionar plugin > Enviar plugin.
+   Instalar este ZIP e escolher SUBSTITUIR A VERSÃO ATUAL, sem desinstalar.
+
+2. CRIAR PÁGINA
+   Páginas > Adicionar nova. Título: Biblioteca Colaborativa.
+   Adicionar bloco Shortcode: [ccia_biblioteca_colaborativa]
+   Escolher template "Teste Fluxograma CCIA" se seu tema não exibir shortcodes.
+   Publicar e acessar logado.
+
+3. FUNCIONALIDADES ENTREGUES
+   - Catálogo único de disciplinas BCC/BCDIA, unificando nomes exatamente coincidentes
+     após normalizar espaços/acentos/maiúsculas. Nomes diferentes não são mesclados
+     automaticamente, pois dependem de equivalência curricular oficial.
+   - Pesquisa por título e filtro por disciplina e tipo.
+   - Envio de PDFs de até 8 MB e indicação de vídeos/links HTTPS, com descrição e
+     professor opcional. Todos os envios aguardam análise antes da publicação.
+   - Visualização de PDFs dentro do navegador, download opcional.
+   - Aba administrativa "Materiais CCIA" para aprovar, recusar, visualizar e excluir.
+   - Histórico das últimas contribuições da conta que fez o envio.
+
+4. TESTE RÁPIDO
+   Abra a página Biblioteca Colaborativa. Clique em + Enviar material.
+   Envie um PDF de teste e verifique o painel Materiais CCIA > Aguardando análise.
+   Aprove e confirme que aparece no catálogo; depois exclua o teste fictício.
+
+5. ATENÇÃO
+   A biblioteca exige login institucional confirmado (administradores podem testar).
+   O e-mail de confirmação continua pendente de configuração antes do lançamento.
+   PDFs são guardados criptografados em wp-content/ccia-materiais-criptografados.
+   PRESERVE essa pasta e os SALTS originais do wp-config.php ao migrar ou restaurar.
+   Nunca publique o armazenamento criptografado sem revisar configuração do servidor.
+   Não existe antivírus neste módulo: faça revisão humana de arquivos e links.
+   Permissão para compartilhar e ausência de dados pessoais são exigidas no formulário.
+
+6. PRÓXIMAS ETAPAS (NÃO IMPLEMENTADAS NESTA VERSÃO)
+   - Editor de anotações pessoais e publicação mediante revisão.
+   - Perfis públicos de colaboradores, pseudônimos e monitores verificados.
+   - Comentários, reputação, votos úteis e favoritos.
+   - Integração da biblioteca nova ao card da página Acadêmico (tema/roteamento).
+   - Exibição unificada de provas antigas e materiais no mesmo catálogo.
+
+Se houver falha de acesso ao PDF, verifique as permissões, a pasta criptografada e
+os salts do WordPress. Não carregue arquivos diretamente na biblioteca pública de mídia.

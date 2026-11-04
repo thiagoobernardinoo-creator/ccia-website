@@ -1,0 +1,56 @@
+/* CCIA 1.5 — Painel compacto e acessível. Scoped: nenhuma alteração nos outros módulos. */
+.ccia-conta-dashboard-v15{--ccia-navy:#132d50;--ccia-red:#bd3443;--ccia-ink:#223a57;--ccia-border:#dee5ee;--ccia-muted:#536882;--ccia-mist:#f4f7fb;box-sizing:border-box;color:var(--ccia-ink);font-family:inherit}
+.ccia-conta-dashboard-v15 *, .ccia-conta-dashboard-v15 *::before, .ccia-conta-dashboard-v15 *::after{box-sizing:border-box}
+.ccia-dashboard-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;padding:24px 30px;border:1px solid var(--ccia-border);border-radius:18px;background:#fff;box-shadow:0 8px 30px rgba(18,41,74,.045)}
+.ccia-dashboard-head h2{margin:8px 0 6px;color:var(--ccia-navy);font-size:clamp(1.6rem,2.8vw,2.3rem);line-height:1.12;letter-spacing:-.028em;font-family:inherit}
+.ccia-dashboard-head h2 span{color:var(--ccia-red)}
+.ccia-dashboard-head p{margin:0;color:var(--ccia-muted);line-height:1.5;font-size:.95rem}
+.ccia-dashboard-logout{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid var(--ccia-border);border-radius:9px;color:var(--ccia-navy)!important;font-weight:720;font-size:.83rem;text-decoration:none!important;background:#fff;white-space:nowrap}
+.ccia-dashboard-logout:hover{background:#f5f7fa;border-color:#a9b7cb}
+.ccia-dashboard-nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:16px 0 18px;padding:6px;border:1px solid var(--ccia-border);border-radius:13px;background:#fff}
+.ccia-dashboard-nav .ccia-dashboard-tab{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 16px;flex:1 1 auto;border-radius:8px;color:#3e5570!important;font-size:.87rem;font-weight:750;line-height:1.3;text-decoration:none!important;white-space:nowrap}
+.ccia-dashboard-nav .ccia-dashboard-tab:hover{background:#f0f4f9;color:var(--ccia-navy)!important}
+.ccia-dashboard-nav .ccia-dashboard-tab.is-active{background:var(--ccia-navy);color:#fff!important}
+.ccia-dashboard-welcome{padding:14px 4px 10px}
+.ccia-dashboard-eyebrow{display:block;font-weight:800;font-size:.68rem;color:var(--ccia-red);letter-spacing:.12em}
+.ccia-dashboard-welcome h3{color:var(--ccia-navy);font-size:clamp(1.45rem,2.5vw,1.9rem);margin:7px 0;font-family:inherit;line-height:1.15}
+.ccia-dashboard-welcome p{color:var(--ccia-muted);margin:0 0 14px;line-height:1.5;font-size:.93rem}
+.ccia-dashboard-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.ccia-dashboard-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding:22px 19px 25px;min-height:176px;border:1px solid var(--ccia-border);border-radius:15px;background:white;color:var(--ccia-navy)!important;text-decoration:none!important;box-shadow:0 8px 20px rgba(18,41,74,.035);transition:border-color .18s,box-shadow .18s,transform .18s}
+.ccia-dashboard-card:hover{border-color:#a9b9cf;box-shadow:0 10px 24px rgba(18,41,74,.10);transform:translateY(-2px)}
+.ccia-dashboard-card-icon{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:10px;background:#edf2f8;color:var(--ccia-red);font-size:1.35rem;font-weight:750;line-height:1}
+.ccia-dashboard-card strong{color:var(--ccia-navy);font-size:1.07rem;line-height:1.25}
+.ccia-dashboard-card small{color:var(--ccia-muted);font-size:.84rem;line-height:1.45}
+.ccia-dashboard-card-arrow{position:absolute;right:20px;top:22px;color:var(--ccia-red);font-size:1.08rem}
+.ccia-dashboard-tip{margin:18px 0 0;border-left:3px solid var(--ccia-red);border-radius:0 9px 9px 0;padding:13px 16px;background:var(--ccia-mist);color:#394f6b;font-size:.87rem;line-height:1.5}
+.ccia-dashboard-tip strong{color:var(--ccia-navy)}
+.ccia-dashboard-tip a{color:#a52b39;text-decoration:underline;text-underline-offset:2px;font-weight:700}
+.ccia-dashboard-tab:focus-visible,.ccia-dashboard-card:focus-visible,.ccia-dashboard-logout:focus-visible{outline:3px solid #da4f5b;outline-offset:3px}
+.ccia-conta-dashboard-v15>.ccia-progresso,.ccia-conta-dashboard-v15>.ccia-meu-semestre{margin:0 auto 25px}
+.ccia-conta-dashboard-v15>.ccia-mat.ccia-com-profile{background:#fff;border:1px solid var(--ccia-border);border-radius:16px;padding:26px;margin-bottom:25px;box-shadow:0 8px 22px rgba(18,41,74,.045)}
+.ccia-profile-own-activity{margin:8px 0 20px;padding:12px 14px;border-radius:10px;background:#f4f7fb;border:1px solid #e1e7ee;color:#263d59;font-size:13px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ccia-profile-own-activity b{color:#123053;font-size:16px}
+.ccia-profile-own-activity small{font-size:11px;color:#596e87;line-height:1.5}
+.ccia-profile-bank-private{margin:22px 0 26px;border:1px solid #dce4ee;border-radius:15px;padding:20px;background:linear-gradient(155deg,#fafbfd 0%,#fff 78%);color:#172f50}
+.ccia-profile-bank-heading .ccia-mat-eyebrow{color:#b42e40;letter-spacing:.09em;font-size:10px;font-weight:850}
+.ccia-com-profile .ccia-profile-bank-heading h3{font-size:clamp(20px,2.5vw,26px);font-family:inherit;margin:8px 0 4px;letter-spacing:-.025em;color:#102a4e}
+.ccia-profile-bank-heading p{color:#536882;font-size:13px;line-height:1.55;margin:6px 0 16px}
+.ccia-profile-bank-preview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ccia-profile-bank-preview>div{display:flex;flex-direction:column;gap:9px;background:#fff;padding:16px;border:1px solid #e0e6ee;border-radius:11px;min-width:0}
+.ccia-profile-bank-preview small{display:block;font-size:11px;line-height:1.45;color:#475d76;letter-spacing:.01em;font-weight:720}
+.ccia-profile-bank-preview strong{color:#0e2b51;font-size:clamp(22px,2.5vw,29px);line-height:1.1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ccia-profile-bank-preview>div:last-child strong{color:#aa3442}
+.ccia-profile-bank-expand{margin:13px 0 0;border:1px solid #d9e2ec;border-radius:10px;overflow:hidden;background:#fff}
+.ccia-profile-bank-expand>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;color:#153354;font-weight:780;font-size:13px;padding:15px 17px;list-style:none;background:#f4f7fb}
+.ccia-profile-bank-expand>summary::-webkit-details-marker{display:none}
+.ccia-profile-bank-expand>summary span{font-size:20px;line-height:1;color:#bd3443}
+.ccia-profile-bank-expand[open]>summary span{transform:rotate(180deg)}
+.ccia-profile-bank-expand>summary:hover{background:#ebf1f7}
+.ccia-profile-bank-expand>summary:focus-visible{outline:2px solid #bd3443;outline-offset:-2px}
+.ccia-profile-bank-expand-body{padding:12px}
+.ccia-profile-bank-expand-body .ccia-bank{margin:0!important;max-width:100%!important}
+.ccia-profile-bank-expand-body .ccia-bank-grid,.ccia-profile-bank-expand-body .ccia-feature-intro{display:none!important}
+/* O aviso e as solicitações originais do Banco continuam no painel expandido. */
+.ccia-conta-dashboard-v15 .ccia-prog-section:not([open]) .ccia-prog-filterbar{display:none}
+@media(max-width:760px){.ccia-dashboard-head{padding:20px}.ccia-dashboard-nav{gap:5px}.ccia-dashboard-nav .ccia-dashboard-tab{flex:1 1 calc(50% - 5px);white-space:normal;text-align:center}.ccia-dashboard-cards{grid-template-columns:1fr}.ccia-dashboard-card{min-height:130px;padding:17px 17px 20px;gap:7px}.ccia-profile-bank-preview{gap:7px}.ccia-profile-bank-private{padding:13px}.ccia-profile-bank-preview>div{padding:10px}}
+@media(max-width:490px){.ccia-dashboard-head{padding:17px}.ccia-dashboard-logout{width:100%}.ccia-dashboard-nav .ccia-dashboard-tab{padding:10px 8px;font-size:12px}.ccia-profile-bank-preview{grid-template-columns:1fr 1fr}.ccia-profile-bank-preview>div:last-child{grid-column:1/-1}.ccia-conta-dashboard-v15>.ccia-mat.ccia-com-profile{padding:14px}.ccia-profile-bank-expand-body{padding:6px}}

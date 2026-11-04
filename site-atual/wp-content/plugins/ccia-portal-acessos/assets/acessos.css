@@ -1,0 +1,13 @@
+/* Usa as classes existentes do tema. Nenhuma regra sobre os fluxogramas. */
+.primary-nav .ccia-portal-student-link {
+  white-space: nowrap;
+  font-weight: 700;
+  text-decoration: none;
+  color: #cb2737;
+}
+.primary-nav .ccia-portal-student-link:hover,
+.primary-nav .ccia-portal-student-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.primary-nav .ccia-portal-student-item { list-style: none; }

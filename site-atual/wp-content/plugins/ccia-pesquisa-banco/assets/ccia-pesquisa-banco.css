@@ -1,0 +1,111 @@
+/* CCIA V1.0 — componentes isolados: não redefine tipografia ou cores do tema */
+.ccia-feature{--ccia-navy:#0b1e3a;--ccia-red:#b5122a;--ccia-ink:#273d59;--ccia-muted:#4c5f76;--ccia-border:#d9dfe7;--ccia-cream:#f8f7f4;color:var(--ccia-navy)!important;max-width:1250px;margin:0 auto 50px;font:400 15px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ccia-feature *{box-sizing:border-box}
+.ccia-feature .ccia-feature-intro{padding:8px 0 26px;max-width:840px}
+.ccia-feature .ccia-feature-kicker{display:block;color:var(--ccia-red)!important;font-size:12px;font-weight:800;line-height:1.5;letter-spacing:.12em;margin-bottom:9px;text-transform:uppercase}
+.ccia-feature .ccia-feature-intro h2{font:700 clamp(35px,5vw,58px)/1.06 Georgia,"Times New Roman",serif;color:var(--ccia-navy)!important;letter-spacing:-.04em;margin:0 0 14px}
+.ccia-feature .ccia-feature-intro h2 em{font-style:normal;color:var(--ccia-red)!important}
+.ccia-feature p,.ccia-feature small,.ccia-feature .ccia-research-desc,.ccia-feature .ccia-research-pending{color:var(--ccia-ink)!important;-webkit-text-fill-color:var(--ccia-ink)!important;opacity:1!important}
+.ccia-feature .ccia-feature-intro p{font-size:16px;line-height:1.7;margin:0;color:var(--ccia-ink)!important}
+.ccia-feature a{color:var(--ccia-red)}
+.ccia-feature button,.ccia-feature input{font:inherit}
+.ccia-feature button:focus-visible,.ccia-feature input:focus-visible,.ccia-feature a:focus-visible,.ccia-feature summary:focus-visible{outline:3px solid #307bc8;outline-offset:3px}
+.ccia-visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+/* Pesquisa */
+.ccia-research-filters{display:grid;gap:18px;margin-bottom:26px}
+.ccia-research-search{width:100%;max-width:530px;padding:14px 18px;border-radius:6px;border:1px solid #ccd4dd;background:#fff;color:var(--ccia-navy);box-shadow:0 3px 12px rgba(11,30,58,.025)}
+.ccia-research-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ccia-research-chips button{cursor:pointer;background:#fff!important;border:1px solid #cbd3df!important;border-radius:50px;color:var(--ccia-navy)!important;padding:7px 14px;font-size:12px;font-weight:750;line-height:1.35;box-shadow:none}
+.ccia-research-chips button.is-selected,.ccia-research-chips button:hover{background:var(--ccia-navy)!important;border-color:var(--ccia-navy)!important;color:#fff!important}
+.ccia-research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.ccia-research-card{background:#fff;border:1px solid var(--ccia-border);border-radius:7px;box-shadow:0 4px 16px rgba(11,30,58,.025);min-width:0;transition:border-color .2s, transform .2s,box-shadow .2s}
+.ccia-research-card:hover{border-color:#a2aec1;transform:translateY(-2px);box-shadow:0 12px 22px rgba(11,30,58,.07)}
+.ccia-research-card[hidden]{display:none!important}
+.ccia-research-card details{height:100%}
+.ccia-research-card summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;padding:24px;gap:10px;min-height:215px}
+.ccia-research-card summary::-webkit-details-marker{display:none}
+.ccia-research-card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--ccia-red)!important;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.095em;line-height:1.5}
+.ccia-research-arrow{font-size:20px;color:var(--ccia-red)}
+.ccia-research-card strong{font:700 clamp(20px,2vw,27px)/1.15 Georgia,"Times New Roman",serif;color:var(--ccia-navy)!important;letter-spacing:-.025em;display:block}
+.ccia-feature .ccia-research-desc{display:block;font-size:13px;line-height:1.55;flex:1}
+.ccia-research-discover{margin-top:auto;display:flex;justify-content:space-between;color:var(--ccia-red)!important;font-size:12px;font-weight:800;padding-top:10px}
+.ccia-research-detail{border-top:1px solid #e0e5eb;padding:8px 24px 24px;background:#fbfbfc}
+.ccia-feature .ccia-research-detail p{font-size:13px;line-height:1.55;margin:11px 0;overflow-wrap:anywhere}
+.ccia-research-detail p b{display:block;color:var(--ccia-navy)!important;margin-bottom:1px}
+.ccia-research-detail a{font-weight:800;font-size:13px;display:inline-block;margin-top:6px}
+.ccia-feature .ccia-research-footnote{margin:22px 0 0;font-size:12px;color:var(--ccia-muted)!important}
+.ccia-research-empty{padding:22px;border:1px dashed var(--ccia-border)}
+/* Banco */
+.ccia-bank-alert{border:1px solid #dae0e8;background:#f4f6f9;padding:15px 18px;border-radius:6px;margin-bottom:20px;color:#2e435d!important;-webkit-text-fill-color:#2e435d!important;font-size:13px;line-height:1.6}
+.ccia-bank-alert strong{color:var(--ccia-navy)!important}
+.ccia-bank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:21px}
+.ccia-bank-tile{min-height:170px;background:#fff;border:1px solid var(--ccia-border);border-radius:7px;padding:23px 22px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;box-shadow:0 4px 15px rgba(11,30,58,.025)}
+.ccia-bank-tile>span{font-size:11px;font-weight:850;line-height:1.5;letter-spacing:.09em;color:var(--ccia-red)!important}
+.ccia-bank-tile>strong{font:700 clamp(30px,3.5vw,46px)/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ccia-navy)!important}
+.ccia-feature .ccia-bank-tile>small{font-size:12px;line-height:1.45;margin-top:auto;color:#4a5b72!important}
+.ccia-bank-tile.ccia-bank-points{background:#0b1e3a;border-color:#0b1e3a;color:white}
+.ccia-bank-tile.ccia-bank-points>span{color:#f9cc73!important}
+.ccia-bank-tile.ccia-bank-points>strong{color:#fff!important}
+.ccia-feature .ccia-bank-tile.ccia-bank-points>small{color:#e2eaf2!important;-webkit-text-fill-color:#e2eaf2!important}
+.ccia-bank-two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:15px;margin-bottom:15px;align-items:stretch}
+.ccia-bank-panel{background:#fff;border:1px solid var(--ccia-border);border-radius:7px;padding:24px;min-width:0}
+.ccia-bank-panel h3{font:700 clamp(22px,2.5vw,27px)/1.18 Georgia,"Times New Roman",serif;color:var(--ccia-navy)!important;margin:0 0 9px}
+.ccia-bank-panel h4{font-size:14px;color:var(--ccia-navy)!important;margin:24px 0 9px}
+.ccia-bank-panel p{font-size:13px;line-height:1.65;margin:0 0 14px}
+.ccia-bank-request{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #e8ebef;padding:15px 0}
+.ccia-bank-request b{display:block;color:var(--ccia-navy)!important;font-size:13px}
+.ccia-bank-request small{display:block;font-size:12px;margin-top:3px}
+.ccia-bank-request button{white-space:nowrap;background:var(--ccia-red)!important;color:white!important;border:0!important;border-radius:4px;cursor:pointer;font-size:12px;font-weight:800;padding:10px 12px}
+.ccia-bank-request button:disabled{background:#d6dbe4!important;color:#43556c!important;cursor:not-allowed}
+.ccia-bank-requests{max-height:275px;overflow-y:auto;border-top:1px solid #e5e8ed}
+.ccia-bank-requests p{border-bottom:1px solid #e5e8ed;padding:9px 0;display:grid;gap:2px;margin:0}
+.ccia-bank-requests span{font-size:12px;color:#41546d!important}
+.ccia-bank-success{background:#ecf9f0;border:1px solid #bddac5;padding:10px!important;color:#164c24!important}
+.ccia-bank-error{background:#fbeef0;border:1px solid #e1b8bf;padding:10px!important;color:#761728!important}
+.ccia-bank-rewards{padding:0!important;margin:10px 0 15px!important;list-style:none!important}
+.ccia-bank-rewards li{padding:12px 0;border-bottom:1px solid #e5e9ef;display:grid;grid-template-columns:26px 1fr;column-gap:10px;align-items:center;color:var(--ccia-navy)!important;font-size:13px;font-weight:700}
+.ccia-bank-rewards li>span{color:#b7892c;font-size:21px}
+.ccia-feature .ccia-bank-rewards li small{grid-column:2;font-size:11px;font-weight:400;color:var(--ccia-muted)!important}
+.ccia-feature .ccia-bank-quiet{font-size:12px;color:var(--ccia-muted)!important;padding-top:6px}
+.ccia-bank-history{padding-bottom:10px}
+.ccia-bank-table-wrap{overflow-x:auto}
+.ccia-bank-table-wrap table{width:100%;border-collapse:collapse;min-width:610px;font-size:13px;color:var(--ccia-navy)!important}
+.ccia-bank-table-wrap thead{background:#f5f6f9}
+.ccia-bank-table-wrap th,.ccia-bank-table-wrap td{padding:13px 10px;text-align:left;border-bottom:1px solid #e5e9ed;color:var(--ccia-navy)!important;vertical-align:top}
+.ccia-bank-table-wrap th{font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.ccia-bank-table-wrap td.ccia-bank-numeric{text-align:right;font-weight:800;white-space:nowrap}
+@media(max-width:1000px){.ccia-research-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ccia-bank-grid{grid-template-columns:1fr}.ccia-bank-two-col{grid-template-columns:1fr}.ccia-bank-tile{min-height:145px}.ccia-feature .ccia-feature-intro h2{font-size:38px}}
+@media(max-width:570px){.ccia-research-grid{grid-template-columns:1fr}.ccia-research-card summary{min-height:160px;padding:20px}.ccia-bank-panel{padding:19px}.ccia-bank-request{align-items:stretch;flex-direction:column}.ccia-bank-request button{align-self:flex-start}.ccia-research-search{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.ccia-research-card{transition:none}.ccia-research-card:hover{transform:none}}
+
+/* V1.0.1 — modelo exclusivo da página Áreas de Pesquisa. */
+.ccia-pesquisa-pagina{background:#faf9f6;min-height:65vh;padding:70px 24px 80px}
+.ccia-pesquisa-largura{max-width:1250px;margin:0 auto}
+.ccia-pesquisa-acessivel{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:700px){.ccia-pesquisa-pagina{padding:42px 18px 62px}}
+
+/* V1.0.2 — Pesquisa alimentada pela equipe, sem cartões demonstrativos. */
+.ccia-research-coming-soon{background:#fff;border:1px solid #d9dfe7;border-left:4px solid #b5122a;border-radius:7px;padding:clamp(22px,4vw,45px);display:flex;gap:25px;align-items:flex-start;max-width:900px;box-shadow:0 6px 20px rgba(11,30,58,.025)}
+.ccia-research-coming-icon{font-size:31px;line-height:1;color:#b5122a;background:#f9edef;border-radius:50%;width:61px;height:61px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ccia-research-coming-label{display:block;color:#b5122a;font-size:12px;font-weight:800;letter-spacing:.12em;margin-bottom:8px}
+.ccia-research-coming-soon h3{font:700 clamp(22px,2.7vw,30px)/1.15 Georgia,"Times New Roman",serif;color:#0b1e3a;margin:0 0 10px}
+.ccia-feature .ccia-research-coming-soon p{font-size:14px;line-height:1.65;margin:0;max-width:560px}
+.ccia-research-card .ccia-research-card-link{display:flex;flex-direction:column;min-height:212px;padding:24px;gap:10px;height:100%;color:#0b1e3a!important;text-decoration:none!important}
+.ccia-research-card .ccia-research-card-link:hover,.ccia-research-card .ccia-research-card-link:focus{text-decoration:none!important}
+.ccia-research-back{display:inline-block;font-size:13px;font-weight:800;margin-bottom:24px;color:#b5122a!important;text-decoration:none}
+.ccia-feature .ccia-research-area-intro p{font-size:16px;line-height:1.7;margin:0 0 12px}
+.ccia-research-section-heading,.ccia-research-extra h3{font:700 clamp(23px,3vw,32px)/1.15 Georgia,"Times New Roman",serif;color:#0b1e3a;margin:15px 0 19px}
+.ccia-research-people{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ccia-research-person{background:#fff;display:flex;gap:18px;padding:20px;border:1px solid #d9dfe7;border-radius:6px;min-width:0}
+.ccia-research-person-photo{flex:0 0 130px;align-self:flex-start}
+.ccia-research-person-photo img{display:block;width:130px;height:150px;object-fit:cover;border-radius:4px}
+.ccia-research-person-info{min-width:0}
+.ccia-research-person-info h4{font:700 23px/1.2 Georgia,"Times New Roman",serif;color:#0b1e3a;margin:0 0 10px}
+.ccia-feature .ccia-research-person-info p{font-size:13px;line-height:1.6;margin:0 0 10px}
+.ccia-feature .ccia-research-person-info a{font-size:13px;font-weight:750}
+.ccia-feature .ccia-research-detail-notice{padding:18px 20px;background:#fff;border:1px solid #d9dfe7;border-radius:6px}
+.ccia-research-extra{border-top:1px solid #d9dfe7;padding-top:15px;margin-top:26px}
+.ccia-research-official-link{font-weight:800}
+@media(max-width:960px){.ccia-research-people{grid-template-columns:1fr}}
+@media(max-width:570px){.ccia-research-coming-soon{gap:16px;padding:22px}.ccia-research-coming-icon{width:42px;height:42px;font-size:25px}.ccia-research-card .ccia-research-card-link{min-height:160px;padding:20px}.ccia-research-person{flex-direction:column}.ccia-research-person-photo{flex:auto}.ccia-research-person-photo img{width:140px;height:160px}}

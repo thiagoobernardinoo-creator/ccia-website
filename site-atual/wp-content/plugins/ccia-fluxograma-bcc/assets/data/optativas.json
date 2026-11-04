@@ -1,0 +1,566 @@
+{
+  "fonte": "UFSCar Sorocaba, Projeto Pedagógico do BCC, setembro de 2017, seção 4.3, tabelas 7 e 8 (páginas impressas 19–21; páginas 30–32 do PDF).",
+  "aviso": "Relação histórica do PPC de 2017; a oferta semestral e os requisitos atuais precisam de confirmação com a coordenação/SIGAA.",
+  "integralizacao_2017": {
+    "creditos_optativas": 56,
+    "minimo_grupo_1": 48,
+    "minimo_grupo_2": 4,
+    "creditos_livres_entre_grupos": 4
+  },
+  "formacao_tecnologica": [
+    {
+      "nome": "Física 1 Teórico Experimental",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DFQM",
+      "nucleo": "Ciências da Natureza",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Física Geral 3",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DFQM",
+      "nucleo": "Ciências da Natureza",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Empreendedorismo",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "E-science",
+      "perfil_referencia": 7,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "120 créditos cursados"
+    },
+    {
+      "nome": "Libras",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DCHE",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Sustentabilidade em Computação",
+      "perfil_referencia": 7,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "120 créditos"
+    },
+    {
+      "nome": "Fundamentos de Ensino do Pensamento Computacional",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Algoritmos em Grafos",
+      "perfil_referencia": 7,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Projeto e Análise de Algoritmos"
+    },
+    {
+      "nome": "Laboratório de Arquitetura de Computadores",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DComp",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Laboratório de Circuitos Digitais E Introdução à Programação"
+    },
+    {
+      "nome": "Laboratório de Sistemas Operacionais",
+      "perfil_referencia": 3,
+      "creditos": 2,
+      "departamento": "DComp",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Arquitetura e Organização de Computadores E Estruturas de Dados"
+    },
+    {
+      "nome": "Pesquisa Operacional I",
+      "perfil_referencia": 3,
+      "creditos": 3,
+      "departamento": "DEPS",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Geometria Analítica e Álgebra Linear"
+    },
+    {
+      "nome": "Pesquisa Operacional II",
+      "perfil_referencia": 4,
+      "creditos": 3,
+      "departamento": "DEPS",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Pesquisa Operacional I"
+    },
+    {
+      "nome": "Teoria dos Grafos",
+      "perfil_referencia": 7,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Fundamentos da Computação",
+      "pre_requisitos": "Matemática Discreta E Estruturas de Dados Avançadas"
+    },
+    {
+      "nome": "Cálculo Numérico",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DFQM",
+      "nucleo": "Matemática",
+      "pre_requisitos": "Cálculo Diferencial e Integral 1 E Geometria Analítica e Álgebra Linear E Introdução à Programação"
+    },
+    {
+      "nome": "Algoritmos Distribuídos",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Matemática Discreta E Redes de Computadores"
+    },
+    {
+      "nome": "Análise de Agrupamento",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Matemática Discreta E Organização e Recuperação de Informação"
+    },
+    {
+      "nome": "Aprendizado de Máquina",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Probabilidade e Estatística E Inteligência Artificial"
+    },
+    {
+      "nome": "Avaliação Experimental em Projetos de Software",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Computação em GPU",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Arquitetura e Organização de Computadores"
+    },
+    {
+      "nome": "Computação Gráfica",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Processamento Gráfico"
+    },
+    {
+      "nome": "Computação Paralela",
+      "perfil_referencia": 4,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Sistemas Operacionais"
+    },
+    {
+      "nome": "Desenvolvimento Web",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Gestão de Projetos e Qualidade de Software",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Interação Humano- Computador",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Introdução à Criptografia",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Matemática Discreta E Estruturas de Dados"
+    },
+    {
+      "nome": "Laboratório de Redes de Computadores",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Redes de Computadores"
+    },
+    {
+      "nome": "Laboratório de Compiladores",
+      "perfil_referencia": 8,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Compiladores"
+    },
+    {
+      "nome": "Multimídia Computacional",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Processamento Gráfico"
+    },
+    {
+      "nome": "Novas Tecnologias em Banco de Dados",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Banco de Dados"
+    },
+    {
+      "nome": "Processamento de Imagens",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Geometria Analítica e Álgebra Linear E Cálculo Diferencial e Integral 1"
+    },
+    {
+      "nome": "Processamento de Linguagem Natural",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Inteligência Artificial"
+    },
+    {
+      "nome": "Processamento Massivo de Dados",
+      "perfil_referencia": 4,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "120 créditos cursados"
+    },
+    {
+      "nome": "Projeto e Desenvolvimento de Sistemas",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Robótica",
+      "perfil_referencia": 4,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Estruturas de Dados Avançadas E Geometria Analítica e Álgebra Linear"
+    },
+    {
+      "nome": "Segurança de Redes",
+      "perfil_referencia": 6,
+      "creditos": 2,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Laboratório de Redes de Computadores E (Introdução à Criptografia OU Segurança e Auditoria de Sistemas)"
+    },
+    {
+      "nome": "Segurança e Auditoria de Sistemas",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Introdução à Programação E Redes de Computadores"
+    },
+    {
+      "nome": "Sistemas de Banco de Dados",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Banco de Dados"
+    },
+    {
+      "nome": "Sistemas Distribuídos",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Redes de Computadores"
+    },
+    {
+      "nome": "Tópicos Avançados em Arquitetura de Computadores",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Arquitetura e Organização de Computadores"
+    },
+    {
+      "nome": "Tópicos Avançados em Banco de Dados",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Banco de Dados"
+    },
+    {
+      "nome": "Tópicos Avançados em Ciência da Computação",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Tópicos Avançados em Engenharia de Software",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Engenharia de Software"
+    },
+    {
+      "nome": "Tópicos Avançados em Linguagens de Programação",
+      "perfil_referencia": 7,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Linguagens de Programação"
+    },
+    {
+      "nome": "Tópicos Avançados em Redes de Computadores e Sistemas Distribuídos",
+      "perfil_referencia": 5,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Redes de Computadores"
+    },
+    {
+      "nome": "Tópicos Avançados em Sistemas Operacionais",
+      "perfil_referencia": 4,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Sistemas Operacionais"
+    },
+    {
+      "nome": "Tópicos Avançados em Teoria da Computação",
+      "perfil_referencia": 3,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Matemática Discreta"
+    },
+    {
+      "nome": "Visão Computacional",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Processamento Gráfico"
+    },
+    {
+      "nome": "Tópicos Avançados em Inteligência Artificial",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Inteligência Artificial"
+    },
+    {
+      "nome": "Tópicos Avançados em Processamento Gráfico",
+      "perfil_referencia": 6,
+      "creditos": 4,
+      "departamento": "DComp",
+      "nucleo": "Tec. Computação",
+      "pre_requisitos": "Processamento Gráfico"
+    }
+  ],
+  "formacao_complementar": [
+    {
+      "nome": "Análise de Decisão",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Automação de Cadeias de Produção",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Comportamento do Consumidor e Pesquisa de Marketing",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Comportamento Organizacional",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Contabilidade Básica",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Desenho Técnico",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Diversidade e Identidade Cultural na Sociedade Brasileira",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DGTH",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Energia e Instalações Elétricas",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Estratégia e Governança de TI",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Filosofia e Ética Empresarial",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DGTH",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Gerenciamento de Projetos",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Gestão de Pequenas Empresas",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Gestão de Projetos",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Gestão Por Processos",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Introdução à Economia",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DEco",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Introdução ao Marketing",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DAdm",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Marketing",
+      "perfil_referencia": 2,
+      "creditos": 3,
+      "departamento": "DEPS",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Matemática Financeira",
+      "perfil_referencia": 2,
+      "creditos": 4,
+      "departamento": "DEco",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Noções Básicas de Economia",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DEco",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    },
+    {
+      "nome": "Noções de Gestão Ambiental",
+      "perfil_referencia": 2,
+      "creditos": 2,
+      "departamento": "DCA",
+      "nucleo": "Contexto Social e Profissional",
+      "pre_requisitos": "Nenhum"
+    }
+  ]
+}

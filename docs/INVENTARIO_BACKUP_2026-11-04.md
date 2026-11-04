@@ -1,40 +1,15 @@
-# Inventário técnico do CCIA — backup de 04/11/2026
+# Inventário do WordPress Studio — 04/11/2026
 
-**Origem:** exportação do WordPress Studio (`ccia-testes`). Este documento descreve o ambiente local **mais recente**, não o código antigo que ainda está na pasta `CCIA_site_primeira_implementacao/` neste repositório.
+**Status atualizado:** o código do snapshot sanitizado foi integrado em `site-atual/` no GitHub. A instalação WordPress Studio completa não foi publicada porque seu banco de dados contém informações privadas.
 
 ## Componentes identificados
 
-- Tema ativo: `ccia-portal`, versão **0.2.0** (código e assets modificados desde a primeira implementação).
-- WordPress informado no backup: **7.1.4**.
-- PHP informado no backup: **8.4**.
+- Tema: `ccia-portal` versão 0.2.0, com modificações posteriores no conteúdo de assets.
+- Ambiente informado no backup: WordPress 7.1.4 e PHP 8.4.
+- Nove plugins próprios, incluindo `ccia-portal-do-estudante` v1.5.1, `ccia-pesquisa-banco` v1.0.3, fluxogramas BCC/CDIA, entidades, guia, acessos, contato e núcleo.
 
-| Plugin personalizado do CCIA | Versão |
-|---|---|
-| `ccia-portal-do-estudante` | 1.5.1 |
-| `ccia-pesquisa-banco` | 1.0.3 |
-| `ccia-portal-entidades` | 1.1.0 |
-| `ccia-guia-do-estudante` | 1.0.1 |
-| `ccia-contato-participacao` | 1.1.1 |
-| `ccia-fluxograma-bcc` | 1.0.0 |
-| `ccia-fluxograma-bcdia` | 1.0.0 |
-| `ccia-portal-acessos` | 0.1.0 |
-| `ccia-core` | 0.2.0 |
+**Verificação local do pacote:** 192 arquivos totais no snapshot; 184 extraídos do tema e plugins, 8 arquivos de documentação/configuração de desenvolvimento. 38 arquivos PHP e 24 arquivos JavaScript tiveram a sintaxe validada.
 
-O plugin externo WP Mail SMTP está ativo no Studio, mas não deve ser versionado junto com as senhas/configurações locais.
+Não estão incluídos: banco SQL, contas de estudantes, logs, tokens SMTP, pasta de upload, provas internas, arquivos de backup e plugins de terceiros.
 
-## Exportação de código verificada
-
-- **184 arquivos originais** selecionados do tema e dos plugins próprios.
-- **38 arquivos PHP**: validação sintática sem erros.
-- **24 arquivos JavaScript**: verificação sintática sem erros.
-- Recursos do tema, imagens e fotos de entidades usados no desenvolvimento podem depender de direitos de terceiros; manter o GitHub **privado** até revisão de permissões.
-
-**Não copiar para o repositório:** `wp-config.php`, exportação SQL, `wp-content/uploads/`, registros de estudantes, e-mails, logs, senhas, tokens, arquivos de provas protegidos ou o ZIP bruto do Studio.
-
-## Situação da sincronização
-
-A cópia sanitizada do código foi preparada para importação, mas **não foi inserida neste repositório por este documento**. Até a conclusão do envio, a pasta `CCIA_site_primeira_implementacao/` continua sendo uma implementação antiga.
-
-Para apresentar o site atual navegável a uma pessoa sem instalar WordPress, usar o **WordPress Studio → Share → Create preview**. Compartilhar a URL apenas depois de revisar acesso e dados de teste.
-
-O código sem o banco do Studio também não reproduz necessariamente páginas, conteúdos e menus do ambiente local. Para reprodução completa, preparar uma **base fictícia/anonimizada** após revisão manual.
+O repositório continua privado. Para execução e compartilhamento, consulte `docs/COMPARTILHAMENTO_E_ATUALIZACAO.md`.

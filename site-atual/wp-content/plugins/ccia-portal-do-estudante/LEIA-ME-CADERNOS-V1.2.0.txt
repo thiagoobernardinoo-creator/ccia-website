@@ -1,0 +1,28 @@
+CCIA — Portal do Estudante V1.2.0
+MÓDULO: CADERNOS DIGITAIS
+
+Atualize a versão anterior do MESMO plugin; não desinstale a atual.
+A página Biblioteca Colaborativa continua usando o shortcode
+[ccia_biblioteca_colaborativa]. Nenhuma página adicional é necessária.
+
+1. A Biblioteca apresenta "Meus cadernos digitais".
+2. Use "+ Nova anotação" e escreva em um editor com formatação básica.
+3. Após digitar, o rascunho é salvo automaticamente em um tipo de conteúdo
+   separado do material público.
+4. Apenas ao clicar em "Compartilhar anotação" (e autorizar o uso do conteúdo)
+   uma CÓPIA é publicada no catálogo da biblioteca.
+5. Edições posteriores permanecem no rascunho pessoal até o autor republicar.
+6. O autor pode retirar a publicação, mantendo o rascunho pessoal.
+7. Anotações públicas aceitam denúncias pelo sistema já existente do CCIA.
+8. Após ocultação pelo CCIA, a republicação pelo autor é bloqueada, salvo
+   restauração pelo moderador.
+
+NOTAS IMPORTANTES
+- O editor inicial aceita texto formatado, títulos, listas, blocos de código
+  e links HTTPS. Inserção de imagens e fórmulas renderizadas fica para depois.
+- Não há perfis de monitores/comentários nesta versão.
+- Os rascunhos são privados aos demais estudantes; administradores do banco
+  de dados do WordPress, por definição, podem administrar os dados do servidor.
+- A confirmação de e-mail institucional ainda depende de SMTP na hospedagem.
+- Esta versão NÃO altera os plugins dos fluxogramas nem o tema WordPress.
+- Mantenha backups antes de publicar o site.
