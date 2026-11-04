@@ -1,0 +1,37 @@
+# Credenciais e configuracoes locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+wp-config.php
+**/wp-config.php
+**/wp-config-*.php
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backups e exportacoes privadas do WordPress Studio
+*.sql
+*.sql.gz
+*.wpress
+*.tar
+*.tar.gz
+*backup*.zip
+*export*.zip
+**/sql/
+**/backups/
+**/backup/
+**/wp-content/upgrade/
+**/wp-content/cache/
+**/wp-content/uploads/
+**/wp-content/ai1wm-backups/
+
+# Logs, ambiente de trabalho e arquivos temporarios
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+.idea/
+.vscode/
