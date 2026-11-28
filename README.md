@@ -2,7 +2,7 @@
 
 Repositório de código do **CCIA — Centro Acadêmico de Ciência da Computação e Ciência de Dados e Inteligência Artificial**, da UFSCar Sorocaba.
 
-**Domínio planejado:** `cciaufscar.com.br` · **Última sincronização do código:** 04/11/2026.
+**Domínio planejado:** `ccia.ufscar.br` · **Última sincronização do código:** 04/11/2026.
 
 ## Comece pela versão atual
 
